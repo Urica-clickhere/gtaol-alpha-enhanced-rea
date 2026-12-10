@@ -1,0 +1,202 @@
+{
+  "evidence_id": "ALPHA18-CREDENTIAL-DACL",
+  "captured_utc": "2026-11-18T11:32:40.3252016Z",
+  "method": "Get-Item and Get-Acl only. No target file contents read, no writes to installation, no impersonation or effective-access test.",
+  "objects": [
+    {
+      "path": "C:\\Alpha_Enhanced",
+      "attributes": "Directory",
+      "rules_protected": false,
+      "canonical": true,
+      "dacl_sddl_sha256": "dbb9d1bb4c52f05dfc3c3c70b2ec09cb65379efbce176a12eab9c8442ccaf40f",
+      "rules": [
+        {
+          "sid": "S-1-5-32-544",
+          "kind": "Allow",
+          "mask": "0x001F01FF",
+          "inherited": true,
+          "inheritance": "ContainerInherit, ObjectInherit",
+          "propagation": "None",
+          "applies_to_this_object": true,
+          "read_data_or_list_directory": true,
+          "write_data_or_create_files": true,
+          "delete": true
+        },
+        {
+          "sid": "S-1-5-18",
+          "kind": "Allow",
+          "mask": "0x001F01FF",
+          "inherited": true,
+          "inheritance": "ContainerInherit, ObjectInherit",
+          "propagation": "None",
+          "applies_to_this_object": true,
+          "read_data_or_list_directory": true,
+          "write_data_or_create_files": true,
+          "delete": true
+        },
+        {
+          "sid": "S-1-5-32-545",
+          "kind": "Allow",
+          "mask": "0x001200A9",
+          "inherited": true,
+          "inheritance": "ContainerInherit, ObjectInherit",
+          "propagation": "None",
+          "applies_to_this_object": true,
+          "read_data_or_list_directory": true,
+          "write_data_or_create_files": false,
+          "delete": false
+        },
+        {
+          "sid": "S-1-5-11",
+          "kind": "Allow",
+          "mask": "0x001301BF",
+          "inherited": true,
+          "inheritance": "None",
+          "propagation": "None",
+          "applies_to_this_object": true,
+          "read_data_or_list_directory": true,
+          "write_data_or_create_files": true,
+          "delete": true
+        },
+        {
+          "sid": "S-1-5-11",
+          "kind": "Allow",
+          "mask": "0xE0010000",
+          "inherited": true,
+          "inheritance": "ContainerInherit, ObjectInherit",
+          "propagation": "InheritOnly",
+          "applies_to_this_object": false,
+          "read_data_or_list_directory": false,
+          "write_data_or_create_files": false,
+          "delete": true
+        }
+      ]
+    },
+    {
+      "path": "C:\\Alpha_Enhanced\\auth.ini",
+      "attributes": "Archive",
+      "rules_protected": false,
+      "canonical": true,
+      "dacl_sddl_sha256": "7e1041e2997cde41d89369b2cdb5feb909f0a5e32cf533aaf299ea7984815513",
+      "rules": [
+        {
+          "sid": "S-1-5-32-544",
+          "kind": "Allow",
+          "mask": "0x001F01FF",
+          "inherited": true,
+          "inheritance": "None",
+          "propagation": "None",
+          "applies_to_this_object": true,
+          "read_data_or_list_directory": true,
+          "write_data_or_create_files": true,
+          "delete": true
+        },
+        {
+          "sid": "S-1-5-18",
+          "kind": "Allow",
+          "mask": "0x001F01FF",
+          "inherited": true,
+          "inheritance": "None",
+          "propagation": "None",
+          "applies_to_this_object": true,
+          "read_data_or_list_directory": true,
+          "write_data_or_create_files": true,
+          "delete": true
+        },
+        {
+          "sid": "S-1-5-32-545",
+          "kind": "Allow",
+          "mask": "0x001200A9",
+          "inherited": true,
+          "inheritance": "None",
+          "propagation": "None",
+          "applies_to_this_object": true,
+          "read_data_or_list_directory": true,
+          "write_data_or_create_files": false,
+          "delete": false
+        },
+        {
+          "sid": "S-1-5-11",
+          "kind": "Allow",
+          "mask": "0x001301BF",
+          "inherited": true,
+          "inheritance": "None",
+          "propagation": "None",
+          "applies_to_this_object": true,
+          "read_data_or_list_directory": true,
+          "write_data_or_create_files": true,
+          "delete": true
+        }
+      ]
+    },
+    {
+      "path": "C:\\Alpha_Enhanced\\Alpha_Enhanced.dll",
+      "attributes": "Archive",
+      "rules_protected": false,
+      "canonical": true,
+      "dacl_sddl_sha256": "4a16b20088c1a0ec86a2f642971d26b4c304c8c1203fa14387c0df289d905789",
+      "rules": [
+        {
+          "sid": "S-1-5-32-545",
+          "kind": "Allow",
+          "mask": "0x001F01FF",
+          "inherited": false,
+          "inheritance": "None",
+          "propagation": "None",
+          "applies_to_this_object": true,
+          "read_data_or_list_directory": true,
+          "write_data_or_create_files": true,
+          "delete": true
+        },
+        {
+          "sid": "S-1-5-32-544",
+          "kind": "Allow",
+          "mask": "0x001F01FF",
+          "inherited": true,
+          "inheritance": "None",
+          "propagation": "None",
+          "applies_to_this_object": true,
+          "read_data_or_list_directory": true,
+          "write_data_or_create_files": true,
+          "delete": true
+        },
+        {
+          "sid": "S-1-5-18",
+          "kind": "Allow",
+          "mask": "0x001F01FF",
+          "inherited": true,
+          "inheritance": "None",
+          "propagation": "None",
+          "applies_to_this_object": true,
+          "read_data_or_list_directory": true,
+          "write_data_or_create_files": true,
+          "delete": true
+        },
+        {
+          "sid": "S-1-5-32-545",
+          "kind": "Allow",
+          "mask": "0x001200A9",
+          "inherited": true,
+          "inheritance": "None",
+          "propagation": "None",
+          "applies_to_this_object": true,
+          "read_data_or_list_directory": true,
+          "write_data_or_create_files": false,
+          "delete": false
+        },
+        {
+          "sid": "S-1-5-11",
+          "kind": "Allow",
+          "mask": "0x001301BF",
+          "inherited": true,
+          "inheritance": "None",
+          "propagation": "None",
+          "applies_to_this_object": true,
+          "read_data_or_list_directory": true,
+          "write_data_or_create_files": true,
+          "delete": true
+        }
+      ]
+    }
+  ]
+}
