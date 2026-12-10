@@ -1,0 +1,15 @@
+{
+  "evidence_id": "CORE9-PARAMETER-LABELS",
+  "source": "current-decoder.c",
+  "sha256": "ab7c5d47e45a081450cb182e0ff70f1bcb2913af81257eca22cb1cef8d98ef46",
+  "labels": {
+    "param_1": "model_context",
+    "param_2": "input_begin",
+    "param_3": "arg3_unresolved",
+    "param_4": "consumed_input_out",
+    "param_5": "output_begin",
+    "param_6": "arg6_unresolved",
+    "param_7": "produced_output_out"
+  },
+  "scope": "Analyst names. Does not repair all inferred types, unknown register sources or caller contract."
+}

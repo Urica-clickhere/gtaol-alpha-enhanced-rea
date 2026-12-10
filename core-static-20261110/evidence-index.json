@@ -1,0 +1,84 @@
+{
+  "entries": [
+    {
+      "id": "CORE10-NEIGHBORS",
+      "path": "neighbor-status.txt",
+      "sha256": "0cbbea938bfd70430876cfd171ed699378c7b02546d8d56f2da691b15b7a2c00"
+    },
+    {
+      "id": "CORE10-FUNCTION-INDEX",
+      "path": "function-index.json",
+      "sha256": "fcd9b7820b57b5ec0dd0e42eee60e04a565b2ef0cc0b9132be4ac72550e3069d"
+    },
+    {
+      "id": "CORE10-BODY-184a39f5a",
+      "path": "184a39f5a-body.txt",
+      "sha256": "90650498cf3cbdcb80bb12b07e461f495792ef4be63900134265611f52a0761e"
+    },
+    {
+      "id": "CORE10-BODY-184a3a0ed",
+      "path": "184a3a0ed-body.txt",
+      "sha256": "09800dbe0977ea9318a8c479c41a93375f5fb28d9d55a598df5c954e16992785"
+    },
+    {
+      "id": "CORE10-XOR-STRINGS",
+      "path": "decoded-string-candidates.json",
+      "sha256": "2b4a126ec3a88a6387e6c9f48c5832af2adaebb3040cef1709a146dc4ad18d37"
+    },
+    {
+      "id": "CORE10-EXPORT-NAME-VERIFY",
+      "path": "verified-decoded-names.json",
+      "sha256": "c4af1e88a2fd722e5cea99daeea89b2a3a34d90c9699c7fcdea2810f93b9186a"
+    },
+    {
+      "id": "CORE10-BYTE-VERIFY",
+      "path": "byte-verification.json",
+      "sha256": "26fb6f99326fb81e9fb367c041b823f437821c72f3688139df1ee1d13ab779c5"
+    },
+    {
+      "id": "CORE10-STRING-CALL-EDGES",
+      "path": "string-call-edges.json",
+      "sha256": "336465cf6c6143d16cf41b8ae5cc07f42880d71d08bec5e5f11f0888997b0b92"
+    },
+    {
+      "id": "CORE10-CALL-TARGETS",
+      "path": "expanded-call-targets/call-target-status.txt",
+      "sha256": "ad27eecb050d15db8fbb746d6abbd6960476baa0793b73446b8a7912f02b934e"
+    },
+    {
+      "id": "CORE10-REFERENCES-COMPARE",
+      "path": "compare-references.json",
+      "sha256": "c77dea34c9f015e2376946058476be7ebbf0b4eb6d4d428b7075da094ae490e0"
+    },
+    {
+      "id": "CORE10-REFERENCES-PATTERN",
+      "path": "pattern-references.json",
+      "sha256": "ac0fdadfae9674dac21a2fdda3f90da7730e689b9ff8d7aa6390cc28752393bf"
+    },
+    {
+      "id": "CORE10-REFERENCES-CURRENT",
+      "path": "current-references.json",
+      "sha256": "d6956eb854230696ad0a280f4f8a309edb5951cfa179af017114e45e83c0489d"
+    },
+    {
+      "id": "CORE10-REFERENCES-PROJECT",
+      "path": "project-references.json",
+      "sha256": "a8dac85650d8ad67109034fc5db05d6d0f139682fe5d57c4e0e14c74ffa5733a"
+    },
+    {
+      "id": "CORE10-IMPORT-COMPARISON",
+      "path": "import-name-comparison.json",
+      "sha256": "93aeefdc426b3d5e9950357bc73e558323bfe4d3fcd012b6432d41e78a549d33"
+    },
+    {
+      "id": "ev_56a60bc2f2d9aff2c8922ffa2e64bfe6393e5c2c6b96f331810334ede1bc26ad",
+      "path": "prior-rea-imports.json",
+      "sha256": "cf7ed49a175b69ad95ee6fa7f662318c35c2291cb1322039dcab4449dcdd683e"
+    },
+    {
+      "id": "CORE10-INDEPENDENT-SEMANTICS-001",
+      "path": "independent-review.md",
+      "sha256": "9a8915187b509b7b20306f223a817650c845f85d0827a5b3d7b1c23436dafe25"
+    }
+  ]
+}

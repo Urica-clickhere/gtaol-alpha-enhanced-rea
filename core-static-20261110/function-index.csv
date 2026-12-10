@@ -1,0 +1,3 @@
+﻿ghidra_name,va,file_offset,instructions,analyst_description,business_role,pseudocode
+FUN_184a39f5a,0x184a39f5a,22931290,100,"Scans byte positions for three XOR-conditioned patterns of length 10, 6 and 9; returns 1 on match, else 0.",Unknown,184a39f5a.c
+FUN_184a3a0ed,0x184a3a0ed,22931693,112,"Decodes first string with rotated-key XOR, folds ASCII A-Z in both strings, compares bytes.",Unknown,184a3a0ed.c

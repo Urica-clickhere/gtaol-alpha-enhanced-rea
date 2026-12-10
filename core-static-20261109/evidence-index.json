@@ -1,0 +1,44 @@
+{
+  "entries": [
+    {
+      "id": "CORE9-CURRENT-DECODER",
+      "path": "current-decoder-status.txt",
+      "sha256": "b9c945a2b3cde077e110bc40bdfb244ddf2295ad393206d13582d245e6062d49"
+    },
+    {
+      "id": "CORE9-CURRENT-DECODER-BODY",
+      "path": "current-decoder-body.txt",
+      "sha256": "0c9c61c45822fd9bb8798dc5a40fe4145b913d36f3326a005183f2fb078da168"
+    },
+    {
+      "id": "CORE9-DECODER-BODY",
+      "path": "decoder-body.txt",
+      "sha256": "a4033b5a96a89bdccf85d0bb72a6382a413b78adae3fb98737060b46311f5c56"
+    },
+    {
+      "id": "CORE9-DECODER-XREFS",
+      "path": "decoder-status.txt",
+      "sha256": "d225203b08a48d480890f10efbbec264da794bcfc8bd3dce7617e23cecde7ef8"
+    },
+    {
+      "id": "CORE9-BYTE-VERIFY",
+      "path": "byte-verification.json",
+      "sha256": "fbea4b82e854b0921e86a72c2286c8278d2a22c0ec77ea5d8b4e962736626e1e"
+    },
+    {
+      "id": "CORE9-PARAMETER-LABELS",
+      "path": "parameter-labels.json",
+      "sha256": "8a5be22e99b11ec74272041af7b4a5b60434ce15227d9dd7cc83130d4440f80f"
+    },
+    {
+      "id": "CORE9-CONTAINER-PROJECT-DLL",
+      "path": "project-dll-container-probe-complete.json",
+      "sha256": "e2b788af332ea423bc60e53935da2d76a8bbee72e923951a06bb33f567a8f9ed"
+    },
+    {
+      "id": "CORE9-CONTAINER-CURRENT-DLL",
+      "path": "current-dll-container-probe-complete.json",
+      "sha256": "a0f6d1b6a2b1fb553ee429e2c4579abba22e5ac2937b4b3a977fdae7a29a3d3e"
+    }
+  ]
+}

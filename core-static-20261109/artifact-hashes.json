@@ -1,0 +1,135 @@
+{
+  "created_utc": "2026-11-10T13:49:39.346947+00:00",
+  "files": [
+    {
+      "path": "byte-verification.json",
+      "bytes": 661,
+      "sha256": "fbea4b82e854b0921e86a72c2286c8278d2a22c0ec77ea5d8b4e962736626e1e"
+    },
+    {
+      "path": "core_container_probe.py",
+      "bytes": 6196,
+      "sha256": "338e016db30c21fb2a3e5c79cb039b76b71fd9c1ff1ea9606ad8091b9b2d3948"
+    },
+    {
+      "path": "current-decoder-body.txt",
+      "bytes": 74629,
+      "sha256": "0c9c61c45822fd9bb8798dc5a40fe4145b913d36f3326a005183f2fb078da168"
+    },
+    {
+      "path": "current-decoder-status.txt",
+      "bytes": 269,
+      "sha256": "b9c945a2b3cde077e110bc40bdfb244ddf2295ad393206d13582d245e6062d49"
+    },
+    {
+      "path": "current-decoder.annotated.c",
+      "bytes": 18516,
+      "sha256": "d0a83ad429adeed74a006b2ace2d89d8e67b23ef2644c3186e1e96fb0db0ad80"
+    },
+    {
+      "path": "current-decoder.c",
+      "bytes": 17952,
+      "sha256": "ab7c5d47e45a081450cb182e0ff70f1bcb2913af81257eca22cb1cef8d98ef46"
+    },
+    {
+      "path": "current-dll-code-anchors.json",
+      "bytes": 430,
+      "sha256": "192684a33c136b3a7e0bf6d5291c500d011741ce584a52f7550f5a69449188d9"
+    },
+    {
+      "path": "current-dll-container-probe-complete.json",
+      "bytes": 62605,
+      "sha256": "a0f6d1b6a2b1fb553ee429e2c4579abba22e5ac2937b4b3a977fdae7a29a3d3e"
+    },
+    {
+      "path": "current-dll-container-probe.json",
+      "bytes": 60490,
+      "sha256": "1927a1ad6336e288bc395caa9bce05a3eb859389d69a3593dbb0d2ffc0e5553d"
+    },
+    {
+      "path": "CurrentDecoderSlice.java",
+      "bytes": 6213,
+      "sha256": "ec94c5b226481dbc4b6af0566bc1e227205ed56d290ff9dd48b793db3ded5d95"
+    },
+    {
+      "path": "decoder-body.txt",
+      "bytes": 76137,
+      "sha256": "a4033b5a96a89bdccf85d0bb72a6382a413b78adae3fb98737060b46311f5c56"
+    },
+    {
+      "path": "decoder-flow.csv",
+      "bytes": 9939,
+      "sha256": "7eef36684bf715a59dbd049262fdb754f5474c2e1c362b4282f37688e2d2d71b"
+    },
+    {
+      "path": "decoder-incoming.csv",
+      "bytes": 272,
+      "sha256": "7b7303c25221335c9b8a3396bcccdfc43c4d26e037e3715d1483a7ab6b5114b7"
+    },
+    {
+      "path": "decoder-ranges.csv",
+      "bytes": 780,
+      "sha256": "060cb2d2af980ef80450dd279c50e59d53ba711a28bb6546708cd427fcb23626"
+    },
+    {
+      "path": "decoder-semantics.md",
+      "bytes": 4413,
+      "sha256": "9a8915187b509b7b20306f223a817650c845f85d0827a5b3d7b1c23436dafe25"
+    },
+    {
+      "path": "decoder-status.txt",
+      "bytes": 103,
+      "sha256": "d225203b08a48d480890f10efbbec264da794bcfc8bd3dce7617e23cecde7ef8"
+    },
+    {
+      "path": "DecoderBodyAudit.java",
+      "bytes": 6222,
+      "sha256": "200633d31640c6ad746b00650bf10f4227a9bd6d709aa8dcce8e24dff7799943"
+    },
+    {
+      "path": "evidence-index.json",
+      "bytes": 1492,
+      "sha256": "0345d69bbd00bf23a155368ee85cde4c7bb36deb8765254ebd06baef1caa668f"
+    },
+    {
+      "path": "finalize_core_static.py",
+      "bytes": 9017,
+      "sha256": "18f53428463563c90e9685349b5786fda4cfe98fb5cc0ef0608d33ace513abfd"
+    },
+    {
+      "path": "findings.md",
+      "bytes": 4190,
+      "sha256": "b7edc5f62a61cadec0a8433ad0fb126775a4f8889451100d0ec1595d1d16cec4"
+    },
+    {
+      "path": "headless-current-decoder.log",
+      "bytes": 1040,
+      "sha256": "2706631adb2e982866673d8ae80ff6b96c3b2b62614bbc76e09269626bf9d72f"
+    },
+    {
+      "path": "headless-decoder.log",
+      "bytes": 1142,
+      "sha256": "f7244abf5ac563aa9c83bcb62413bd1298f0444d9fe2b3c072ec473bf0b627a9"
+    },
+    {
+      "path": "parameter-labels.json",
+      "bytes": 538,
+      "sha256": "8a5be22e99b11ec74272041af7b4a5b60434ce15227d9dd7cc83130d4440f80f"
+    },
+    {
+      "path": "project-dll-code-anchors.json",
+      "bytes": 430,
+      "sha256": "d81cd6d3f29dd61ca772ce91779c72aed8ac6e900a5e34836af2ba1fc911e3bd"
+    },
+    {
+      "path": "project-dll-container-probe-complete.json",
+      "bytes": 58329,
+      "sha256": "e2b788af332ea423bc60e53935da2d76a8bbee72e923951a06bb33f567a8f9ed"
+    },
+    {
+      "path": "project-dll-container-probe.json",
+      "bytes": 55805,
+      "sha256": "7d03a3e8772de79a6738833674acf4e631b7ef96c6ba2a937bac705ace4b010c"
+    }
+  ]
+}

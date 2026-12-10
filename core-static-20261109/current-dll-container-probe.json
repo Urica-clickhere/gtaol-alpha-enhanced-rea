@@ -1,0 +1,2941 @@
+{
+  "evidence_id": "CORE9-CONTAINER-CURRENT-DLL",
+  "source": "C:\\Alpha_Enhanced\\Alpha_Enhanced.dll",
+  "sha256": "8e3563c7473aa332bad14353ef5ea0b45cd3690913db3b2223b787ba557844ef",
+  "candidate_count": 74,
+  "candidate_limit": 64,
+  "attempts": [
+    {
+      "offset": 4,
+      "format": "raw-after-properties",
+      "properties": 3,
+      "dictionary": 67108864,
+      "lc": 3,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 5,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 262144,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 21,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 4194304,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 22,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 16384,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 57,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 8388608,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 58,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 32768,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 171,
+      "format": "raw-after-properties",
+      "properties": 4,
+      "dictionary": 4096,
+      "lc": 4,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 176,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 25165824,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 177,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 98304,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 182,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 1048576,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 183,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 4096,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 186,
+      "format": "alone",
+      "properties": 0,
+      "dictionary": 131072,
+      "declared_size": 1536,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 186,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 131072,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 189,
+      "format": "raw-after-properties",
+      "properties": 2,
+      "dictionary": 393216,
+      "lc": 2,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 197,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 393216,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 216,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 33554432,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 223,
+      "format": "raw-after-properties",
+      "properties": 1,
+      "dictionary": 1048576,
+      "lc": 1,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 224,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 4096,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 230,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 1048576,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 231,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 4096,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 239,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 1048576,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 240,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 4096,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 246,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 1048576,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 247,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 4096,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 257,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 1048576,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 258,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 4096,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 403,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 4096,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 425,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 2097152,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 465,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 4194304,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 505,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 4194304,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 545,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 4194304,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 585,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 4194304,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 625,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 2097152,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 637,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 67108864,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 638,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 262144,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 649,
+      "format": "raw-after-properties",
+      "properties": 4,
+      "dictionary": 67108864,
+      "lc": 4,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 650,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 262144,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 665,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 4194304,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 705,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 6291456,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 745,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 4194304,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 785,
+      "format": "alone",
+      "properties": 0,
+      "dictionary": 4194304,
+      "declared_size": 16896,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 785,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 4194304,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 786,
+      "format": "alone",
+      "properties": 0,
+      "dictionary": 16384,
+      "declared_size": 66,
+      "output_bytes": 66,
+      "eof": true,
+      "output_sha256": "efbb03b7a7f6fd3c29391d4d0281e1830a85caadd831c3f04716faca4107a42e",
+      "prefix_hex": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "output_entropy": -0.0,
+      "needs_input": false
+    },
+    {
+      "offset": 1044,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 8388608,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 1045,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 32768,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 1252,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 4194304,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 1260,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 4194304,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 1261,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 16384,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 1308,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 4194304,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 1316,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 4194304,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 1317,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 16384,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 1720,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 8388608,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 1721,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 32768,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 21076188,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 8388608,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 21076189,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 32768,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 21292501,
+      "format": "raw-after-properties",
+      "properties": 90,
+      "dictionary": 4194304,
+      "lc": 0,
+      "lp": 0,
+      "pb": 2,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 22870116,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 16777216,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 22870117,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 65536,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 29181837,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 16777216,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 29181838,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 65536,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 29182014,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 1048576,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 29497354,
+      "format": "raw-after-properties",
+      "properties": 0,
+      "dictionary": 16777216,
+      "lc": 0,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 29497358,
+      "format": "raw-after-properties",
+      "properties": 1,
+      "dictionary": 6144,
+      "lc": 1,
+      "lp": 0,
+      "pb": 0,
+      "error": "Corrupt input data"
+    },
+    {
+      "offset": 29497361,
+      "format": "alone",
+      "properties": 0,
+      "dictionary": 1572864,
+      "declared_size": 32768,
+      "error": "Corrupt input data"
+    }
+  ],
+  "dictionary_sizes": [
+    4096,
+    6144,
+    8192,
+    12288,
+    16384,
+    24576,
+    32768,
+    49152,
+    65536,
+    98304,
+    131072,
+    196608,
+    262144,
+    393216,
+    524288,
+    786432,
+    1048576,
+    1572864,
+    2097152,
+    3145728,
+    4194304,
+    6291456,
+    8388608,
+    12582912,
+    16777216,
+    25165824,
+    33554432,
+    50331648,
+    67108864
+  ],
+  "entropy_window_bytes": 65536,
+  "entropy_windows": [
+    {
+      "offset": 0,
+      "bytes": 65536,
+      "entropy": 6.330788676773727
+    },
+    {
+      "offset": 65536,
+      "bytes": 65536,
+      "entropy": 5.507869597630123
+    },
+    {
+      "offset": 131072,
+      "bytes": 65536,
+      "entropy": 5.67016721932346
+    },
+    {
+      "offset": 196608,
+      "bytes": 65536,
+      "entropy": 7.986847648883188
+    },
+    {
+      "offset": 262144,
+      "bytes": 65536,
+      "entropy": 7.9971808218490406
+    },
+    {
+      "offset": 327680,
+      "bytes": 65536,
+      "entropy": 7.996882613806738
+    },
+    {
+      "offset": 393216,
+      "bytes": 65536,
+      "entropy": 7.997103431512646
+    },
+    {
+      "offset": 458752,
+      "bytes": 65536,
+      "entropy": 7.997062796532953
+    },
+    {
+      "offset": 524288,
+      "bytes": 65536,
+      "entropy": 7.997259782963292
+    },
+    {
+      "offset": 589824,
+      "bytes": 65536,
+      "entropy": 7.99733638189135
+    },
+    {
+      "offset": 655360,
+      "bytes": 65536,
+      "entropy": 7.996948292130535
+    },
+    {
+      "offset": 720896,
+      "bytes": 65536,
+      "entropy": 7.997512405370529
+    },
+    {
+      "offset": 786432,
+      "bytes": 65536,
+      "entropy": 7.997681318103635
+    },
+    {
+      "offset": 851968,
+      "bytes": 65536,
+      "entropy": 7.997251486026328
+    },
+    {
+      "offset": 917504,
+      "bytes": 65536,
+      "entropy": 7.9970687738557995
+    },
+    {
+      "offset": 983040,
+      "bytes": 65536,
+      "entropy": 7.997699535251213
+    },
+    {
+      "offset": 1048576,
+      "bytes": 65536,
+      "entropy": 7.99746659226199
+    },
+    {
+      "offset": 1114112,
+      "bytes": 65536,
+      "entropy": 7.996934206096335
+    },
+    {
+      "offset": 1179648,
+      "bytes": 65536,
+      "entropy": 7.9969607694788305
+    },
+    {
+      "offset": 1245184,
+      "bytes": 65536,
+      "entropy": 7.99708103927661
+    },
+    {
+      "offset": 1310720,
+      "bytes": 65536,
+      "entropy": 7.996606418146544
+    },
+    {
+      "offset": 1376256,
+      "bytes": 65536,
+      "entropy": 7.996816059917888
+    },
+    {
+      "offset": 1441792,
+      "bytes": 65536,
+      "entropy": 7.997014782918829
+    },
+    {
+      "offset": 1507328,
+      "bytes": 65536,
+      "entropy": 7.997211499833395
+    },
+    {
+      "offset": 1572864,
+      "bytes": 65536,
+      "entropy": 7.997282258529974
+    },
+    {
+      "offset": 1638400,
+      "bytes": 65536,
+      "entropy": 7.997187619719402
+    },
+    {
+      "offset": 1703936,
+      "bytes": 65536,
+      "entropy": 7.997106409804503
+    },
+    {
+      "offset": 1769472,
+      "bytes": 65536,
+      "entropy": 7.996980404468163
+    },
+    {
+      "offset": 1835008,
+      "bytes": 65536,
+      "entropy": 7.997345159003567
+    },
+    {
+      "offset": 1900544,
+      "bytes": 65536,
+      "entropy": 7.997409856569537
+    },
+    {
+      "offset": 1966080,
+      "bytes": 65536,
+      "entropy": 7.99749125460385
+    },
+    {
+      "offset": 2031616,
+      "bytes": 65536,
+      "entropy": 7.9969394206418
+    },
+    {
+      "offset": 2097152,
+      "bytes": 65536,
+      "entropy": 7.997336562020671
+    },
+    {
+      "offset": 2162688,
+      "bytes": 65536,
+      "entropy": 7.9968893910230525
+    },
+    {
+      "offset": 2228224,
+      "bytes": 65536,
+      "entropy": 7.973424927404171
+    },
+    {
+      "offset": 2293760,
+      "bytes": 65536,
+      "entropy": 7.978236596455844
+    },
+    {
+      "offset": 2359296,
+      "bytes": 65536,
+      "entropy": 7.99725946906132
+    },
+    {
+      "offset": 2424832,
+      "bytes": 65536,
+      "entropy": 7.997565108104476
+    },
+    {
+      "offset": 2490368,
+      "bytes": 65536,
+      "entropy": 7.997186491121471
+    },
+    {
+      "offset": 2555904,
+      "bytes": 65536,
+      "entropy": 7.996700289123284
+    },
+    {
+      "offset": 2621440,
+      "bytes": 65536,
+      "entropy": 7.996704843568951
+    },
+    {
+      "offset": 2686976,
+      "bytes": 65536,
+      "entropy": 7.997453711162642
+    },
+    {
+      "offset": 2752512,
+      "bytes": 65536,
+      "entropy": 7.996866259200242
+    },
+    {
+      "offset": 2818048,
+      "bytes": 65536,
+      "entropy": 7.997130061624002
+    },
+    {
+      "offset": 2883584,
+      "bytes": 65536,
+      "entropy": 7.997161276784917
+    },
+    {
+      "offset": 2949120,
+      "bytes": 65536,
+      "entropy": 7.99746697001854
+    },
+    {
+      "offset": 3014656,
+      "bytes": 65536,
+      "entropy": 7.997498956112072
+    },
+    {
+      "offset": 3080192,
+      "bytes": 65536,
+      "entropy": 7.997681210206312
+    },
+    {
+      "offset": 3145728,
+      "bytes": 65536,
+      "entropy": 7.996471910067499
+    },
+    {
+      "offset": 3211264,
+      "bytes": 65536,
+      "entropy": 7.996901621645017
+    },
+    {
+      "offset": 3276800,
+      "bytes": 65536,
+      "entropy": 7.99693367085407
+    },
+    {
+      "offset": 3342336,
+      "bytes": 65536,
+      "entropy": 7.997043905507174
+    },
+    {
+      "offset": 3407872,
+      "bytes": 65536,
+      "entropy": 7.997073340771209
+    },
+    {
+      "offset": 3473408,
+      "bytes": 65536,
+      "entropy": 7.996963732349263
+    },
+    {
+      "offset": 3538944,
+      "bytes": 65536,
+      "entropy": 7.997071714731731
+    },
+    {
+      "offset": 3604480,
+      "bytes": 65536,
+      "entropy": 7.996986815392356
+    },
+    {
+      "offset": 3670016,
+      "bytes": 65536,
+      "entropy": 7.996973244585631
+    },
+    {
+      "offset": 3735552,
+      "bytes": 65536,
+      "entropy": 7.997152243382477
+    },
+    {
+      "offset": 3801088,
+      "bytes": 65536,
+      "entropy": 7.997539305603152
+    },
+    {
+      "offset": 3866624,
+      "bytes": 65536,
+      "entropy": 7.997194991451939
+    },
+    {
+      "offset": 3932160,
+      "bytes": 65536,
+      "entropy": 7.997399671995343
+    },
+    {
+      "offset": 3997696,
+      "bytes": 65536,
+      "entropy": 7.997036869861616
+    },
+    {
+      "offset": 4063232,
+      "bytes": 65536,
+      "entropy": 7.997663758358172
+    },
+    {
+      "offset": 4128768,
+      "bytes": 65536,
+      "entropy": 7.996991035765366
+    },
+    {
+      "offset": 4194304,
+      "bytes": 65536,
+      "entropy": 7.997407585835779
+    },
+    {
+      "offset": 4259840,
+      "bytes": 65536,
+      "entropy": 7.997320611787249
+    },
+    {
+      "offset": 4325376,
+      "bytes": 65536,
+      "entropy": 7.9970393106592566
+    },
+    {
+      "offset": 4390912,
+      "bytes": 65536,
+      "entropy": 7.997190667183189
+    },
+    {
+      "offset": 4456448,
+      "bytes": 65536,
+      "entropy": 7.997038533586183
+    },
+    {
+      "offset": 4521984,
+      "bytes": 65536,
+      "entropy": 7.997481676193145
+    },
+    {
+      "offset": 4587520,
+      "bytes": 65536,
+      "entropy": 7.997026395762327
+    },
+    {
+      "offset": 4653056,
+      "bytes": 65536,
+      "entropy": 7.996788205313494
+    },
+    {
+      "offset": 4718592,
+      "bytes": 65536,
+      "entropy": 7.997373146187282
+    },
+    {
+      "offset": 4784128,
+      "bytes": 65536,
+      "entropy": 7.99755978717478
+    },
+    {
+      "offset": 4849664,
+      "bytes": 65536,
+      "entropy": 7.997144449381639
+    },
+    {
+      "offset": 4915200,
+      "bytes": 65536,
+      "entropy": 7.99731647501491
+    },
+    {
+      "offset": 4980736,
+      "bytes": 65536,
+      "entropy": 7.997380153422371
+    },
+    {
+      "offset": 5046272,
+      "bytes": 65536,
+      "entropy": 7.9966942141576025
+    },
+    {
+      "offset": 5111808,
+      "bytes": 65536,
+      "entropy": 7.997246210572338
+    },
+    {
+      "offset": 5177344,
+      "bytes": 65536,
+      "entropy": 7.997042707584324
+    },
+    {
+      "offset": 5242880,
+      "bytes": 65536,
+      "entropy": 7.997299686472627
+    },
+    {
+      "offset": 5308416,
+      "bytes": 65536,
+      "entropy": 7.997551079628251
+    },
+    {
+      "offset": 5373952,
+      "bytes": 65536,
+      "entropy": 7.99722671683528
+    },
+    {
+      "offset": 5439488,
+      "bytes": 65536,
+      "entropy": 7.997083117851433
+    },
+    {
+      "offset": 5505024,
+      "bytes": 65536,
+      "entropy": 7.997173495511811
+    },
+    {
+      "offset": 5570560,
+      "bytes": 65536,
+      "entropy": 7.996936405621531
+    },
+    {
+      "offset": 5636096,
+      "bytes": 65536,
+      "entropy": 7.997290992070329
+    },
+    {
+      "offset": 5701632,
+      "bytes": 65536,
+      "entropy": 7.997021106142224
+    },
+    {
+      "offset": 5767168,
+      "bytes": 65536,
+      "entropy": 7.997093714726266
+    },
+    {
+      "offset": 5832704,
+      "bytes": 65536,
+      "entropy": 7.996746145019212
+    },
+    {
+      "offset": 5898240,
+      "bytes": 65536,
+      "entropy": 7.997330104275749
+    },
+    {
+      "offset": 5963776,
+      "bytes": 65536,
+      "entropy": 7.997100938971897
+    },
+    {
+      "offset": 6029312,
+      "bytes": 65536,
+      "entropy": 7.9974220673511835
+    },
+    {
+      "offset": 6094848,
+      "bytes": 65536,
+      "entropy": 7.997348905932655
+    },
+    {
+      "offset": 6160384,
+      "bytes": 65536,
+      "entropy": 7.9972084664192
+    },
+    {
+      "offset": 6225920,
+      "bytes": 65536,
+      "entropy": 7.996732824561314
+    },
+    {
+      "offset": 6291456,
+      "bytes": 65536,
+      "entropy": 7.997698255147603
+    },
+    {
+      "offset": 6356992,
+      "bytes": 65536,
+      "entropy": 7.997733928578404
+    },
+    {
+      "offset": 6422528,
+      "bytes": 65536,
+      "entropy": 7.996977150501651
+    },
+    {
+      "offset": 6488064,
+      "bytes": 65536,
+      "entropy": 7.997406723101285
+    },
+    {
+      "offset": 6553600,
+      "bytes": 65536,
+      "entropy": 7.9969967573754035
+    },
+    {
+      "offset": 6619136,
+      "bytes": 65536,
+      "entropy": 7.997044265248832
+    },
+    {
+      "offset": 6684672,
+      "bytes": 65536,
+      "entropy": 7.997349211361871
+    },
+    {
+      "offset": 6750208,
+      "bytes": 65536,
+      "entropy": 7.997247877268736
+    },
+    {
+      "offset": 6815744,
+      "bytes": 65536,
+      "entropy": 7.997418049424995
+    },
+    {
+      "offset": 6881280,
+      "bytes": 65536,
+      "entropy": 7.997149360590042
+    },
+    {
+      "offset": 6946816,
+      "bytes": 65536,
+      "entropy": 7.9972389004525954
+    },
+    {
+      "offset": 7012352,
+      "bytes": 65536,
+      "entropy": 7.997198780494572
+    },
+    {
+      "offset": 7077888,
+      "bytes": 65536,
+      "entropy": 7.996882015471529
+    },
+    {
+      "offset": 7143424,
+      "bytes": 65536,
+      "entropy": 7.997460013938056
+    },
+    {
+      "offset": 7208960,
+      "bytes": 65536,
+      "entropy": 7.9971785733257335
+    },
+    {
+      "offset": 7274496,
+      "bytes": 65536,
+      "entropy": 7.997491520460026
+    },
+    {
+      "offset": 7340032,
+      "bytes": 65536,
+      "entropy": 7.997109088781636
+    },
+    {
+      "offset": 7405568,
+      "bytes": 65536,
+      "entropy": 7.996973266415983
+    },
+    {
+      "offset": 7471104,
+      "bytes": 65536,
+      "entropy": 7.997379470200449
+    },
+    {
+      "offset": 7536640,
+      "bytes": 65536,
+      "entropy": 7.99740506252596
+    },
+    {
+      "offset": 7602176,
+      "bytes": 65536,
+      "entropy": 7.99686106456406
+    },
+    {
+      "offset": 7667712,
+      "bytes": 65536,
+      "entropy": 7.997410936455764
+    },
+    {
+      "offset": 7733248,
+      "bytes": 65536,
+      "entropy": 7.997115867400513
+    },
+    {
+      "offset": 7798784,
+      "bytes": 65536,
+      "entropy": 7.997065426740884
+    },
+    {
+      "offset": 7864320,
+      "bytes": 65536,
+      "entropy": 7.997158879202242
+    },
+    {
+      "offset": 7929856,
+      "bytes": 65536,
+      "entropy": 7.9967805195558865
+    },
+    {
+      "offset": 7995392,
+      "bytes": 65536,
+      "entropy": 7.997375787854177
+    },
+    {
+      "offset": 8060928,
+      "bytes": 65536,
+      "entropy": 7.9973955030695905
+    },
+    {
+      "offset": 8126464,
+      "bytes": 65536,
+      "entropy": 7.997546563819924
+    },
+    {
+      "offset": 8192000,
+      "bytes": 65536,
+      "entropy": 7.99741349143607
+    },
+    {
+      "offset": 8257536,
+      "bytes": 65536,
+      "entropy": 7.997536339030042
+    },
+    {
+      "offset": 8323072,
+      "bytes": 65536,
+      "entropy": 7.996975836363275
+    },
+    {
+      "offset": 8388608,
+      "bytes": 65536,
+      "entropy": 7.9975113241154085
+    },
+    {
+      "offset": 8454144,
+      "bytes": 65536,
+      "entropy": 7.996810690727616
+    },
+    {
+      "offset": 8519680,
+      "bytes": 65536,
+      "entropy": 7.99721634075967
+    },
+    {
+      "offset": 8585216,
+      "bytes": 65536,
+      "entropy": 7.9972193938587095
+    },
+    {
+      "offset": 8650752,
+      "bytes": 65536,
+      "entropy": 7.997109592247542
+    },
+    {
+      "offset": 8716288,
+      "bytes": 65536,
+      "entropy": 7.9970789971100995
+    },
+    {
+      "offset": 8781824,
+      "bytes": 65536,
+      "entropy": 7.996946329410413
+    },
+    {
+      "offset": 8847360,
+      "bytes": 65536,
+      "entropy": 7.996803059109974
+    },
+    {
+      "offset": 8912896,
+      "bytes": 65536,
+      "entropy": 7.996782391191755
+    },
+    {
+      "offset": 8978432,
+      "bytes": 65536,
+      "entropy": 7.997192202889653
+    },
+    {
+      "offset": 9043968,
+      "bytes": 65536,
+      "entropy": 7.996997949122183
+    },
+    {
+      "offset": 9109504,
+      "bytes": 65536,
+      "entropy": 7.996876942436726
+    },
+    {
+      "offset": 9175040,
+      "bytes": 65536,
+      "entropy": 7.997544875926134
+    },
+    {
+      "offset": 9240576,
+      "bytes": 65536,
+      "entropy": 7.997220766513377
+    },
+    {
+      "offset": 9306112,
+      "bytes": 65536,
+      "entropy": 7.997186642100943
+    },
+    {
+      "offset": 9371648,
+      "bytes": 65536,
+      "entropy": 7.996766020576605
+    },
+    {
+      "offset": 9437184,
+      "bytes": 65536,
+      "entropy": 7.997197877039929
+    },
+    {
+      "offset": 9502720,
+      "bytes": 65536,
+      "entropy": 7.9970143805726375
+    },
+    {
+      "offset": 9568256,
+      "bytes": 65536,
+      "entropy": 7.997098390296459
+    },
+    {
+      "offset": 9633792,
+      "bytes": 65536,
+      "entropy": 7.996975141651442
+    },
+    {
+      "offset": 9699328,
+      "bytes": 65536,
+      "entropy": 7.9967954473960425
+    },
+    {
+      "offset": 9764864,
+      "bytes": 65536,
+      "entropy": 7.996977978502152
+    },
+    {
+      "offset": 9830400,
+      "bytes": 65536,
+      "entropy": 7.997239601830932
+    },
+    {
+      "offset": 9895936,
+      "bytes": 65536,
+      "entropy": 7.997198021908763
+    },
+    {
+      "offset": 9961472,
+      "bytes": 65536,
+      "entropy": 7.997447960241107
+    },
+    {
+      "offset": 10027008,
+      "bytes": 65536,
+      "entropy": 7.997506736815042
+    },
+    {
+      "offset": 10092544,
+      "bytes": 65536,
+      "entropy": 7.9966331594173985
+    },
+    {
+      "offset": 10158080,
+      "bytes": 65536,
+      "entropy": 7.99714827100098
+    },
+    {
+      "offset": 10223616,
+      "bytes": 65536,
+      "entropy": 7.9971917759216815
+    },
+    {
+      "offset": 10289152,
+      "bytes": 65536,
+      "entropy": 7.997274714143662
+    },
+    {
+      "offset": 10354688,
+      "bytes": 65536,
+      "entropy": 7.997178201626788
+    },
+    {
+      "offset": 10420224,
+      "bytes": 65536,
+      "entropy": 7.996988565180149
+    },
+    {
+      "offset": 10485760,
+      "bytes": 65536,
+      "entropy": 7.996677462758634
+    },
+    {
+      "offset": 10551296,
+      "bytes": 65536,
+      "entropy": 7.996941363625813
+    },
+    {
+      "offset": 10616832,
+      "bytes": 65536,
+      "entropy": 7.997217063821543
+    },
+    {
+      "offset": 10682368,
+      "bytes": 65536,
+      "entropy": 7.996783802556325
+    },
+    {
+      "offset": 10747904,
+      "bytes": 65536,
+      "entropy": 7.997183285518946
+    },
+    {
+      "offset": 10813440,
+      "bytes": 65536,
+      "entropy": 7.997099691593918
+    },
+    {
+      "offset": 10878976,
+      "bytes": 65536,
+      "entropy": 7.997135019644663
+    },
+    {
+      "offset": 10944512,
+      "bytes": 65536,
+      "entropy": 7.997249876257902
+    },
+    {
+      "offset": 11010048,
+      "bytes": 65536,
+      "entropy": 7.997401407057228
+    },
+    {
+      "offset": 11075584,
+      "bytes": 65536,
+      "entropy": 7.9970018030286765
+    },
+    {
+      "offset": 11141120,
+      "bytes": 65536,
+      "entropy": 7.997044841692165
+    },
+    {
+      "offset": 11206656,
+      "bytes": 65536,
+      "entropy": 7.997035939846084
+    },
+    {
+      "offset": 11272192,
+      "bytes": 65536,
+      "entropy": 7.997257327116829
+    },
+    {
+      "offset": 11337728,
+      "bytes": 65536,
+      "entropy": 7.997329921439131
+    },
+    {
+      "offset": 11403264,
+      "bytes": 65536,
+      "entropy": 7.997249590504622
+    },
+    {
+      "offset": 11468800,
+      "bytes": 65536,
+      "entropy": 7.996928186610995
+    },
+    {
+      "offset": 11534336,
+      "bytes": 65536,
+      "entropy": 7.997457977422018
+    },
+    {
+      "offset": 11599872,
+      "bytes": 65536,
+      "entropy": 7.997325266469928
+    },
+    {
+      "offset": 11665408,
+      "bytes": 65536,
+      "entropy": 7.996641506567269
+    },
+    {
+      "offset": 11730944,
+      "bytes": 65536,
+      "entropy": 7.997274991610702
+    },
+    {
+      "offset": 11796480,
+      "bytes": 65536,
+      "entropy": 7.997107354516297
+    },
+    {
+      "offset": 11862016,
+      "bytes": 65536,
+      "entropy": 7.99691806995521
+    },
+    {
+      "offset": 11927552,
+      "bytes": 65536,
+      "entropy": 7.997308849434786
+    },
+    {
+      "offset": 11993088,
+      "bytes": 65536,
+      "entropy": 7.997482843364331
+    },
+    {
+      "offset": 12058624,
+      "bytes": 65536,
+      "entropy": 7.997054709287636
+    },
+    {
+      "offset": 12124160,
+      "bytes": 65536,
+      "entropy": 7.997184959897476
+    },
+    {
+      "offset": 12189696,
+      "bytes": 65536,
+      "entropy": 7.997269113528248
+    },
+    {
+      "offset": 12255232,
+      "bytes": 65536,
+      "entropy": 7.997231178112009
+    },
+    {
+      "offset": 12320768,
+      "bytes": 65536,
+      "entropy": 7.997295159403282
+    },
+    {
+      "offset": 12386304,
+      "bytes": 65536,
+      "entropy": 7.997187512264308
+    },
+    {
+      "offset": 12451840,
+      "bytes": 65536,
+      "entropy": 7.997062114236731
+    },
+    {
+      "offset": 12517376,
+      "bytes": 65536,
+      "entropy": 7.997433688973433
+    },
+    {
+      "offset": 12582912,
+      "bytes": 65536,
+      "entropy": 7.997355350377144
+    },
+    {
+      "offset": 12648448,
+      "bytes": 65536,
+      "entropy": 7.996967067074251
+    },
+    {
+      "offset": 12713984,
+      "bytes": 65536,
+      "entropy": 7.997262923820944
+    },
+    {
+      "offset": 12779520,
+      "bytes": 65536,
+      "entropy": 7.997219863880161
+    },
+    {
+      "offset": 12845056,
+      "bytes": 65536,
+      "entropy": 7.997171806873585
+    },
+    {
+      "offset": 12910592,
+      "bytes": 65536,
+      "entropy": 7.996890319059804
+    },
+    {
+      "offset": 12976128,
+      "bytes": 65536,
+      "entropy": 7.997298868804545
+    },
+    {
+      "offset": 13041664,
+      "bytes": 65536,
+      "entropy": 7.9970258584190095
+    },
+    {
+      "offset": 13107200,
+      "bytes": 65536,
+      "entropy": 7.997070926052935
+    },
+    {
+      "offset": 13172736,
+      "bytes": 65536,
+      "entropy": 7.996333870413385
+    },
+    {
+      "offset": 13238272,
+      "bytes": 65536,
+      "entropy": 7.997081616649801
+    },
+    {
+      "offset": 13303808,
+      "bytes": 65536,
+      "entropy": 7.99713366256901
+    },
+    {
+      "offset": 13369344,
+      "bytes": 65536,
+      "entropy": 7.997603616584279
+    },
+    {
+      "offset": 13434880,
+      "bytes": 65536,
+      "entropy": 7.9972675129789375
+    },
+    {
+      "offset": 13500416,
+      "bytes": 65536,
+      "entropy": 7.997231568468374
+    },
+    {
+      "offset": 13565952,
+      "bytes": 65536,
+      "entropy": 7.99710483211158
+    },
+    {
+      "offset": 13631488,
+      "bytes": 65536,
+      "entropy": 7.997545162239042
+    },
+    {
+      "offset": 13697024,
+      "bytes": 65536,
+      "entropy": 7.997208824832857
+    },
+    {
+      "offset": 13762560,
+      "bytes": 65536,
+      "entropy": 7.9971444210676506
+    },
+    {
+      "offset": 13828096,
+      "bytes": 65536,
+      "entropy": 7.996969946755446
+    },
+    {
+      "offset": 13893632,
+      "bytes": 65536,
+      "entropy": 7.997187460008579
+    },
+    {
+      "offset": 13959168,
+      "bytes": 65536,
+      "entropy": 7.996650395302181
+    },
+    {
+      "offset": 14024704,
+      "bytes": 65536,
+      "entropy": 7.997385001094968
+    },
+    {
+      "offset": 14090240,
+      "bytes": 65536,
+      "entropy": 7.9971008117685045
+    },
+    {
+      "offset": 14155776,
+      "bytes": 65536,
+      "entropy": 7.996725125369848
+    },
+    {
+      "offset": 14221312,
+      "bytes": 65536,
+      "entropy": 7.997293046333251
+    },
+    {
+      "offset": 14286848,
+      "bytes": 65536,
+      "entropy": 7.997704276338857
+    },
+    {
+      "offset": 14352384,
+      "bytes": 65536,
+      "entropy": 7.996718347580585
+    },
+    {
+      "offset": 14417920,
+      "bytes": 65536,
+      "entropy": 7.9970584646111975
+    },
+    {
+      "offset": 14483456,
+      "bytes": 65536,
+      "entropy": 7.9974127717023
+    },
+    {
+      "offset": 14548992,
+      "bytes": 65536,
+      "entropy": 7.997272749541655
+    },
+    {
+      "offset": 14614528,
+      "bytes": 65536,
+      "entropy": 7.997609183552641
+    },
+    {
+      "offset": 14680064,
+      "bytes": 65536,
+      "entropy": 7.997097386174409
+    },
+    {
+      "offset": 14745600,
+      "bytes": 65536,
+      "entropy": 7.9971814027634895
+    },
+    {
+      "offset": 14811136,
+      "bytes": 65536,
+      "entropy": 7.997089828352561
+    },
+    {
+      "offset": 14876672,
+      "bytes": 65536,
+      "entropy": 7.997172648709929
+    },
+    {
+      "offset": 14942208,
+      "bytes": 65536,
+      "entropy": 7.997247311429592
+    },
+    {
+      "offset": 15007744,
+      "bytes": 65536,
+      "entropy": 7.99713726771086
+    },
+    {
+      "offset": 15073280,
+      "bytes": 65536,
+      "entropy": 7.996671617672847
+    },
+    {
+      "offset": 15138816,
+      "bytes": 65536,
+      "entropy": 7.997470199299936
+    },
+    {
+      "offset": 15204352,
+      "bytes": 65536,
+      "entropy": 7.99702746351575
+    },
+    {
+      "offset": 15269888,
+      "bytes": 65536,
+      "entropy": 7.997081163413171
+    },
+    {
+      "offset": 15335424,
+      "bytes": 65536,
+      "entropy": 7.99715778106649
+    },
+    {
+      "offset": 15400960,
+      "bytes": 65536,
+      "entropy": 7.997238231523497
+    },
+    {
+      "offset": 15466496,
+      "bytes": 65536,
+      "entropy": 7.997490921930107
+    },
+    {
+      "offset": 15532032,
+      "bytes": 65536,
+      "entropy": 7.982906876408631
+    },
+    {
+      "offset": 15597568,
+      "bytes": 65536,
+      "entropy": 7.997267247513043
+    },
+    {
+      "offset": 15663104,
+      "bytes": 65536,
+      "entropy": 7.997422371429006
+    },
+    {
+      "offset": 15728640,
+      "bytes": 65536,
+      "entropy": 7.996594477761719
+    },
+    {
+      "offset": 15794176,
+      "bytes": 65536,
+      "entropy": 7.997478014814534
+    },
+    {
+      "offset": 15859712,
+      "bytes": 65536,
+      "entropy": 7.99737813924261
+    },
+    {
+      "offset": 15925248,
+      "bytes": 65536,
+      "entropy": 7.997190453774732
+    },
+    {
+      "offset": 15990784,
+      "bytes": 65536,
+      "entropy": 7.9971516406270355
+    },
+    {
+      "offset": 16056320,
+      "bytes": 65536,
+      "entropy": 7.997245972808458
+    },
+    {
+      "offset": 16121856,
+      "bytes": 65536,
+      "entropy": 7.997133910994001
+    },
+    {
+      "offset": 16187392,
+      "bytes": 65536,
+      "entropy": 7.997242979231121
+    },
+    {
+      "offset": 16252928,
+      "bytes": 65536,
+      "entropy": 7.996868161404201
+    },
+    {
+      "offset": 16318464,
+      "bytes": 65536,
+      "entropy": 7.997334873354547
+    },
+    {
+      "offset": 16384000,
+      "bytes": 65536,
+      "entropy": 7.9976361841022605
+    },
+    {
+      "offset": 16449536,
+      "bytes": 65536,
+      "entropy": 7.997363583816941
+    },
+    {
+      "offset": 16515072,
+      "bytes": 65536,
+      "entropy": 7.997096811717466
+    },
+    {
+      "offset": 16580608,
+      "bytes": 65536,
+      "entropy": 7.997372005608727
+    },
+    {
+      "offset": 16646144,
+      "bytes": 65536,
+      "entropy": 7.997206738631596
+    },
+    {
+      "offset": 16711680,
+      "bytes": 65536,
+      "entropy": 7.997263541285495
+    },
+    {
+      "offset": 16777216,
+      "bytes": 65536,
+      "entropy": 7.997191225595225
+    },
+    {
+      "offset": 16842752,
+      "bytes": 65536,
+      "entropy": 7.997535363339248
+    },
+    {
+      "offset": 16908288,
+      "bytes": 65536,
+      "entropy": 7.996846262427229
+    },
+    {
+      "offset": 16973824,
+      "bytes": 65536,
+      "entropy": 7.996919638919544
+    },
+    {
+      "offset": 17039360,
+      "bytes": 65536,
+      "entropy": 7.9973706818544565
+    },
+    {
+      "offset": 17104896,
+      "bytes": 65536,
+      "entropy": 7.996878794809768
+    },
+    {
+      "offset": 17170432,
+      "bytes": 65536,
+      "entropy": 7.997449887827202
+    },
+    {
+      "offset": 17235968,
+      "bytes": 65536,
+      "entropy": 7.997326162793629
+    },
+    {
+      "offset": 17301504,
+      "bytes": 65536,
+      "entropy": 7.997212041413709
+    },
+    {
+      "offset": 17367040,
+      "bytes": 65536,
+      "entropy": 7.99736880244449
+    },
+    {
+      "offset": 17432576,
+      "bytes": 65536,
+      "entropy": 7.99738743223091
+    },
+    {
+      "offset": 17498112,
+      "bytes": 65536,
+      "entropy": 7.9969734271903725
+    },
+    {
+      "offset": 17563648,
+      "bytes": 65536,
+      "entropy": 7.997402718527847
+    },
+    {
+      "offset": 17629184,
+      "bytes": 65536,
+      "entropy": 7.996896928609216
+    },
+    {
+      "offset": 17694720,
+      "bytes": 65536,
+      "entropy": 7.997276093758444
+    },
+    {
+      "offset": 17760256,
+      "bytes": 65536,
+      "entropy": 7.997110855838065
+    },
+    {
+      "offset": 17825792,
+      "bytes": 65536,
+      "entropy": 7.996931500732033
+    },
+    {
+      "offset": 17891328,
+      "bytes": 65536,
+      "entropy": 7.997239699008277
+    },
+    {
+      "offset": 17956864,
+      "bytes": 65536,
+      "entropy": 7.997599495643049
+    },
+    {
+      "offset": 18022400,
+      "bytes": 65536,
+      "entropy": 7.9969498933074785
+    },
+    {
+      "offset": 18087936,
+      "bytes": 65536,
+      "entropy": 7.996729489739971
+    },
+    {
+      "offset": 18153472,
+      "bytes": 65536,
+      "entropy": 7.997163664866739
+    },
+    {
+      "offset": 18219008,
+      "bytes": 65536,
+      "entropy": 7.9968733760137605
+    },
+    {
+      "offset": 18284544,
+      "bytes": 65536,
+      "entropy": 7.997334721456444
+    },
+    {
+      "offset": 18350080,
+      "bytes": 65536,
+      "entropy": 7.996588752051801
+    },
+    {
+      "offset": 18415616,
+      "bytes": 65536,
+      "entropy": 7.997162466079262
+    },
+    {
+      "offset": 18481152,
+      "bytes": 65536,
+      "entropy": 7.996968239135601
+    },
+    {
+      "offset": 18546688,
+      "bytes": 65536,
+      "entropy": 7.997259418112909
+    },
+    {
+      "offset": 18612224,
+      "bytes": 65536,
+      "entropy": 7.997180223627913
+    },
+    {
+      "offset": 18677760,
+      "bytes": 65536,
+      "entropy": 7.997408153968854
+    },
+    {
+      "offset": 18743296,
+      "bytes": 65536,
+      "entropy": 7.996793859160618
+    },
+    {
+      "offset": 18808832,
+      "bytes": 65536,
+      "entropy": 7.997288473678371
+    },
+    {
+      "offset": 18874368,
+      "bytes": 65536,
+      "entropy": 7.996817770792148
+    },
+    {
+      "offset": 18939904,
+      "bytes": 65536,
+      "entropy": 7.997290561134184
+    },
+    {
+      "offset": 19005440,
+      "bytes": 65536,
+      "entropy": 7.997323525097666
+    },
+    {
+      "offset": 19070976,
+      "bytes": 65536,
+      "entropy": 7.997374765850431
+    },
+    {
+      "offset": 19136512,
+      "bytes": 65536,
+      "entropy": 7.997336796803002
+    },
+    {
+      "offset": 19202048,
+      "bytes": 65536,
+      "entropy": 7.996614124603831
+    },
+    {
+      "offset": 19267584,
+      "bytes": 65536,
+      "entropy": 7.997165870215481
+    },
+    {
+      "offset": 19333120,
+      "bytes": 65536,
+      "entropy": 7.997624998728501
+    },
+    {
+      "offset": 19398656,
+      "bytes": 65536,
+      "entropy": 7.997324469265008
+    },
+    {
+      "offset": 19464192,
+      "bytes": 65536,
+      "entropy": 7.996740903893755
+    },
+    {
+      "offset": 19529728,
+      "bytes": 65536,
+      "entropy": 7.997583037422134
+    },
+    {
+      "offset": 19595264,
+      "bytes": 65536,
+      "entropy": 7.997053196767206
+    },
+    {
+      "offset": 19660800,
+      "bytes": 65536,
+      "entropy": 7.997214162669088
+    },
+    {
+      "offset": 19726336,
+      "bytes": 65536,
+      "entropy": 7.996830428467655
+    },
+    {
+      "offset": 19791872,
+      "bytes": 65536,
+      "entropy": 7.997155536276079
+    },
+    {
+      "offset": 19857408,
+      "bytes": 65536,
+      "entropy": 7.996836699755813
+    },
+    {
+      "offset": 19922944,
+      "bytes": 65536,
+      "entropy": 7.996843939390961
+    },
+    {
+      "offset": 19988480,
+      "bytes": 65536,
+      "entropy": 7.99726488300137
+    },
+    {
+      "offset": 20054016,
+      "bytes": 65536,
+      "entropy": 7.997169448886317
+    },
+    {
+      "offset": 20119552,
+      "bytes": 65536,
+      "entropy": 7.996977463727427
+    },
+    {
+      "offset": 20185088,
+      "bytes": 65536,
+      "entropy": 7.987238746238759
+    },
+    {
+      "offset": 20250624,
+      "bytes": 65536,
+      "entropy": 7.9898517350275995
+    },
+    {
+      "offset": 20316160,
+      "bytes": 65536,
+      "entropy": 7.9974100806425925
+    },
+    {
+      "offset": 20381696,
+      "bytes": 65536,
+      "entropy": 7.997311867953807
+    },
+    {
+      "offset": 20447232,
+      "bytes": 65536,
+      "entropy": 7.997663542252365
+    },
+    {
+      "offset": 20512768,
+      "bytes": 65536,
+      "entropy": 7.997446489639497
+    },
+    {
+      "offset": 20578304,
+      "bytes": 65536,
+      "entropy": 7.972696331674869
+    },
+    {
+      "offset": 20643840,
+      "bytes": 65536,
+      "entropy": 7.99504446236657
+    },
+    {
+      "offset": 20709376,
+      "bytes": 65536,
+      "entropy": 7.99724582216611
+    },
+    {
+      "offset": 20774912,
+      "bytes": 65536,
+      "entropy": 7.99710052665808
+    },
+    {
+      "offset": 20840448,
+      "bytes": 65536,
+      "entropy": 7.997312160966866
+    },
+    {
+      "offset": 20905984,
+      "bytes": 65536,
+      "entropy": 7.9845515209367415
+    },
+    {
+      "offset": 20971520,
+      "bytes": 65536,
+      "entropy": 7.97078975565139
+    },
+    {
+      "offset": 21037056,
+      "bytes": 65536,
+      "entropy": 7.959477219485599
+    },
+    {
+      "offset": 21102592,
+      "bytes": 65536,
+      "entropy": 7.960778910626875
+    },
+    {
+      "offset": 21168128,
+      "bytes": 65536,
+      "entropy": 7.967598242629649
+    },
+    {
+      "offset": 21233664,
+      "bytes": 65536,
+      "entropy": 7.9706163522243605
+    },
+    {
+      "offset": 21299200,
+      "bytes": 65536,
+      "entropy": 6.2382584387946345
+    },
+    {
+      "offset": 21364736,
+      "bytes": 65536,
+      "entropy": 5.92700866721835
+    },
+    {
+      "offset": 21430272,
+      "bytes": 65536,
+      "entropy": 5.96554166677835
+    },
+    {
+      "offset": 21495808,
+      "bytes": 65536,
+      "entropy": 5.943521223060814
+    },
+    {
+      "offset": 21561344,
+      "bytes": 65536,
+      "entropy": 5.926518854030306
+    },
+    {
+      "offset": 21626880,
+      "bytes": 65536,
+      "entropy": 5.9592838986963885
+    },
+    {
+      "offset": 21692416,
+      "bytes": 65536,
+      "entropy": 5.94408649710181
+    },
+    {
+      "offset": 21757952,
+      "bytes": 65536,
+      "entropy": 5.962130305971533
+    },
+    {
+      "offset": 21823488,
+      "bytes": 65536,
+      "entropy": 5.983370533169485
+    },
+    {
+      "offset": 21889024,
+      "bytes": 65536,
+      "entropy": 5.992816762654505
+    },
+    {
+      "offset": 21954560,
+      "bytes": 65536,
+      "entropy": 5.983780695424763
+    },
+    {
+      "offset": 22020096,
+      "bytes": 65536,
+      "entropy": 5.993799526061094
+    },
+    {
+      "offset": 22085632,
+      "bytes": 65536,
+      "entropy": 5.977209017586658
+    },
+    {
+      "offset": 22151168,
+      "bytes": 65536,
+      "entropy": 5.980561358910823
+    },
+    {
+      "offset": 22216704,
+      "bytes": 65536,
+      "entropy": 5.969880732996388
+    },
+    {
+      "offset": 22282240,
+      "bytes": 65536,
+      "entropy": 5.983662929235895
+    },
+    {
+      "offset": 22347776,
+      "bytes": 65536,
+      "entropy": 5.9677988624243605
+    },
+    {
+      "offset": 22413312,
+      "bytes": 65536,
+      "entropy": 5.970382145439616
+    },
+    {
+      "offset": 22478848,
+      "bytes": 65536,
+      "entropy": 5.946103120035588
+    },
+    {
+      "offset": 22544384,
+      "bytes": 65536,
+      "entropy": 5.968363617107523
+    },
+    {
+      "offset": 22609920,
+      "bytes": 65536,
+      "entropy": 5.942333673300762
+    },
+    {
+      "offset": 22675456,
+      "bytes": 65536,
+      "entropy": 5.954557443418139
+    },
+    {
+      "offset": 22740992,
+      "bytes": 65536,
+      "entropy": 5.942167141270945
+    },
+    {
+      "offset": 22806528,
+      "bytes": 65536,
+      "entropy": 6.026549215567167
+    },
+    {
+      "offset": 22872064,
+      "bytes": 65536,
+      "entropy": 7.888509295470417
+    },
+    {
+      "offset": 22937600,
+      "bytes": 65536,
+      "entropy": 7.223145187666087
+    },
+    {
+      "offset": 23003136,
+      "bytes": 65536,
+      "entropy": 7.2620283477503005
+    },
+    {
+      "offset": 23068672,
+      "bytes": 65536,
+      "entropy": 7.234149699128701
+    },
+    {
+      "offset": 23134208,
+      "bytes": 65536,
+      "entropy": 7.218970595248825
+    },
+    {
+      "offset": 23199744,
+      "bytes": 65536,
+      "entropy": 7.212757494340074
+    },
+    {
+      "offset": 23265280,
+      "bytes": 65536,
+      "entropy": 7.260671071245093
+    },
+    {
+      "offset": 23330816,
+      "bytes": 65536,
+      "entropy": 7.240184542427546
+    },
+    {
+      "offset": 23396352,
+      "bytes": 65536,
+      "entropy": 7.23267268528746
+    },
+    {
+      "offset": 23461888,
+      "bytes": 65536,
+      "entropy": 7.214132914727353
+    },
+    {
+      "offset": 23527424,
+      "bytes": 65536,
+      "entropy": 7.227119157338197
+    },
+    {
+      "offset": 23592960,
+      "bytes": 65536,
+      "entropy": 7.212691179444895
+    },
+    {
+      "offset": 23658496,
+      "bytes": 65536,
+      "entropy": 7.210528861677345
+    },
+    {
+      "offset": 23724032,
+      "bytes": 65536,
+      "entropy": 7.24211107412477
+    },
+    {
+      "offset": 23789568,
+      "bytes": 65536,
+      "entropy": 7.234372903927865
+    },
+    {
+      "offset": 23855104,
+      "bytes": 65536,
+      "entropy": 7.212728996236916
+    },
+    {
+      "offset": 23920640,
+      "bytes": 65536,
+      "entropy": 7.222330283019879
+    },
+    {
+      "offset": 23986176,
+      "bytes": 65536,
+      "entropy": 7.212576776037041
+    },
+    {
+      "offset": 24051712,
+      "bytes": 65536,
+      "entropy": 7.216030302236864
+    },
+    {
+      "offset": 24117248,
+      "bytes": 65536,
+      "entropy": 7.236010091660724
+    },
+    {
+      "offset": 24182784,
+      "bytes": 65536,
+      "entropy": 7.257375966414147
+    },
+    {
+      "offset": 24248320,
+      "bytes": 65536,
+      "entropy": 7.214504041406555
+    },
+    {
+      "offset": 24313856,
+      "bytes": 65536,
+      "entropy": 7.272953984371311
+    },
+    {
+      "offset": 24379392,
+      "bytes": 65536,
+      "entropy": 7.23077353513062
+    },
+    {
+      "offset": 24444928,
+      "bytes": 65536,
+      "entropy": 7.230044111156826
+    },
+    {
+      "offset": 24510464,
+      "bytes": 65536,
+      "entropy": 7.2288097497431565
+    },
+    {
+      "offset": 24576000,
+      "bytes": 65536,
+      "entropy": 7.245820019396458
+    },
+    {
+      "offset": 24641536,
+      "bytes": 65536,
+      "entropy": 7.23330396097832
+    },
+    {
+      "offset": 24707072,
+      "bytes": 65536,
+      "entropy": 7.211805758266744
+    },
+    {
+      "offset": 24772608,
+      "bytes": 65536,
+      "entropy": 7.257773582386192
+    },
+    {
+      "offset": 24838144,
+      "bytes": 65536,
+      "entropy": 7.227252407951601
+    },
+    {
+      "offset": 24903680,
+      "bytes": 65536,
+      "entropy": 7.221548284617808
+    },
+    {
+      "offset": 24969216,
+      "bytes": 65536,
+      "entropy": 7.219973644654912
+    },
+    {
+      "offset": 25034752,
+      "bytes": 65536,
+      "entropy": 7.2322499519462955
+    },
+    {
+      "offset": 25100288,
+      "bytes": 65536,
+      "entropy": 7.225453193197507
+    },
+    {
+      "offset": 25165824,
+      "bytes": 65536,
+      "entropy": 7.235655528238043
+    },
+    {
+      "offset": 25231360,
+      "bytes": 65536,
+      "entropy": 7.277404665987661
+    },
+    {
+      "offset": 25296896,
+      "bytes": 65536,
+      "entropy": 7.335132582118274
+    },
+    {
+      "offset": 25362432,
+      "bytes": 65536,
+      "entropy": 7.270667154315321
+    },
+    {
+      "offset": 25427968,
+      "bytes": 65536,
+      "entropy": 7.3136479742645975
+    },
+    {
+      "offset": 25493504,
+      "bytes": 65536,
+      "entropy": 7.2786554583394425
+    },
+    {
+      "offset": 25559040,
+      "bytes": 65536,
+      "entropy": 7.279321615003351
+    },
+    {
+      "offset": 25624576,
+      "bytes": 65536,
+      "entropy": 7.2840673017530095
+    },
+    {
+      "offset": 25690112,
+      "bytes": 65536,
+      "entropy": 7.247057595185059
+    },
+    {
+      "offset": 25755648,
+      "bytes": 65536,
+      "entropy": 7.290088848633426
+    },
+    {
+      "offset": 25821184,
+      "bytes": 65536,
+      "entropy": 7.333508230123347
+    },
+    {
+      "offset": 25886720,
+      "bytes": 65536,
+      "entropy": 7.265879275455572
+    },
+    {
+      "offset": 25952256,
+      "bytes": 65536,
+      "entropy": 7.312804527119274
+    },
+    {
+      "offset": 26017792,
+      "bytes": 65536,
+      "entropy": 7.295460178328091
+    },
+    {
+      "offset": 26083328,
+      "bytes": 65536,
+      "entropy": 7.264953064445232
+    },
+    {
+      "offset": 26148864,
+      "bytes": 65536,
+      "entropy": 7.262407490334592
+    },
+    {
+      "offset": 26214400,
+      "bytes": 65536,
+      "entropy": 7.258271548816307
+    },
+    {
+      "offset": 26279936,
+      "bytes": 65536,
+      "entropy": 7.367392367541348
+    },
+    {
+      "offset": 26345472,
+      "bytes": 65536,
+      "entropy": 7.272735402036375
+    },
+    {
+      "offset": 26411008,
+      "bytes": 65536,
+      "entropy": 7.246887565484724
+    },
+    {
+      "offset": 26476544,
+      "bytes": 65536,
+      "entropy": 7.265263582388919
+    },
+    {
+      "offset": 26542080,
+      "bytes": 65536,
+      "entropy": 7.231698805075246
+    },
+    {
+      "offset": 26607616,
+      "bytes": 65536,
+      "entropy": 7.244600031577271
+    },
+    {
+      "offset": 26673152,
+      "bytes": 65536,
+      "entropy": 7.256869542415653
+    },
+    {
+      "offset": 26738688,
+      "bytes": 65536,
+      "entropy": 7.232938941407544
+    },
+    {
+      "offset": 26804224,
+      "bytes": 65536,
+      "entropy": 7.262381155399425
+    },
+    {
+      "offset": 26869760,
+      "bytes": 65536,
+      "entropy": 7.247718586607404
+    },
+    {
+      "offset": 26935296,
+      "bytes": 65536,
+      "entropy": 7.239904848825777
+    },
+    {
+      "offset": 27000832,
+      "bytes": 65536,
+      "entropy": 7.244903717510235
+    },
+    {
+      "offset": 27066368,
+      "bytes": 65536,
+      "entropy": 7.256908671884395
+    },
+    {
+      "offset": 27131904,
+      "bytes": 65536,
+      "entropy": 7.257870000782839
+    },
+    {
+      "offset": 27197440,
+      "bytes": 65536,
+      "entropy": 7.255729236892593
+    },
+    {
+      "offset": 27262976,
+      "bytes": 65536,
+      "entropy": 7.219438517180959
+    },
+    {
+      "offset": 27328512,
+      "bytes": 65536,
+      "entropy": 7.2286211182848605
+    },
+    {
+      "offset": 27394048,
+      "bytes": 65536,
+      "entropy": 7.238082918142823
+    },
+    {
+      "offset": 27459584,
+      "bytes": 65536,
+      "entropy": 7.241131397132979
+    },
+    {
+      "offset": 27525120,
+      "bytes": 65536,
+      "entropy": 7.2321236386904175
+    },
+    {
+      "offset": 27590656,
+      "bytes": 65536,
+      "entropy": 7.223499407581119
+    },
+    {
+      "offset": 27656192,
+      "bytes": 65536,
+      "entropy": 7.240481027104216
+    },
+    {
+      "offset": 27721728,
+      "bytes": 65536,
+      "entropy": 7.241850908316416
+    },
+    {
+      "offset": 27787264,
+      "bytes": 65536,
+      "entropy": 7.242315228710094
+    },
+    {
+      "offset": 27852800,
+      "bytes": 65536,
+      "entropy": 7.202493563076214
+    },
+    {
+      "offset": 27918336,
+      "bytes": 65536,
+      "entropy": 7.247656567918382
+    },
+    {
+      "offset": 27983872,
+      "bytes": 65536,
+      "entropy": 7.216136542634702
+    },
+    {
+      "offset": 28049408,
+      "bytes": 65536,
+      "entropy": 7.225734723932209
+    },
+    {
+      "offset": 28114944,
+      "bytes": 65536,
+      "entropy": 7.231610482776808
+    },
+    {
+      "offset": 28180480,
+      "bytes": 65536,
+      "entropy": 7.261052800528529
+    },
+    {
+      "offset": 28246016,
+      "bytes": 65536,
+      "entropy": 7.222017771913368
+    },
+    {
+      "offset": 28311552,
+      "bytes": 65536,
+      "entropy": 7.191947777541386
+    },
+    {
+      "offset": 28377088,
+      "bytes": 65536,
+      "entropy": 7.258023578277598
+    },
+    {
+      "offset": 28442624,
+      "bytes": 65536,
+      "entropy": 7.194208111049254
+    },
+    {
+      "offset": 28508160,
+      "bytes": 65536,
+      "entropy": 7.231902045415037
+    },
+    {
+      "offset": 28573696,
+      "bytes": 65536,
+      "entropy": 7.24059915206713
+    },
+    {
+      "offset": 28639232,
+      "bytes": 65536,
+      "entropy": 7.221596797211268
+    },
+    {
+      "offset": 28704768,
+      "bytes": 65536,
+      "entropy": 7.21306888108052
+    },
+    {
+      "offset": 28770304,
+      "bytes": 65536,
+      "entropy": 7.2725894197599095
+    },
+    {
+      "offset": 28835840,
+      "bytes": 65536,
+      "entropy": 7.220902371588994
+    },
+    {
+      "offset": 28901376,
+      "bytes": 65536,
+      "entropy": 7.216053888940496
+    },
+    {
+      "offset": 28966912,
+      "bytes": 65536,
+      "entropy": 7.2169303874554345
+    },
+    {
+      "offset": 29032448,
+      "bytes": 65536,
+      "entropy": 7.196939254133454
+    },
+    {
+      "offset": 29097984,
+      "bytes": 65536,
+      "entropy": 7.216777004495799
+    },
+    {
+      "offset": 29163520,
+      "bytes": 65536,
+      "entropy": 6.903241347686549
+    },
+    {
+      "offset": 29229056,
+      "bytes": 65536,
+      "entropy": 6.439049978927137
+    },
+    {
+      "offset": 29294592,
+      "bytes": 65536,
+      "entropy": 6.238322923668969
+    },
+    {
+      "offset": 29360128,
+      "bytes": 65536,
+      "entropy": 6.487428904376898
+    },
+    {
+      "offset": 29425664,
+      "bytes": 65536,
+      "entropy": 6.341134992927628
+    },
+    {
+      "offset": 29491200,
+      "bytes": 7168,
+      "entropy": 5.966027332910794
+    }
+  ],
+  "limits": {
+    "input_per_candidate": 8388608,
+    "output_per_candidate": 4194304,
+    "decoder_memory_limit": 134217728
+  },
+  "scope": "Standard LZMA-alone, properties-prefixed raw LZMA1 and XZ candidates only. Custom containers or transformed headers remain outside this check."
+}

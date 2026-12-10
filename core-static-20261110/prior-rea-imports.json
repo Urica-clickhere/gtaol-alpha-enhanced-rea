@@ -1,0 +1,391 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"evidence_id\":\"ev_56a60bc2f2d9aff2c8922ffa2e64bfe6393e5c2c6b96f331810334ede1bc26ad\",\"subject\":{\"name\":\"Alpha_Enhanced.dll\",\"digest\":{\"sha256\":\"8e3563c7473aa332bad14353ef5ea0b45cd3690913db3b2223b787ba557844ef\"},\"local_path\":\"C:\\\\Alpha_Enhanced\\\\Alpha_Enhanced.dll\",\"format\":\"pe\",\"architecture\":\"x86_64\"},\"provider\":{\"id\":\"rea-pe-imports\",\"name\":\"REA PE import parser\",\"version\":\"1\"},\"analysis_profile\":null,\"predicate_type\":\"rea.analysis\",\"operation\":\"inspect_pe_imports\",\"parameters\":{\"path\":\"C:\\\\Alpha_Enhanced\\\\Alpha_Enhanced.dll\",\"max_file_bytes\":67108864,\"max_dlls\":256,\"max_functions\":8192},\"raw_result\":null,\"normalized_result\":{\"artifact\":{\"path\":\"C:\\\\Alpha_Enhanced\\\\Alpha_Enhanced.dll\",\"sha256\":\"8e3563c7473aa332bad14353ef5ea0b45cd3690913db3b2223b787ba557844ef\",\"bytes\":29498368},\"format\":\"pe32-plus\",\"machine\":34404,\"bits\":64,\"architecture\":\"amd64\",\"import_directory\":{\"rva\":75976664,\"size\":240,\"locations\":[{\"offset\":21075928,\"bytes\":240}]},\"delay_import_directory\":{\"rva\":77770856,\"size\":64,\"locations\":[{\"offset\":22870120,\"bytes\":64}]},\"imports\":[{\"index\":0,\"name\":\"dbghelp.dll\",\"name_rva\":55100606,\"original_first_thunk_rva\":75976904,\"first_thunk_rva\":54898688,\"time_date_stamp\":0,\"forwarder_chain\":0,\"location\":{\"offset\":21075928,\"bytes\":20},\"functions\":[{\"hint\":0,\"name\":\"SymCleanup\",\"ordinal\":null,\"ilt_rva\":75976904,\"iat_rva\":54898688,\"thunk_hex\":\"4802e76\"}]},{\"index\":1,\"name\":\"WS2_32.dll\",\"name_rva\":75502668,\"original_first_thunk_rva\":75976920,\"first_thunk_rva\":54898704,\"time_date_stamp\":0,\"forwarder_chain\":0,\"location\":{\"offset\":21075948,\"bytes\":20},\"functions\":[{\"hint\":null,\"name\":null,\"ordinal\":115,\"ilt_rva\":75976920,\"iat_rva\":54898704,\"thunk_hex\":\"8000000000000073\"}]},{\"index\":2,\"name\":\"CRYPT32.dll\",\"name_rva\":57191712,\"original_first_thunk_rva\":75976936,\"first_thunk_rva\":54898720,\"time_date_stamp\":0,\"forwarder_chain\":0,\"location\":{\"offset\":21075968,\"bytes\":20},\"functions\":[{\"hint\":0,\"name\":\"CertFindExtension\",\"ordinal\":null,\"ilt_rva\":75976936,\"iat_rva\":54898720,\"thunk_hex\":\"48850ec\"}]},{\"index\":3,\"name\":\"bcrypt.dll\",\"name_rva\":75837020,\"original_first_thunk_rva\":75976952,\"first_thunk_rva\":54898736,\"time_date_stamp\":0,\"forwarder_chain\":0,\"location\":{\"offset\":21075988,\"bytes\":20},\"functions\":[{\"hint\":0,\"name\":\"BCryptOpenAlgorithmProvider\",\"ordinal\":null,\"ilt_rva\":75976952,\"iat_rva\":54898736,\"thunk_hex\":\"48ac464\"}]},{\"index\":4,\"name\":\"KERNEL32.dll\",\"name_rva\":57196234,\"original_first_thunk_rva\":75976968,\"first_thunk_rva\":54898752,\"time_date_stamp\":0,\"forwarder_chain\":0,\"location\":{\"offset\":21076008,\"bytes\":20},\"functions\":[{\"hint\":0,\"name\":\"TlsAlloc\",\"ordinal\":null,\"ilt_rva\":75976968,\"iat_rva\":54898752,\"thunk_hex\":\"489a930\"}]},{\"index\":5,\"name\":\"USER32.dll\",\"name_rva\":77815794,\"original_first_thunk_rva\":75976984,\"first_thunk_rva\":54898768,\"time_date_stamp\":0,\"forwarder_chain\":0,\"location\":{\"offset\":21076028,\"bytes\":20},\"functions\":[{\"hint\":0,\"name\":\"LoadCursorA\",\"ordinal\":null,\"ilt_rva\":75976984,\"iat_rva\":54898768,\"thunk_hex\":\"432ee86\"}]},{\"index\":6,\"name\":\"SHELL32.dll\",\"name_rva\":76024480,\"original_first_thunk_rva\":75977000,\"first_thunk_rva\":54898784,\"time_date_stamp\":0,\"forwarder_chain\":0,\"location\":{\"offset\":21076048,\"bytes\":20},\"functions\":[{\"hint\":0,\"name\":\"SHGetFolderPathW\",\"ordinal\":null,\"ilt_rva\":75977000,\"iat_rva\":54898784,\"thunk_hex\":\"4334eca\"}]},{\"index\":7,\"name\":\"ADVAPI32.dll\",\"name_rva\":75887420,\"original_first_thunk_rva\":75977016,\"first_thunk_rva\":54898800,\"time_date_stamp\":0,\"forwarder_chain\":0,\"location\":{\"offset\":21076068,\"bytes\":20},\"functions\":[{\"hint\":0,\"name\":\"LookupAccountNameA\",\"ordinal\":null,\"ilt_rva\":75977016,\"iat_rva\":54898800,\"thunk_hex\":\"367c252\"}]},{\"index\":8,\"name\":\"IMM32.dll\",\"name_rva\":75152896,\"original_first_thunk_rva\":75977032,\"first_thunk_rva\":54898816,\"time_date_stamp\":0,\"forwarder_chain\":0,\"location\":{\"offset\":21076088,\"bytes\":20},\"functions\":[{\"hint\":0,\"name\":\"ImmSetCandidateWindow\",\"ordinal\":null,\"ilt_rva\":75977032,\"iat_rva\":54898816,\"thunk_hex\":\"47a82de\"}]},{\"index\":9,\"name\":\"WINMM.dll\",\"name_rva\":70473702,\"original_first_thunk_rva\":75977048,\"first_thunk_rva\":54898832,\"time_date_stamp\":0,\"forwarder_chain\":0,\"location\":{\"offset\":21076108,\"bytes\":20},\"functions\":[{\"hint\":0,\"name\":\"timeGetTime\",\"ordinal\":null,\"ilt_rva\":75977048,\"iat_rva\":54898832,\"thunk_hex\":\"368625c\"}]},{\"index\":10,\"name\":\"IPHLPAPI.DLL\",\"name_rva\":70472178,\"original_first_thunk_rva\":75977064,\"first_thunk_rva\":54898848,\"time_date_stamp\":0,\"forwarder_chain\":0,\"location\":{\"offset\":21076128,\"bytes\":20},\"functions\":[{\"hint\":0,\"name\":\"GetAdaptersInfo\",\"ordinal\":null,\"ilt_rva\":75977064,\"iat_rva\":54898848,\"thunk_hex\":\"488c7f4\"}]}],\"delay_imports\":[{\"index\":0,\"name\":\"D3DCOMPILER_47.dll\",\"name_rva\":75512708,\"attributes\":1,\"import_address_table_rva\":38343984,\"import_name_table_rva\":77770920,\"bound_import_rva\":35803208,\"unload_information_table_rva\":0,\"module_handle_rva\":38511680,\"time_date_stamp\":0,\"location\":{\"offset\":22870120,\"bytes\":32},\"functions\":[{\"hint\":0,\"name\":\"D3DCompile\",\"ordinal\":null,\"ilt_rva\":77770920,\"iat_rva\":38343984,\"thunk_hex\":\"4868e58\"}]}],\"imphash\":{\"algorithm\":\"pefile\",\"md5\":\"61ec635a3b42e6ebb7187f39b2e9b79d\",\"reason\":null},\"coverage\":{\"status\":\"complete\",\"reason\":null,\"examined_dlls\":12,\"imports\":11,\"delay_imports\":1},\"issues\":[],\"limitations\":[\"Rows reproduce the PE import and delay-load directories; they do not establish that an import is bound, forwarded or reachable at runtime.\",\"Bound import snapshots, the import address table as loaded, and export-forward resolution in another DLL remain unobserved.\"]},\"confidence\":\"observed\",\"authority\":\"shipped-artifact\",\"environment\":null,\"limitations\":[\"Rows reproduce the PE import and delay-load directories; they do not establish that an import is bound, forwarded or reachable at runtime.\",\"Bound import snapshots, the import address table as loaded, and export-forward resolution in another DLL remain unobserved.\"],\"relationship_coverage\":null,\"locations\":[{\"kind\":\"artifact-path\",\"path\":\"C:\\\\Alpha_Enhanced\\\\Alpha_Enhanced.dll\"},{\"kind\":\"file-offset-range\",\"start\":21075928,\"end\":21076168},{\"kind\":\"file-offset-range\",\"start\":22870120,\"end\":22870184}],\"evidence_links\":[]}"
+    }
+  ],
+  "structuredContent": {
+    "evidence_id": "ev_56a60bc2f2d9aff2c8922ffa2e64bfe6393e5c2c6b96f331810334ede1bc26ad",
+    "subject": {
+      "name": "Alpha_Enhanced.dll",
+      "digest": {
+        "sha256": "8e3563c7473aa332bad14353ef5ea0b45cd3690913db3b2223b787ba557844ef"
+      },
+      "local_path": "C:\\Alpha_Enhanced\\Alpha_Enhanced.dll",
+      "format": "pe",
+      "architecture": "x86_64"
+    },
+    "provider": {
+      "id": "rea-pe-imports",
+      "name": "REA PE import parser",
+      "version": "1"
+    },
+    "analysis_profile": null,
+    "predicate_type": "rea.analysis",
+    "operation": "inspect_pe_imports",
+    "parameters": {
+      "path": "C:\\Alpha_Enhanced\\Alpha_Enhanced.dll",
+      "max_file_bytes": 67108864,
+      "max_dlls": 256,
+      "max_functions": 8192
+    },
+    "raw_result": null,
+    "normalized_result": {
+      "artifact": {
+        "path": "C:\\Alpha_Enhanced\\Alpha_Enhanced.dll",
+        "sha256": "8e3563c7473aa332bad14353ef5ea0b45cd3690913db3b2223b787ba557844ef",
+        "bytes": 29498368
+      },
+      "format": "pe32-plus",
+      "machine": 34404,
+      "bits": 64,
+      "architecture": "amd64",
+      "import_directory": {
+        "rva": 75976664,
+        "size": 240,
+        "locations": [
+          {
+            "offset": 21075928,
+            "bytes": 240
+          }
+        ]
+      },
+      "delay_import_directory": {
+        "rva": 77770856,
+        "size": 64,
+        "locations": [
+          {
+            "offset": 22870120,
+            "bytes": 64
+          }
+        ]
+      },
+      "imports": [
+        {
+          "index": 0,
+          "name": "dbghelp.dll",
+          "name_rva": 55100606,
+          "original_first_thunk_rva": 75976904,
+          "first_thunk_rva": 54898688,
+          "time_date_stamp": 0,
+          "forwarder_chain": 0,
+          "location": {
+            "offset": 21075928,
+            "bytes": 20
+          },
+          "functions": [
+            {
+              "hint": 0,
+              "name": "SymCleanup",
+              "ordinal": null,
+              "ilt_rva": 75976904,
+              "iat_rva": 54898688,
+              "thunk_hex": "4802e76"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "name": "WS2_32.dll",
+          "name_rva": 75502668,
+          "original_first_thunk_rva": 75976920,
+          "first_thunk_rva": 54898704,
+          "time_date_stamp": 0,
+          "forwarder_chain": 0,
+          "location": {
+            "offset": 21075948,
+            "bytes": 20
+          },
+          "functions": [
+            {
+              "hint": null,
+              "name": null,
+              "ordinal": 115,
+              "ilt_rva": 75976920,
+              "iat_rva": 54898704,
+              "thunk_hex": "8000000000000073"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "name": "CRYPT32.dll",
+          "name_rva": 57191712,
+          "original_first_thunk_rva": 75976936,
+          "first_thunk_rva": 54898720,
+          "time_date_stamp": 0,
+          "forwarder_chain": 0,
+          "location": {
+            "offset": 21075968,
+            "bytes": 20
+          },
+          "functions": [
+            {
+              "hint": 0,
+              "name": "CertFindExtension",
+              "ordinal": null,
+              "ilt_rva": 75976936,
+              "iat_rva": 54898720,
+              "thunk_hex": "48850ec"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "name": "bcrypt.dll",
+          "name_rva": 75837020,
+          "original_first_thunk_rva": 75976952,
+          "first_thunk_rva": 54898736,
+          "time_date_stamp": 0,
+          "forwarder_chain": 0,
+          "location": {
+            "offset": 21075988,
+            "bytes": 20
+          },
+          "functions": [
+            {
+              "hint": 0,
+              "name": "BCryptOpenAlgorithmProvider",
+              "ordinal": null,
+              "ilt_rva": 75976952,
+              "iat_rva": 54898736,
+              "thunk_hex": "48ac464"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "name": "KERNEL32.dll",
+          "name_rva": 57196234,
+          "original_first_thunk_rva": 75976968,
+          "first_thunk_rva": 54898752,
+          "time_date_stamp": 0,
+          "forwarder_chain": 0,
+          "location": {
+            "offset": 21076008,
+            "bytes": 20
+          },
+          "functions": [
+            {
+              "hint": 0,
+              "name": "TlsAlloc",
+              "ordinal": null,
+              "ilt_rva": 75976968,
+              "iat_rva": 54898752,
+              "thunk_hex": "489a930"
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "name": "USER32.dll",
+          "name_rva": 77815794,
+          "original_first_thunk_rva": 75976984,
+          "first_thunk_rva": 54898768,
+          "time_date_stamp": 0,
+          "forwarder_chain": 0,
+          "location": {
+            "offset": 21076028,
+            "bytes": 20
+          },
+          "functions": [
+            {
+              "hint": 0,
+              "name": "LoadCursorA",
+              "ordinal": null,
+              "ilt_rva": 75976984,
+              "iat_rva": 54898768,
+              "thunk_hex": "432ee86"
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "name": "SHELL32.dll",
+          "name_rva": 76024480,
+          "original_first_thunk_rva": 75977000,
+          "first_thunk_rva": 54898784,
+          "time_date_stamp": 0,
+          "forwarder_chain": 0,
+          "location": {
+            "offset": 21076048,
+            "bytes": 20
+          },
+          "functions": [
+            {
+              "hint": 0,
+              "name": "SHGetFolderPathW",
+              "ordinal": null,
+              "ilt_rva": 75977000,
+              "iat_rva": 54898784,
+              "thunk_hex": "4334eca"
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "name": "ADVAPI32.dll",
+          "name_rva": 75887420,
+          "original_first_thunk_rva": 75977016,
+          "first_thunk_rva": 54898800,
+          "time_date_stamp": 0,
+          "forwarder_chain": 0,
+          "location": {
+            "offset": 21076068,
+            "bytes": 20
+          },
+          "functions": [
+            {
+              "hint": 0,
+              "name": "LookupAccountNameA",
+              "ordinal": null,
+              "ilt_rva": 75977016,
+              "iat_rva": 54898800,
+              "thunk_hex": "367c252"
+            }
+          ]
+        },
+        {
+          "index": 8,
+          "name": "IMM32.dll",
+          "name_rva": 75152896,
+          "original_first_thunk_rva": 75977032,
+          "first_thunk_rva": 54898816,
+          "time_date_stamp": 0,
+          "forwarder_chain": 0,
+          "location": {
+            "offset": 21076088,
+            "bytes": 20
+          },
+          "functions": [
+            {
+              "hint": 0,
+              "name": "ImmSetCandidateWindow",
+              "ordinal": null,
+              "ilt_rva": 75977032,
+              "iat_rva": 54898816,
+              "thunk_hex": "47a82de"
+            }
+          ]
+        },
+        {
+          "index": 9,
+          "name": "WINMM.dll",
+          "name_rva": 70473702,
+          "original_first_thunk_rva": 75977048,
+          "first_thunk_rva": 54898832,
+          "time_date_stamp": 0,
+          "forwarder_chain": 0,
+          "location": {
+            "offset": 21076108,
+            "bytes": 20
+          },
+          "functions": [
+            {
+              "hint": 0,
+              "name": "timeGetTime",
+              "ordinal": null,
+              "ilt_rva": 75977048,
+              "iat_rva": 54898832,
+              "thunk_hex": "368625c"
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "name": "IPHLPAPI.DLL",
+          "name_rva": 70472178,
+          "original_first_thunk_rva": 75977064,
+          "first_thunk_rva": 54898848,
+          "time_date_stamp": 0,
+          "forwarder_chain": 0,
+          "location": {
+            "offset": 21076128,
+            "bytes": 20
+          },
+          "functions": [
+            {
+              "hint": 0,
+              "name": "GetAdaptersInfo",
+              "ordinal": null,
+              "ilt_rva": 75977064,
+              "iat_rva": 54898848,
+              "thunk_hex": "488c7f4"
+            }
+          ]
+        }
+      ],
+      "delay_imports": [
+        {
+          "index": 0,
+          "name": "D3DCOMPILER_47.dll",
+          "name_rva": 75512708,
+          "attributes": 1,
+          "import_address_table_rva": 38343984,
+          "import_name_table_rva": 77770920,
+          "bound_import_rva": 35803208,
+          "unload_information_table_rva": 0,
+          "module_handle_rva": 38511680,
+          "time_date_stamp": 0,
+          "location": {
+            "offset": 22870120,
+            "bytes": 32
+          },
+          "functions": [
+            {
+              "hint": 0,
+              "name": "D3DCompile",
+              "ordinal": null,
+              "ilt_rva": 77770920,
+              "iat_rva": 38343984,
+              "thunk_hex": "4868e58"
+            }
+          ]
+        }
+      ],
+      "imphash": {
+        "algorithm": "pefile",
+        "md5": "61ec635a3b42e6ebb7187f39b2e9b79d",
+        "reason": null
+      },
+      "coverage": {
+        "status": "complete",
+        "reason": null,
+        "examined_dlls": 12,
+        "imports": 11,
+        "delay_imports": 1
+      },
+      "issues": [],
+      "limitations": [
+        "Rows reproduce the PE import and delay-load directories; they do not establish that an import is bound, forwarded or reachable at runtime.",
+        "Bound import snapshots, the import address table as loaded, and export-forward resolution in another DLL remain unobserved."
+      ]
+    },
+    "confidence": "observed",
+    "authority": "shipped-artifact",
+    "environment": null,
+    "limitations": [
+      "Rows reproduce the PE import and delay-load directories; they do not establish that an import is bound, forwarded or reachable at runtime.",
+      "Bound import snapshots, the import address table as loaded, and export-forward resolution in another DLL remain unobserved."
+    ],
+    "relationship_coverage": null,
+    "locations": [
+      {
+        "kind": "artifact-path",
+        "path": "C:\\Alpha_Enhanced\\Alpha_Enhanced.dll"
+      },
+      {
+        "kind": "file-offset-range",
+        "start": 21075928,
+        "end": 21076168
+      },
+      {
+        "kind": "file-offset-range",
+        "start": 22870120,
+        "end": 22870184
+      }
+    ],
+    "evidence_links": []
+  }
+}

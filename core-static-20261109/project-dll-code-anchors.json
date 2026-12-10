@@ -1,0 +1,13 @@
+{
+  "evidence_id": "CORE9-CODE-ANCHORS-PROJECT-DLL",
+  "sha256": "5d9de092fc9b482c138fcfffd7406db3270f905ed7d293627a27d096bef27903",
+  "gs_absolute_60_reads": [],
+  "literal_source_names": {
+    "main.cpp": [],
+    "Menu.cpp": [],
+    "Auth": [],
+    "PatternScanner.cpp": [],
+    "Alpha_Enhanced.log": []
+  },
+  "scope": "Selected exact instruction encodings and ASCII source labels; no complete PEB access search."
+}

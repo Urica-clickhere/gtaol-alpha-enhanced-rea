@@ -1,0 +1,48 @@
+{
+  "evidence_id": "CORE10-BYTE-VERIFY",
+  "source_sha256": "8e3563c7473aa332bad14353ef5ea0b45cd3690913db3b2223b787ba557844ef",
+  "listing_checks": [
+    {
+      "path": "184893b68-body.txt",
+      "instructions": 1,
+      "mismatches": 0
+    },
+    {
+      "path": "184a39f5a-body.txt",
+      "instructions": 100,
+      "mismatches": 0
+    },
+    {
+      "path": "184a3a0ed-body.txt",
+      "instructions": 112,
+      "mismatches": 0
+    },
+    {
+      "path": "184eb0881-body.txt",
+      "instructions": 7,
+      "mismatches": 0
+    },
+    {
+      "path": "184f35d0c-body.txt",
+      "instructions": 66,
+      "mismatches": 0
+    },
+    {
+      "path": "expanded-call-targets\\184893b68-body.txt",
+      "instructions": 1,
+      "mismatches": 0
+    },
+    {
+      "path": "expanded-call-targets\\184eb0881-body.txt",
+      "instructions": 7,
+      "mismatches": 0
+    },
+    {
+      "path": "expanded-call-targets\\184f35d0c-body.txt",
+      "instructions": 66,
+      "mismatches": 0
+    }
+  ],
+  "encoded_strings_checked": 498,
+  "source_and_decode_mismatches": 0
+}

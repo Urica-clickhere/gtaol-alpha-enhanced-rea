@@ -1,0 +1,10 @@
+Evidence-ID CORE9-CURRENT-DECODER
+SHA256 8e3563c7473aa332bad14353ef5ea0b45cd3690913db3b2223b787ba557844ef
+Entry 184a38b0c
+File offset 22926092
+Slice bytes 8192
+Function body bytes 5131
+Defined instructions 1403
+Decompile completed true
+Timed out false
+Error 

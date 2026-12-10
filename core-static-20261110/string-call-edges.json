@@ -1,0 +1,936 @@
+{
+  "evidence_id": "CORE10-STRING-CALL-EDGES",
+  "sha256": "8e3563c7473aa332bad14353ef5ea0b45cd3690913db3b2223b787ba557844ef",
+  "edges": [
+    {
+      "decoded_name": "AreFileApisANSI",
+      "string_file_offset": 10533,
+      "call_site": "0x18345e120",
+      "call_file_offset": 10528,
+      "call_bytes": "e8e446b201",
+      "target": "0x184f82809",
+      "target_file_offset": 28471305,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "FindResourceExA",
+      "string_file_offset": 11952,
+      "call_site": "0x18345e6ab",
+      "call_file_offset": 11947,
+      "call_bytes": "e8eedb9f01",
+      "target": "0x184e5c29e",
+      "target_file_offset": 27265694,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "ReadConsoleW",
+      "string_file_offset": 196940,
+      "call_site": "0x18348b947",
+      "call_file_offset": 196935,
+      "call_bytes": "e8354fa201",
+      "target": "0x184eb0881",
+      "target_file_offset": 27611265,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "IMM32.dll",
+      "string_file_offset": 199722,
+      "call_site": "0x18348c425",
+      "call_file_offset": 199717,
+      "call_bytes": "e8d39b5a01",
+      "target": "0x184a35ffd",
+      "target_file_offset": 22915069,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "GetKeyState",
+      "string_file_offset": 207441,
+      "call_site": "0x18348e24c",
+      "call_file_offset": 207436,
+      "call_bytes": "e88f633101",
+      "target": "0x1847a45e0",
+      "target_file_offset": 20221408,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "FlsGetValue",
+      "string_file_offset": 2236562,
+      "call_site": "0x18367d88d",
+      "call_file_offset": 2236557,
+      "call_bytes": "e893888001",
+      "target": "0x184e86125",
+      "target_file_offset": 27437349,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "DecodePointer",
+      "string_file_offset": 2239212,
+      "call_site": "0x18367e2e7",
+      "call_file_offset": 2239207,
+      "call_bytes": "e8207a8b01",
+      "target": "0x184f35d0c",
+      "target_file_offset": 28157196,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "SetStdHandle",
+      "string_file_offset": 2253071,
+      "call_site": "0x18368190a",
+      "call_file_offset": 2253066,
+      "call_bytes": "e8cf346801",
+      "target": "0x184d04dde",
+      "target_file_offset": 25859550,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "GetDriveTypeW",
+      "string_file_offset": 2261063,
+      "call_site": "0x183683842",
+      "call_file_offset": 2261058,
+      "call_bytes": "e83ad08201",
+      "target": "0x184eb0881",
+      "target_file_offset": 27611265,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "ImmReleaseContext",
+      "string_file_offset": 2285724,
+      "call_site": "0x183689897",
+      "call_file_offset": 2285719,
+      "call_bytes": "e842b56701",
+      "target": "0x184d04dde",
+      "target_file_offset": 25859550,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "BCryptFinishHash",
+      "string_file_offset": 2289328,
+      "call_site": "0x18368a6ab",
+      "call_file_offset": 2289323,
+      "call_bytes": "e89df66401",
+      "target": "0x184cd9d4d",
+      "target_file_offset": 25683277,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "IsValidCodePage",
+      "string_file_offset": 2289932,
+      "call_site": "0x18368a907",
+      "call_file_offset": 2289927,
+      "call_bytes": "e8e22a2101",
+      "target": "0x18489d3ee",
+      "target_file_offset": 21240814,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "FreeLibraryAndExitThread",
+      "string_file_offset": 2293760,
+      "call_site": "0x18368b7fb",
+      "call_file_offset": 2293755,
+      "call_bytes": "e881508201",
+      "target": "0x184eb0881",
+      "target_file_offset": 27611265,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "MapVirtualKeyA",
+      "string_file_offset": 2300836,
+      "call_site": "0x18368d39f",
+      "call_file_offset": 2300831,
+      "call_bytes": "e83a7a6701",
+      "target": "0x184d04dde",
+      "target_file_offset": 25859550,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "OpenThread",
+      "string_file_offset": 2321720,
+      "call_site": "0x183692533",
+      "call_file_offset": 2321715,
+      "call_bytes": "e8ed3b7f01",
+      "target": "0x184e86125",
+      "target_file_offset": 27437349,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "EnP6d*>2",
+      "string_file_offset": 7520568,
+      "call_site": "0x183b87933",
+      "call_file_offset": 7520563,
+      "call_bytes": "e87e1b8cba",
+      "target": "0x13e4494b6",
+      "target_file_offset": null,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "CreateProcessA",
+      "string_file_offset": 15544907,
+      "call_site": "0x18432ea46",
+      "call_file_offset": 15544902,
+      "call_bytes": "e8d3fa5600",
+      "target": "0x18489e51e",
+      "target_file_offset": 21245214,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "EnumResourceLanguagesA",
+      "string_file_offset": 15574990,
+      "call_site": "0x184335fc9",
+      "call_file_offset": 15574985,
+      "call_bytes": "e8a7379700",
+      "target": "0x184ca9775",
+      "target_file_offset": 25485173,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "CertAddCertificateContextToStore",
+      "string_file_offset": 15575604,
+      "call_site": "0x18433622f",
+      "call_file_offset": 15575599,
+      "call_bytes": "e80b045400",
+      "target": "0x18487663f",
+      "target_file_offset": 21081663,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "FindNextFileW",
+      "string_file_offset": 15578869,
+      "call_site": "0x184336ef0",
+      "call_file_offset": 15578864,
+      "call_bytes": "e88c99b700",
+      "target": "0x184eb0881",
+      "target_file_offset": 27611265,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "GetThreadLocale",
+      "string_file_offset": 15578901,
+      "call_site": "0x184336f10",
+      "call_file_offset": 15578896,
+      "call_bytes": "e8382e9a00",
+      "target": "0x184cd9d4d",
+      "target_file_offset": 25683277,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "CreateEventA",
+      "string_file_offset": 15580871,
+      "call_site": "0x1843376c2",
+      "call_file_offset": 15580866,
+      "call_bytes": "e886269a00",
+      "target": "0x184cd9d4d",
+      "target_file_offset": 25683277,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "GetStartupInfoA",
+      "string_file_offset": 20218461,
+      "call_site": "0x1847a3a58",
+      "call_file_offset": 20218456,
+      "call_bytes": "e88e750b00",
+      "target": "0x18485afeb",
+      "target_file_offset": 20969451,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "InterlockedFlushSList",
+      "string_file_offset": 20219478,
+      "call_site": "0x1847a3e51",
+      "call_file_offset": 20219473,
+      "call_bytes": "e8b61e7900",
+      "target": "0x184f35d0c",
+      "target_file_offset": 28157196,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "GetAdaptersInfo",
+      "string_file_offset": 20223000,
+      "call_site": "0x1847a4c13",
+      "call_file_offset": 20222995,
+      "call_bytes": "e850ef0e00",
+      "target": "0x184893b68",
+      "target_file_offset": 21201768,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "StackWalk64",
+      "string_file_offset": 20224438,
+      "call_site": "0x1847a51b1",
+      "call_file_offset": 20224433,
+      "call_bytes": "e8974b5300",
+      "target": "0x184cd9d4d",
+      "target_file_offset": 25683277,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "CloseThreadpoolWork",
+      "string_file_offset": 20224904,
+      "call_site": "0x1847a5383",
+      "call_file_offset": 20224899,
+      "call_bytes": "e8f9b47000",
+      "target": "0x184eb0881",
+      "target_file_offset": 27611265,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "IsBadReadPtr",
+      "string_file_offset": 20225341,
+      "call_site": "0x1847a5538",
+      "call_file_offset": 20225336,
+      "call_bytes": "e85191cbfe",
+      "target": "0x18345e68e",
+      "target_file_offset": 11918,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "KERNEL32.dll",
+      "string_file_offset": 20229692,
+      "call_site": "0x1847a6637",
+      "call_file_offset": 20229687,
+      "call_bytes": "e811375300",
+      "target": "0x184cd9d4d",
+      "target_file_offset": 25683277,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "VirtualFree",
+      "string_file_offset": 20229840,
+      "call_site": "0x1847a66cb",
+      "call_file_offset": 20229835,
+      "call_bytes": "e8ae620d00",
+      "target": "0x18487c97e",
+      "target_file_offset": 21107070,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "GetClipboardData",
+      "string_file_offset": 20238215,
+      "call_site": "0x1847a8782",
+      "call_file_offset": 20238210,
+      "call_bytes": "e833f36800",
+      "target": "0x184e37aba",
+      "target_file_offset": 27116218,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "WriteConsoleA",
+      "string_file_offset": 20257779,
+      "call_site": "0x1847ad3ee",
+      "call_file_offset": 20257774,
+      "call_bytes": "e846b20f00",
+      "target": "0x1848a8639",
+      "target_file_offset": 21286457,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "ExitProcess",
+      "string_file_offset": 20258013,
+      "call_site": "0x1847ad4d8",
+      "call_file_offset": 20258008,
+      "call_bytes": "e8a4337000",
+      "target": "0x184eb0881",
+      "target_file_offset": 27611265,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "CloseHandle",
+      "string_file_offset": 20258968,
+      "call_site": "0x1847ad893",
+      "call_file_offset": 20258963,
+      "call_bytes": "e806ea6a00",
+      "target": "0x184e5c29e",
+      "target_file_offset": 27265694,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "FindFirstFileExW",
+      "string_file_offset": 20263474,
+      "call_site": "0x1847aea2d",
+      "call_file_offset": 20263469,
+      "call_bytes": "e843ad4f00",
+      "target": "0x184ca9775",
+      "target_file_offset": 25485173,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "GetCurrentDirectoryW",
+      "string_file_offset": 20586345,
+      "call_site": "0x1847fd764",
+      "call_file_offset": 20586340,
+      "call_bytes": "e80cc04a00",
+      "target": "0x184ca9775",
+      "target_file_offset": 25485173,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "GetOEMCP",
+      "string_file_offset": 20612006,
+      "call_site": "0x184803ba1",
+      "call_file_offset": 20612001,
+      "call_bytes": "e8143f6300",
+      "target": "0x184e37aba",
+      "target_file_offset": 27116218,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "CertFreeCertificateContext",
+      "string_file_offset": 20615356,
+      "call_site": "0x1848048b7",
+      "call_file_offset": 20615351,
+      "call_bytes": "e814c8ffff",
+      "target": "0x1848010d0",
+      "target_file_offset": 20601040,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "LoadLibraryExW",
+      "string_file_offset": 20630551,
+      "call_site": "0x184808412",
+      "call_file_offset": 20630546,
+      "call_bytes": "e80eb4e7fe",
+      "target": "0x183683825",
+      "target_file_offset": 2261029,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "BCryptDestroyHash",
+      "string_file_offset": 20643849,
+      "call_site": "0x18480b804",
+      "call_file_offset": 20643844,
+      "call_bytes": "e8bb1e0600",
+      "target": "0x18486d6c4",
+      "target_file_offset": 21044932,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "sice.sys",
+      "string_file_offset": 20651138,
+      "call_site": "0x18480d47d",
+      "call_file_offset": 20651133,
+      "call_bytes": "e8ff336a00",
+      "target": "0x184eb0881",
+      "target_file_offset": 27611265,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "TryAcquireSRWLockExclusive",
+      "string_file_offset": 20658596,
+      "call_site": "0x18480f19f",
+      "call_file_offset": 20658591,
+      "call_bytes": "e813ec3700",
+      "target": "0x184b8ddb7",
+      "target_file_offset": 24323511,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "GetUserDefaultLCID",
+      "string_file_offset": 20658772,
+      "call_site": "0x18480f24f",
+      "call_file_offset": 20658767,
+      "call_bytes": "e82d166a00",
+      "target": "0x184eb0881",
+      "target_file_offset": 27611265,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "LoadResource",
+      "string_file_offset": 20936270,
+      "call_site": "0x184852e49",
+      "call_file_offset": 20936265,
+      "call_bytes": "e833da6500",
+      "target": "0x184eb0881",
+      "target_file_offset": 27611265,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "RtlCaptureContext",
+      "string_file_offset": 20944279,
+      "call_site": "0x184854d92",
+      "call_file_offset": 20944274,
+      "call_bytes": "e872da7200",
+      "target": "0x184f82809",
+      "target_file_offset": 28471305,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "InitOnceComplete",
+      "string_file_offset": 20956784,
+      "call_site": "0x184857e6b",
+      "call_file_offset": 20956779,
+      "call_bytes": "e8475f3300",
+      "target": "0x184b8ddb7",
+      "target_file_offset": 24323511,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "SetUnhandledExceptionFilter",
+      "string_file_offset": 20973016,
+      "call_site": "0x18485bdd3",
+      "call_file_offset": 20973011,
+      "call_bytes": "e84da36200",
+      "target": "0x184e86125",
+      "target_file_offset": 27437349,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "CreateDirectoryW",
+      "string_file_offset": 20986653,
+      "call_site": "0x18485f318",
+      "call_file_offset": 20986648,
+      "call_bytes": "e87ae4f9ff",
+      "target": "0x1847fd797",
+      "target_file_offset": 20586391,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "OpenThread",
+      "string_file_offset": 20993727,
+      "call_site": "0x184860eba",
+      "call_file_offset": 20993722,
+      "call_bytes": "e84a197200",
+      "target": "0x184f82809",
+      "target_file_offset": 28471305,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "BCryptCreateHash",
+      "string_file_offset": 20995540,
+      "call_site": "0x1848615cf",
+      "call_file_offset": 20995535,
+      "call_bytes": "e8c890e2fe",
+      "target": "0x18368a69c",
+      "target_file_offset": 2289308,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "GetProcessAffinityMask",
+      "string_file_offset": 21005004,
+      "call_site": "0x184863ac7",
+      "call_file_offset": 21004999,
+      "call_bytes": "e817dee1fe",
+      "target": "0x1836818e3",
+      "target_file_offset": 2253027,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "CertOpenStore",
+      "string_file_offset": 21013053,
+      "call_site": "0x184865a38",
+      "call_file_offset": 21013048,
+      "call_bytes": "e8cf026d00",
+      "target": "0x184f35d0c",
+      "target_file_offset": 28157196,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "SetConsoleOutputCP",
+      "string_file_offset": 21014666,
+      "call_site": "0x184866085",
+      "call_file_offset": 21014661,
+      "call_bytes": "e8f2620200",
+      "target": "0x18488c37c",
+      "target_file_offset": 21171068,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "CreateFileA",
+      "string_file_offset": 21015658,
+      "call_site": "0x184866465",
+      "call_file_offset": 21015653,
+      "call_bytes": "e82fed0100",
+      "target": "0x184885199",
+      "target_file_offset": 21141913,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "GetExitCodeProcess",
+      "string_file_offset": 21020088,
+      "call_site": "0x1848675b3",
+      "call_file_offset": 21020083,
+      "call_bytes": "e821980300",
+      "target": "0x1848a0dd9",
+      "target_file_offset": 21255641,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "GlobalFree",
+      "string_file_offset": 21028421,
+      "call_site": "0x184869640",
+      "call_file_offset": 21028416,
+      "call_bytes": "e872473200",
+      "target": "0x184b8ddb7",
+      "target_file_offset": 24323511,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "GetSystemInfo",
+      "string_file_offset": 21029240,
+      "call_site": "0x184869973",
+      "call_file_offset": 21029235,
+      "call_bytes": "e88946f4ff",
+      "target": "0x1847ae001",
+      "target_file_offset": 20260865,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "GetForegroundWindow",
+      "string_file_offset": 21030907,
+      "call_site": "0x184869ff6",
+      "call_file_offset": 21030902,
+      "call_bytes": "e82a171c00",
+      "target": "0x184a2b725",
+      "target_file_offset": 22871845,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "GetModuleHandleW",
+      "string_file_offset": 21033920,
+      "call_site": "0x18486abbb",
+      "call_file_offset": 21033915,
+      "call_bytes": "e8497c7100",
+      "target": "0x184f82809",
+      "target_file_offset": 28471305,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "VerSetConditionMask",
+      "string_file_offset": 21071240,
+      "call_site": "0x184873d83",
+      "call_file_offset": 21071235,
+      "call_bytes": "e8323d5c00",
+      "target": "0x184e37aba",
+      "target_file_offset": 27116218,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "GetLastError",
+      "string_file_offset": 21085135,
+      "call_site": "0x1848773ca",
+      "call_file_offset": 21085130,
+      "call_bytes": "e86a170100",
+      "target": "0x184888b39",
+      "target_file_offset": 21156665,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "GetConsoleCP",
+      "string_file_offset": 21095840,
+      "call_site": "0x184879d9b",
+      "call_file_offset": 21095835,
+      "call_bytes": "e885c36000",
+      "target": "0x184e86125",
+      "target_file_offset": 27437349,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "DefWindowProcW",
+      "string_file_offset": 21107863,
+      "call_site": "0x18487cc92",
+      "call_file_offset": 21107858,
+      "call_bytes": "e86f82f2ff",
+      "target": "0x1847a4f06",
+      "target_file_offset": 20223750,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "GetMessageExtraInfo",
+      "string_file_offset": 21136249,
+      "call_site": "0x184883b74",
+      "call_file_offset": 21136244,
+      "call_bytes": "e8a27cf8ff",
+      "target": "0x18480b81b",
+      "target_file_offset": 20643867,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "SHGetFolderPathW",
+      "string_file_offset": 21141722,
+      "call_site": "0x1848850d5",
+      "call_file_offset": 21141717,
+      "call_bytes": "e82fd76f00",
+      "target": "0x184f82809",
+      "target_file_offset": 28471305,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "BCryptCloseAlgorithmProvider",
+      "string_file_offset": 21160733,
+      "call_site": "0x184889b18",
+      "call_file_offset": 21160728,
+      "call_bytes": "e858fc4100",
+      "target": "0x184ca9775",
+      "target_file_offset": 25485173,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "EnumResourceTypesA",
+      "string_file_offset": 21162931,
+      "call_site": "0x18488a3ae",
+      "call_file_offset": 21162926,
+      "call_bytes": "e807d75a00",
+      "target": "0x184e37aba",
+      "target_file_offset": 27116218,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "GetModuleFileNameA",
+      "string_file_offset": 21165536,
+      "call_site": "0x18488addb",
+      "call_file_offset": 21165531,
+      "call_bytes": "e856b30100",
+      "target": "0x1848a6136",
+      "target_file_offset": 21276982,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "GetUserDefaultLCID",
+      "string_file_offset": 21166448,
+      "call_site": "0x18488b16b",
+      "call_file_offset": 21166443,
+      "call_bytes": "e8472c3000",
+      "target": "0x184b8ddb7",
+      "target_file_offset": 24323511,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "ZwProtectVirtualMemory",
+      "string_file_offset": 21178607,
+      "call_site": "0x18488e0ea",
+      "call_file_offset": 21178602,
+      "call_bytes": "e89a6cfcff",
+      "target": "0x184854d89",
+      "target_file_offset": 20944265,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "TerminateProcess",
+      "string_file_offset": 21196873,
+      "call_site": "0x184892844",
+      "call_file_offset": 21196868,
+      "call_bytes": "e816ee1900",
+      "target": "0x184a3165f",
+      "target_file_offset": 22896223,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "ZwCreateSection",
+      "string_file_offset": 21211251,
+      "call_site": "0x18489606e",
+      "call_file_offset": 21211246,
+      "call_bytes": "e86bed4600",
+      "target": "0x184d04dde",
+      "target_file_offset": 25859550,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "GetFileInformationByHandle",
+      "string_file_offset": 21240828,
+      "call_site": "0x18489d3f7",
+      "call_file_offset": 21240823,
+      "call_bytes": "e885346100",
+      "target": "0x184eb0881",
+      "target_file_offset": 27611265,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "HeapReAlloc",
+      "string_file_offset": 21249209,
+      "call_site": "0x18489f4b4",
+      "call_file_offset": 21249204,
+      "call_bytes": "e86c6c5e00",
+      "target": "0x184e86125",
+      "target_file_offset": 27437349,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "MultiByteToWideChar",
+      "string_file_offset": 21257820,
+      "call_site": "0x1848a1657",
+      "call_file_offset": 21257815,
+      "call_bytes": "e825f26000",
+      "target": "0x184eb0881",
+      "target_file_offset": 27611265,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "SystemTimeToTzSpecificLocalTime",
+      "string_file_offset": 21270178,
+      "call_site": "0x1848a469d",
+      "call_file_offset": 21270173,
+      "call_bytes": "e8cc95bbfe",
+      "target": "0x18345dc6e",
+      "target_file_offset": 9326,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "CreatePipe",
+      "string_file_offset": 21270935,
+      "call_site": "0x1848a4992",
+      "call_file_offset": 21270930,
+      "call_bytes": "e8a04cfcff",
+      "target": "0x184869637",
+      "target_file_offset": 21028407,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "IsProcessorFeaturePresent",
+      "string_file_offset": 21276005,
+      "call_site": "0x1848a5d60",
+      "call_file_offset": 21276000,
+      "call_bytes": "e8a4ca6d00",
+      "target": "0x184f82809",
+      "target_file_offset": 28471305,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "WriteFile",
+      "string_file_offset": 21278580,
+      "call_site": "0x1848a676f",
+      "call_file_offset": 21278575,
+      "call_bytes": "e8ae0ba9ff",
+      "target": "0x184337322",
+      "target_file_offset": 15579938,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "GetTickCount",
+      "string_file_offset": 21287737,
+      "call_site": "0x1848a8b34",
+      "call_file_offset": 21287732,
+      "call_bytes": "e87e522e00",
+      "target": "0x184b8ddb7",
+      "target_file_offset": 24323511,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "CompareStringW",
+      "string_file_offset": 21293586,
+      "call_site": "0x1848aa20d",
+      "call_file_offset": 21293581,
+      "call_bytes": "e863f53f00",
+      "target": "0x184ca9775",
+      "target_file_offset": 25485173,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "DecodePointer",
+      "string_file_offset": 21296423,
+      "call_site": "0x1848aad22",
+      "call_file_offset": 21296418,
+      "call_bytes": "e866b0ffff",
+      "target": "0x1848a5d8d",
+      "target_file_offset": 21276045,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "kernel32.dll",
+      "string_file_offset": 21300608,
+      "call_site": "0x1848abd7b",
+      "call_file_offset": 21300603,
+      "call_bytes": "e8014b6000",
+      "target": "0x184eb0881",
+      "target_file_offset": 27611265,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "WSAResetEvent",
+      "string_file_offset": 22870101,
+      "call_site": "0x184a2b050",
+      "call_file_offset": 22870096,
+      "call_bytes": "e8622d1600",
+      "target": "0x184b8ddb7",
+      "target_file_offset": 24323511,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "GetLocaleInfoW",
+      "string_file_offset": 22871859,
+      "call_site": "0x184a2b72e",
+      "call_file_offset": 22871854,
+      "call_bytes": "e84e514800",
+      "target": "0x184eb0881",
+      "target_file_offset": 27611265,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "GetWindowThreadProcessId",
+      "string_file_offset": 22872182,
+      "call_site": "0x184a2b871",
+      "call_file_offset": 22872177,
+      "call_bytes": "e86198f512",
+      "target": "0x1979850d7",
+      "target_file_offset": null,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "LCMapStringW",
+      "string_file_offset": 22874250,
+      "call_site": "0x184a2c085",
+      "call_file_offset": 22874245,
+      "call_bytes": "e87f675500",
+      "target": "0x184f82809",
+      "target_file_offset": 28471305,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "IsBadWritePtr",
+      "string_file_offset": 22877612,
+      "call_site": "0x184a2cda7",
+      "call_file_offset": 22877607,
+      "call_bytes": "e8f2f44200",
+      "target": "0x184e5c29e",
+      "target_file_offset": 27265694,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "RtlCaptureContext",
+      "string_file_offset": 22906653,
+      "call_site": "0x184a33f18",
+      "call_file_offset": 22906648,
+      "call_bytes": "e89a9e1500",
+      "target": "0x184b8ddb7",
+      "target_file_offset": 24323511,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "SetEnvironmentVariableW",
+      "string_file_offset": 22907339,
+      "call_site": "0x184a341c6",
+      "call_file_offset": 22907334,
+      "call_bytes": "e83ee65400",
+      "target": "0x184f82809",
+      "target_file_offset": 28471305,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "LCMapStringEx",
+      "string_file_offset": 22911076,
+      "call_site": "0x184a3505f",
+      "call_file_offset": 22911071,
+      "call_bytes": "e8562a4000",
+      "target": "0x184e37aba",
+      "target_file_offset": 27116218,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "EnumResourceNamesW",
+      "string_file_offset": 22915214,
+      "call_site": "0x184a36089",
+      "call_file_offset": 22915209,
+      "call_bytes": "e8d4c5c5fe",
+      "target": "0x183692662",
+      "target_file_offset": 2322018,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    },
+    {
+      "decoded_name": "GetStringTypeW",
+      "string_file_offset": 22917054,
+      "call_site": "0x184a367b9",
+      "call_file_offset": 22917049,
+      "call_bytes": "e8c9c08fff",
+      "target": "0x184332887",
+      "target_file_offset": 15560839,
+      "qualification": "E8 candidate ending exactly at encoded string. Reachability not established."
+    }
+  ]
+}

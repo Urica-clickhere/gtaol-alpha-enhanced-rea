@@ -1,0 +1,27 @@
+{
+  "evidence_id": "CORE10-FUNCTION-INDEX",
+  "source_sha256": "8e3563c7473aa332bad14353ef5ea0b45cd3690913db3b2223b787ba557844ef",
+  "functions": [
+    {
+      "ghidra_name": "FUN_184a39f5a",
+      "va": "0x184a39f5a",
+      "file_offset": 22931290,
+      "instructions": 100,
+      "analyst_description": "Scans byte positions for three XOR-conditioned patterns of length 10, 6 and 9; returns 1 on match, else 0.",
+      "basis": "Loads and comparisons with R9+0x1c through R9+0x38, byte-position loop and return constants.",
+      "business_role": "Unknown",
+      "pseudocode": "184a39f5a.c"
+    },
+    {
+      "ghidra_name": "FUN_184a3a0ed",
+      "va": "0x184a3a0ed",
+      "file_offset": 22931693,
+      "instructions": 112,
+      "analyst_description": "Decodes first string with rotated-key XOR, folds ASCII A-Z in both strings, compares bytes.",
+      "basis": "ROL EAX,CL; ADD AL,SIL; XOR BL,AL; ASCII range checks and comparison loop.",
+      "business_role": "Unknown",
+      "pseudocode": "184a3a0ed.c",
+      "reconstruction": "encoded-compare.reconstructed.c"
+    }
+  ]
+}

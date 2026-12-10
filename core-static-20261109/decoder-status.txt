@@ -1,0 +1,3 @@
+Evidence-ID CORE9-DECODER-XREFS
+External incoming references 4
+Instruction-backed owner functions 0

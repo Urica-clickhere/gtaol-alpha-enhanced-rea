@@ -1,0 +1,111 @@
+{
+  "evidence_id": "CORE10-REFERENCES-CURRENT",
+  "source": "C:\\Alpha_Enhanced\\Alpha_Enhanced.dll",
+  "sha256": "8e3563c7473aa332bad14353ef5ea0b45cd3690913db3b2223b787ba557844ef",
+  "entry": "0x184a38b0c",
+  "body_envelope": [
+    "0x184a38b0c",
+    "0x184a39f5a"
+  ],
+  "scope": "All raw sections for E8/E9 rel32 and REX+8D/8B RIP-relative forms. Whole file for literal entry VA64/RVA32. Byte candidates require instruction-boundary validation. Indirect/computed targets are not covered.",
+  "branches": [
+    {
+      "source_va": "0x1849b93cb",
+      "file_offset": 22404043,
+      "bytes": "e8eb040800",
+      "target_va": "0x184a398bb",
+      "target_is_instruction_start": true,
+      "target_is_entry": false,
+      "section": ".<[Z",
+      "classification": "Unvalidated opcode candidate"
+    },
+    {
+      "source_va": "0x1849b93d1",
+      "file_offset": 22404049,
+      "bytes": "e8eb040800",
+      "target_va": "0x184a398c1",
+      "target_is_instruction_start": false,
+      "target_is_entry": false,
+      "section": ".<[Z",
+      "classification": "Unvalidated opcode candidate"
+    },
+    {
+      "source_va": "0x1849b93d7",
+      "file_offset": 22404055,
+      "bytes": "e8eb040800",
+      "target_va": "0x184a398c7",
+      "target_is_instruction_start": false,
+      "target_is_entry": false,
+      "section": ".<[Z",
+      "classification": "Unvalidated opcode candidate"
+    },
+    {
+      "source_va": "0x1849b93dd",
+      "file_offset": 22404061,
+      "bytes": "e8eb040800",
+      "target_va": "0x184a398cd",
+      "target_is_instruction_start": true,
+      "target_is_entry": false,
+      "section": ".<[Z",
+      "classification": "Unvalidated opcode candidate"
+    },
+    {
+      "source_va": "0x1849b93e3",
+      "file_offset": 22404067,
+      "bytes": "e8eb040800",
+      "target_va": "0x184a398d3",
+      "target_is_instruction_start": true,
+      "target_is_entry": false,
+      "section": ".<[Z",
+      "classification": "Unvalidated opcode candidate"
+    },
+    {
+      "source_va": "0x1849b93e9",
+      "file_offset": 22404073,
+      "bytes": "e8eb040800",
+      "target_va": "0x184a398d9",
+      "target_is_instruction_start": true,
+      "target_is_entry": false,
+      "section": ".<[Z",
+      "classification": "Unvalidated opcode candidate"
+    },
+    {
+      "source_va": "0x1849b93ef",
+      "file_offset": 22404079,
+      "bytes": "e8eb040800",
+      "target_va": "0x184a398df",
+      "target_is_instruction_start": false,
+      "target_is_entry": false,
+      "section": ".<[Z",
+      "classification": "Unvalidated opcode candidate"
+    },
+    {
+      "source_va": "0x1849b93f5",
+      "file_offset": 22404085,
+      "bytes": "e8eb040800",
+      "target_va": "0x184a398e5",
+      "target_is_instruction_start": false,
+      "target_is_entry": false,
+      "section": ".<[Z",
+      "classification": "Unvalidated opcode candidate"
+    },
+    {
+      "source_va": "0x1849b93fb",
+      "file_offset": 22404091,
+      "bytes": "e8eb040800",
+      "target_va": "0x184a398eb",
+      "target_is_instruction_start": true,
+      "target_is_entry": false,
+      "section": ".<[Z",
+      "classification": "Unvalidated opcode candidate"
+    }
+  ],
+  "literal_references": [
+    {
+      "kind": "entry-RVA32",
+      "file_offset": 29496584,
+      "bytes": "0c8ba304"
+    }
+  ],
+  "rip_relative_candidates": []
+}

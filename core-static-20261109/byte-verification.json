@@ -1,0 +1,19 @@
+{
+  "evidence_id": "CORE9-BYTE-VERIFY",
+  "checks": [
+    {
+      "listing": "decoder-body.txt",
+      "source": "C:\\Users\\cwy66\\Documents\\Alpha_RE_Analysis\\dll-20261107\\evidence\\imported-Alpha_Enhanced.dll",
+      "source_sha256": "5d9de092fc9b482c138fcfffd7406db3270f905ed7d293627a27d096bef27903",
+      "checked_instructions": 1425,
+      "mismatches": 0
+    },
+    {
+      "listing": "current-decoder-body.txt",
+      "source": "C:\\Alpha_Enhanced\\Alpha_Enhanced.dll",
+      "source_sha256": "8e3563c7473aa332bad14353ef5ea0b45cd3690913db3b2223b787ba557844ef",
+      "checked_instructions": 1403,
+      "mismatches": 0
+    }
+  ]
+}

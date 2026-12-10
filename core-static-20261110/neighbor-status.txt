@@ -1,0 +1,5 @@
+Evidence-ID CORE10-NEIGHBORS
+SHA256 8e3563c7473aa332bad14353ef5ea0b45cd3690913db3b2223b787ba557844ef
+Candidate boundaries originate from exception records. No established caller context.
+184a39f5a raw=22931290 body=396 instructions=100 completed=true error=
+184a3a0ed raw=22931693 body=386 instructions=112 completed=true error=
