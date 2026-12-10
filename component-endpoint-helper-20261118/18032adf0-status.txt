@@ -1,0 +1,7 @@
+Evidence-ID SERVER18-GHIDRA-18032adf0
+Read-only project; temporary transaction; no save; no Auto Analyze; target not executed.
+disassembled=true message=null
+function=FUN_18032adf0 body_bytes=160
+completed=true timed_out=false error=
+decompiler_instruction_seeds_materialized=0
+instructions_in_exception_range=36

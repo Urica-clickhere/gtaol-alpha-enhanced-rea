@@ -1,0 +1,84 @@
+{
+  "evidence_id": "REA-CURRENT-CHAT-PROCESS",
+  "open": false,
+  "ghidra": [
+    {
+      "provider": {
+        "id": "ghidra",
+        "name": "Ghidra",
+        "version": null
+      },
+      "availability": {
+        "status": "unavailable",
+        "code": "not_configured",
+        "reason": "Set GHIDRA_INSTALL_DIR to an extracted Ghidra 12.1.x release directory.",
+        "diagnostics": {
+          "install_dir": null,
+          "analyze_headless_path": null,
+          "native_decompiler_path": null,
+          "application_properties_path": null,
+          "provider_version": null,
+          "java_command": "java.exe",
+          "java_home": null,
+          "java_version": null,
+          "java_vm_name": null,
+          "java_os_arch": null,
+          "java_os_name": null,
+          "platform": "win32",
+          "architecture": "x64",
+          "checks": [
+            {
+              "name": "configuration",
+              "ok": false,
+              "code": "not_configured",
+              "detail": "GHIDRA_INSTALL_DIR is not set"
+            },
+            {
+              "name": "platform",
+              "ok": true,
+              "code": null,
+              "detail": "win32"
+            },
+            {
+              "name": "architecture",
+              "ok": true,
+              "code": null,
+              "detail": "x64"
+            },
+            {
+              "name": "installation",
+              "ok": false,
+              "code": "executable_missing",
+              "detail": "Ghidra application properties unavailable"
+            },
+            {
+              "name": "version",
+              "ok": false,
+              "code": "version_unresolved",
+              "detail": "unknown"
+            },
+            {
+              "name": "headless",
+              "ok": false,
+              "code": "executable_missing",
+              "detail": "analyzeHeadless unavailable"
+            },
+            {
+              "name": "native_decompiler",
+              "ok": false,
+              "code": "executable_missing",
+              "detail": "Matching native decompiler for win32/x64 was not found"
+            },
+            {
+              "name": "java",
+              "ok": false,
+              "code": "version_unresolved",
+              "detail": "java.exe; application.properties is unavailable"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "interpretation": "Existing chat MCP process retains its old launch environment; new config requires reconnect."
+}

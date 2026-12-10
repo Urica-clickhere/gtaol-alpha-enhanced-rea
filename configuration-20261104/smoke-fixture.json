@@ -1,0 +1,10 @@
+{
+  "evidence_id": "REA-SMOKE-FIXTURE",
+  "path": "C:\\Users\\cwy66\\Documents\\Alpha_RE_Analysis\\configuration-20261104\\rea-static-smoke.exe",
+  "sha256": "30d35b06ab387cbfed984857742edcd800ff14893b4a088d8344c46111daebfb",
+  "entry_va": "0x140001000",
+  "file_offset": 512,
+  "bytes": "b82a000000c3",
+  "expected_static_semantics": "mov eax,42; ret",
+  "provenance": "Generated minimal PE for static provider test only; not Alpha"
+}

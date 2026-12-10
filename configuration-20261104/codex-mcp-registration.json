@@ -1,0 +1,27 @@
+{
+  "name": "rea",
+  "enabled": true,
+  "disabled_reason": null,
+  "transport": {
+    "type": "stdio",
+    "command": "cmd.exe",
+    "args": [
+      "/d",
+      "/c",
+      "npx",
+      "-y",
+      "rea-agents@6.8.0",
+      "mcp"
+    ],
+    "env": {
+      "JAVA_HOME": "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.5.8-hotspot",
+      "GHIDRA_INSTALL_DIR": "C:\\Users\\cwy66\\Tools\\REA\\ghidra_12.1.4_PUBLIC"
+    },
+    "env_vars": [],
+    "cwd": null
+  },
+  "enabled_tools": null,
+  "disabled_tools": null,
+  "startup_timeout_sec": 30.0,
+  "tool_timeout_sec": 450.0
+}

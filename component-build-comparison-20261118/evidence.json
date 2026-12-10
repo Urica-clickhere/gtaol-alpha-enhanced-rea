@@ -1,0 +1,223 @@
+{
+  "evidence_id": "ALPHA18-PROJECT-BUILD-COMPARISON",
+  "current_disk_sha256": "8e3563c7473aa332bad14353ef5ea0b45cd3690913db3b2223b787ba557844ef",
+  "project_filebytes_sha256": "5d9de092fc9b482c138fcfffd7406db3270f905ed7d293627a27d096bef27903",
+  "project_table_offset": "0x13f349c",
+  "streams": [
+    {
+      "section": ".text",
+      "record_file_offset": "0x13f349c",
+      "compressed_offset": "0xbdcdd2",
+      "compressed_bytes": 4605336,
+      "destination_rva": "0x1000",
+      "output_bytes": 15238656,
+      "output_sha256": "729fc49a52aea7dba046ff67a5ec4c15b06ac642e3e072faa6f58c56c30d5ee3"
+    },
+    {
+      "section": ".rdata",
+      "record_file_offset": "0x13f34a4",
+      "compressed_offset": "0x1043b6f",
+      "compressed_bytes": 1991395,
+      "destination_rva": "0xe8a000",
+      "output_bytes": 20538368,
+      "output_sha256": "15069172ea6fff797d64ac2fc3947deffdad4bff49a9bdb4131cfd3d4cd8ac25"
+    }
+  ],
+  "literals": [
+    {
+      "label": "endpoint",
+      "text": "111.170.163.192",
+      "project_data_va": "0x182083e20",
+      "project_decoded_offset": "0x11f9e20",
+      "disk_data_va": "0x18208a6f0"
+    },
+    {
+      "label": "client_write",
+      "text": "client_write(type=%x, len=%zu) -> %d",
+      "project_data_va": "0x1821159a8",
+      "project_decoded_offset": "0x128b9a8",
+      "disk_data_va": "0x18211c1b8"
+    },
+    {
+      "label": "header_size",
+      "text": "Too large response headers: %zu > %u",
+      "project_data_va": "0x182117c40",
+      "project_decoded_offset": "0x128dc40",
+      "disk_data_va": "0x18211e450"
+    },
+    {
+      "label": "header_missing_colon",
+      "text": "Header without colon",
+      "project_data_va": "0x182117c28",
+      "project_decoded_offset": "0x128dc28",
+      "disk_data_va": "0x18211e438"
+    },
+    {
+      "label": "header_nul",
+      "text": "Nul byte in header",
+      "project_data_va": "0x182117c10",
+      "project_decoded_offset": "0x128dc10",
+      "disk_data_va": "0x18211e420"
+    }
+  ],
+  "references": [
+    {
+      "label": "client_write",
+      "current_function": "0x180de36c0",
+      "project_lea_va": "0x180ddd9a9",
+      "decoded_offset": "0xddc9a9",
+      "bytes": "488d15f87f3301",
+      "project_string_va": "0x1821159a8",
+      "exception": {
+        "begin": "0x180ddd940",
+        "end": "0x180ddd9cf",
+        "raw_pdata_offset": "0x1924f38"
+      }
+    },
+    {
+      "label": "header_size",
+      "current_function": "0x180df2dc0",
+      "project_lea_va": "0x180de9b25",
+      "decoded_offset": "0xde8b25",
+      "bytes": "488d1514e13201",
+      "project_string_va": "0x182117c40",
+      "exception": {
+        "begin": "0x180de9ac0",
+        "end": "0x180de9b42",
+        "raw_pdata_offset": "0x1925ae4"
+      }
+    },
+    {
+      "label": "header_nul",
+      "current_function": "0x180df24e0",
+      "project_lea_va": "0x180decb96",
+      "decoded_offset": "0xdebb96",
+      "bytes": "488d1573b03201",
+      "project_string_va": "0x182117c10",
+      "exception": {
+        "begin": "0x180dec760",
+        "end": "0x180deccf8",
+        "raw_pdata_offset": "0x1925bf8"
+      }
+    },
+    {
+      "label": "header_missing_colon",
+      "current_function": "0x180df24e0",
+      "project_lea_va": "0x180decbed",
+      "decoded_offset": "0xdebbed",
+      "bytes": "488d1534b03201",
+      "project_string_va": "0x182117c28",
+      "exception": {
+        "begin": "0x180dec760",
+        "end": "0x180deccf8",
+        "raw_pdata_offset": "0x1925bf8"
+      }
+    },
+    {
+      "label": "header_size",
+      "current_function": "0x180df2dc0",
+      "project_lea_va": "0x180ded0e9",
+      "decoded_offset": "0xdec0e9",
+      "bytes": "488d1550ab3201",
+      "project_string_va": "0x182117c40",
+      "exception": {
+        "begin": "0x180ded040",
+        "end": "0x180ded13d",
+        "raw_pdata_offset": "0x1925c34"
+      }
+    }
+  ],
+  "function_comparison": [
+    {
+      "current_function": "0x180de36c0",
+      "project_candidate": "0x180ddd940",
+      "project_candidate_decoded_offset": "0xddc940",
+      "references_to_matching_literals_at_same_instruction_offsets": [
+        "client_write"
+      ],
+      "current_listing_rows": 40,
+      "rows_fitting_interval": 40,
+      "rows_identical_bytes_at_same_offset": 39,
+      "same_va": false,
+      "project_pdata": {
+        "begin": "0x180ddd940",
+        "end": "0x180ddd9cf",
+        "raw_pdata_offset": "0x1924f38"
+      }
+    },
+    {
+      "current_function": "0x180df24e0",
+      "project_candidate": "0x180dec760",
+      "project_candidate_decoded_offset": "0xdeb760",
+      "references_to_matching_literals_at_same_instruction_offsets": [
+        "header_missing_colon",
+        "header_nul"
+      ],
+      "current_listing_rows": 362,
+      "rows_fitting_interval": 362,
+      "rows_identical_bytes_at_same_offset": 352,
+      "same_va": false,
+      "project_pdata": {
+        "begin": "0x180dec760",
+        "end": "0x180deccf8",
+        "raw_pdata_offset": "0x1925bf8"
+      }
+    },
+    {
+      "current_function": "0x180df2dc0",
+      "project_candidate": "0x180de9ac0",
+      "project_candidate_decoded_offset": "0xde8ac0",
+      "references_to_matching_literals_at_same_instruction_offsets": [],
+      "current_listing_rows": 67,
+      "rows_fitting_interval": 32,
+      "rows_identical_bytes_at_same_offset": 0,
+      "same_va": false,
+      "project_pdata": {
+        "begin": "0x180de9ac0",
+        "end": "0x180de9b42",
+        "raw_pdata_offset": "0x1925ae4"
+      }
+    },
+    {
+      "current_function": "0x180df2dc0",
+      "project_candidate": "0x180ded040",
+      "project_candidate_decoded_offset": "0xdec040",
+      "references_to_matching_literals_at_same_instruction_offsets": [
+        "header_size"
+      ],
+      "current_listing_rows": 67,
+      "rows_fitting_interval": 67,
+      "rows_identical_bytes_at_same_offset": 66,
+      "same_va": false,
+      "project_pdata": {
+        "begin": "0x180ded040",
+        "end": "0x180ded13d",
+        "raw_pdata_offset": "0x1925c34"
+      }
+    }
+  ],
+  "limits": [
+    "Static VAs. Unpacked bytes have no individual raw-file offsets; stream offsets refer to the source DLL.",
+    "Exception metadata and matched byte slices do not establish execution or prove any account-server behavior.",
+    "The older project's packed Listing was not modified, and no complete executable image was emitted."
+  ],
+  "confirmed_relative_calls": {
+    "current_disk": {
+      "site": "0x180df29ca",
+      "decoded_offset": "0xdf19ca",
+      "bytes": "e8f10cffff",
+      "target": "0x180de36c0"
+    },
+    "project_sample": {
+      "site": "0x180decc4a",
+      "decoded_offset": "0xdebc4a",
+      "bytes": "e8f10cffff",
+      "target": "0x180ddd940"
+    }
+  },
+  "project_endpoint_references": {
+    "scope": "Decoded .text only, RIP-relative LEA/MOV opcode patterns to exact start",
+    "candidates": [],
+    "control_matches": 5
+  }
+}

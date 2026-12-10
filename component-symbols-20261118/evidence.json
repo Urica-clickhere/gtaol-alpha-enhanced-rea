@@ -1,0 +1,66 @@
+{
+  "evidence_id": "ALPHA18-SYMBOL-PROVENANCE",
+  "samples": [
+    {
+      "sample": "installed",
+      "path": "C:\\Alpha_Enhanced\\Alpha_Enhanced.dll",
+      "sha256": "8e3563c7473aa332bad14353ef5ea0b45cd3690913db3b2223b787ba557844ef",
+      "pe": {
+        "debug_entry_raw_offset": "0x138",
+        "debug_entry_bytes": "0000000000000000",
+        "debug_rva": "0x0",
+        "debug_size": 0,
+        "image_base": "0x180000000",
+        "rdata_rva": "0xe90000",
+        "coff_field_raw_offset": "0x8c",
+        "coff_symbol_table_offset": 0,
+        "coff_symbol_count": 0
+      },
+      "original_file_candidates": [],
+      "rdata_sha256": "52a9454a7f5429cb87ebc8a9de74f6d266907dc614591b8cbc8d3290f32c338a",
+      "compressed_stream_file_offset": "0x39cc5",
+      "rdata_candidates": [],
+      "rdata_pdb_ascii_extension_hits": 0
+    },
+    {
+      "sample": "ghidra_import",
+      "path": "C:\\Users\\cwy66\\Documents\\Alpha_RE_Analysis\\dll-20261107\\evidence\\imported-Alpha_Enhanced.dll",
+      "sha256": "5d9de092fc9b482c138fcfffd7406db3270f905ed7d293627a27d096bef27903",
+      "pe": {
+        "debug_entry_raw_offset": "0x138",
+        "debug_entry_bytes": "0000000000000000",
+        "debug_rva": "0x0",
+        "debug_size": 0,
+        "image_base": "0x180000000",
+        "rdata_rva": "0xe8a000",
+        "coff_field_raw_offset": "0x8c",
+        "coff_symbol_table_offset": 0,
+        "coff_symbol_count": 0
+      },
+      "original_file_candidates": [],
+      "rdata_sha256": "15069172ea6fff797d64ac2fc3947deffdad4bff49a9bdb4131cfd3d4cd8ac25",
+      "compressed_stream_file_offset": "0x1043b6f",
+      "rdata_candidates": [],
+      "rdata_pdb_ascii_extension_hits": 0
+    }
+  ],
+  "local_file_inventory": [
+    {
+      "root": "C:\\Alpha_Enhanced",
+      "candidates": [],
+      "enumeration_errors": []
+    },
+    {
+      "root": "C:\\Users\\cwy66\\Documents\\Alpha_RE_Analysis",
+      "candidates": [],
+      "enumeration_errors": []
+    },
+    {
+      "root": "C:\\Users\\cwy66\\Downloads",
+      "candidates": [],
+      "enumeration_errors": []
+    }
+  ],
+  "positive_control": "synthetic RSDS GUID, age and basename verified",
+  "limitations": "PE debug directory fields and COFF header, full raw files and decoded .rdata scanned for bounded RSDS/NB10 records. Standalone PDB/MAP suffixes only. No archive inspection, network symbol service, mounted project modification, or target execution."
+}

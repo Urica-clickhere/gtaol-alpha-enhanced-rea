@@ -1,0 +1,132 @@
+[
+  {
+    "name": "activate_ghidra.py",
+    "size": 1675,
+    "sha256": "0a4054f97477d5294be9828ffa2e583544140714ddc976b40a775a55dda213d1"
+  },
+  {
+    "name": "authorization-findings.before-review.md",
+    "size": 9181,
+    "sha256": "73f00d2ebd0abd810e3dac31107064092995a788b81dbf311948617812ed7a39"
+  },
+  {
+    "name": "codex-mcp-registration.json",
+    "size": 571,
+    "sha256": "02fea4cd084a0b08177ddf1e73a0976811cfde7855050d36ca96d067a5878e3e"
+  },
+  {
+    "name": "compatible-config-change.json",
+    "size": 588,
+    "sha256": "c88cdac72f99af29df582c6325428498b16ce1e9d6a2a17fd821433ded2f376c"
+  },
+  {
+    "name": "config-change.json",
+    "size": 605,
+    "sha256": "ba7c21c4dfd9a59d1436bd597c9fecaae9fb7d94525971948721308ac9486607"
+  },
+  {
+    "name": "configuration-result.md",
+    "size": 4236,
+    "sha256": "113c842860becf2c0e6b9decbb38198d37fae13cde71d7f630f40c8cf029c6d2"
+  },
+  {
+    "name": "configure_rea.py",
+    "size": 2043,
+    "sha256": "af902e1632c4f0334005811c6c0631da1f1f0b7c112f850a37c8c9dd075d04d5"
+  },
+  {
+    "name": "create_smoke_fixture.py",
+    "size": 1778,
+    "sha256": "29645c94ad177fa9a3e5179fe2422875daa1e2e7f32b919e19868caeef4354cb"
+  },
+  {
+    "name": "current-chat-session.json",
+    "size": 2511,
+    "sha256": "ad2f3bee433d6e8201a1f049208be7d59dc92b892f4c2c0db54fb49115800b7c"
+  },
+  {
+    "name": "decoder-review.before-review.md",
+    "size": 2901,
+    "sha256": "cb594fe764f3b0fcbda019b124ecc9f3c1f75a55ab20f36f058e72846572cf81"
+  },
+  {
+    "name": "doctor-compatible.json",
+    "size": 11259,
+    "sha256": "a8369365eb3a8f0901b388d71d80d148fc8f919979fc8949b3585f19411ac011"
+  },
+  {
+    "name": "doctor-compatible.stderr.log",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "name": "doctor-process-env.json",
+    "size": 11341,
+    "sha256": "2ba6ed3c5c9804f9a7ea02d0149fa18276584c9b7027e8429eb5262a1e2269ab"
+  },
+  {
+    "name": "doctor-process-env.stderr.log",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "name": "ghidra-release.json",
+    "size": 4876,
+    "sha256": "412873f27826256b8004e8607d79afab6bd0facdddcaffde4fced7d57a152ac7"
+  },
+  {
+    "name": "install_ghidra.py",
+    "size": 1456,
+    "sha256": "fa10667d1a0044f7696ce874980124eea21e54bde9228fb4e09b4e321a9427ee"
+  },
+  {
+    "name": "installation.json",
+    "size": 485,
+    "sha256": "dc85e0bc80a40ae02e7cda54c56a3676e80907ba87cc06944ab521178a0bedf7"
+  },
+  {
+    "name": "mcp-handshake.json",
+    "size": 1229,
+    "sha256": "2922fdec204918b5c0efa5526eac9ae6c86261ee80670b34f65662332de7d339"
+  },
+  {
+    "name": "mcp-handshake.stderr.log",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "name": "provider-smoke-usercontext.json",
+    "size": 4241,
+    "sha256": "dcc4478a9c502e2b77cdda9f3ab4734b7222e7906f0a6f75c34ce6d69df003da"
+  },
+  {
+    "name": "provider-smoke-usercontext.stderr.log",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "name": "provider-smoke.json",
+    "size": 18726,
+    "sha256": "170cc26efafd1237b4a8084a2644d2bfa7ae2672f81fa2958cfe2d717f8b0c5f"
+  },
+  {
+    "name": "provider-smoke.stderr.log",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "name": "REA-6.8.0-GhidraReleasePolicy.js",
+    "size": 4372,
+    "sha256": "c2d63785585ba0f74501e5caa7ac3112325b98d820575139127cb4c7712384b0"
+  },
+  {
+    "name": "rea-static-smoke.exe",
+    "size": 1024,
+    "sha256": "30d35b06ab387cbfed984857742edcd800ff14893b4a088d8344c46111daebfb"
+  },
+  {
+    "name": "smoke-fixture.json",
+    "size": 444,
+    "sha256": "74c1fd24f476a77bef8bb827fffa92bb0f30ed370ef299b5f2d535a1900bd141"
+  }
+]

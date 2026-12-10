@@ -1,0 +1,12 @@
+{
+  "evidence_id": "REA-CONFIG-CHANGE",
+  "config": "C:\\Users\\cwy66\\.codex\\config.toml",
+  "backup": "C:\\Users\\cwy66\\.codex\\config.toml.rea-backup-20261104-224840",
+  "before_sha256": "bec2830a06ff52b6232da5087f62f07ee5e0a18a65b89b4872e1843ad40d4551",
+  "after_sha256": "3cee76278404b05803d7300875f382ef91fce6663ce9a3b92bd2b788edc34cdc",
+  "added_env": {
+    "GHIDRA_INSTALL_DIR": "C:\\Users\\cwy66\\Downloads\\ghidra_12.2_PUBLIC_20261016\\ghidra_12.2_PUBLIC",
+    "JAVA_HOME": "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.5.8-hotspot"
+  },
+  "other_values_verified_unchanged": true
+}

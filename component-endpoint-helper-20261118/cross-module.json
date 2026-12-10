@@ -1,0 +1,170 @@
+{
+  "evidence_id": "ALPHA18-COMPONENT-ADDRESS-HELPER",
+  "samples": [
+    {
+      "sample": "launcher",
+      "sha256": "7b88206693abba5092666f0b20bd8d3ab5305cbbd36e4fd4945a08f19b1e25e9",
+      "first_anchor_hits": 1,
+      "matches": [
+        {
+          "entry": "0x140324050",
+          "decoded_offset": "0x323050",
+          "exception_records": [
+            {
+              "raw_pdata_offset": "0x2c3a71c",
+              "range_bytes": 160,
+              "record_hex": "50403200f040320040298b00"
+            }
+          ],
+          "matching_anchors": [
+            {
+              "va": "0x140324050",
+              "offset": "0x323050",
+              "bytes": "4883ec48668954244648894c2438488b4c2438",
+              "occurrences_in_text": 1
+            },
+            {
+              "va": "0x14032408d",
+              "offset": "0x32308d",
+              "bytes": "488b401848833800",
+              "occurrences_in_text": 1
+            },
+            {
+              "va": "0x1403240a0",
+              "offset": "0x3230a0",
+              "bytes": "488b4018488b008b08",
+              "occurrences_in_text": 1
+            }
+          ],
+          "candidate_direct_calls": [
+            {
+              "section": ".text",
+              "candidates": [
+                {
+                  "opcode_va": "0x140711606",
+                  "decoded_offset": "0x710606",
+                  "bytes": "e8452ac1ff"
+                },
+                {
+                  "opcode_va": "0x140711639",
+                  "decoded_offset": "0x710639",
+                  "bytes": "e8122ac1ff"
+                }
+              ]
+            },
+            {
+              "section": ".TV}",
+              "candidates": []
+            }
+          ],
+          "byte_matches_vs_launcher_160": 160
+        }
+      ]
+    },
+    {
+      "sample": "disk",
+      "sha256": "8e3563c7473aa332bad14353ef5ea0b45cd3690913db3b2223b787ba557844ef",
+      "first_anchor_hits": 1,
+      "matches": [
+        {
+          "entry": "0x18032adf0",
+          "decoded_offset": "0x329df0",
+          "exception_records": [
+            {
+              "raw_pdata_offset": "0x1bd5038",
+              "range_bytes": 160,
+              "record_hex": "f0ad320090ae3200e0ae1c02"
+            }
+          ],
+          "matching_anchors": [
+            {
+              "va": "0x18032adf0",
+              "offset": "0x329df0",
+              "bytes": "4883ec48668954244648894c2438488b4c2438",
+              "occurrences_in_text": 1
+            },
+            {
+              "va": "0x18032ae2d",
+              "offset": "0x329e2d",
+              "bytes": "488b401848833800",
+              "occurrences_in_text": 1
+            },
+            {
+              "va": "0x18032ae40",
+              "offset": "0x329e40",
+              "bytes": "488b4018488b008b08",
+              "occurrences_in_text": 1
+            }
+          ],
+          "candidate_direct_calls": [
+            {
+              "section": ".text",
+              "candidates": []
+            },
+            {
+              "section": ".y$@",
+              "candidates": []
+            }
+          ],
+          "byte_matches_vs_launcher_160": 130
+        }
+      ]
+    },
+    {
+      "sample": "project",
+      "sha256": "5d9de092fc9b482c138fcfffd7406db3270f905ed7d293627a27d096bef27903",
+      "first_anchor_hits": 1,
+      "matches": [
+        {
+          "entry": "0x18032adf0",
+          "decoded_offset": "0x329df0",
+          "exception_records": [
+            {
+              "raw_pdata_offset": "0x18e6d78",
+              "range_bytes": 160,
+              "record_hex": "f0ad320090ae320070431c02"
+            }
+          ],
+          "matching_anchors": [
+            {
+              "va": "0x18032adf0",
+              "offset": "0x329df0",
+              "bytes": "4883ec48668954244648894c2438488b4c2438",
+              "occurrences_in_text": 1
+            },
+            {
+              "va": "0x18032ae2d",
+              "offset": "0x329e2d",
+              "bytes": "488b401848833800",
+              "occurrences_in_text": 1
+            },
+            {
+              "va": "0x18032ae40",
+              "offset": "0x329e40",
+              "bytes": "488b4018488b008b08",
+              "occurrences_in_text": 1
+            }
+          ],
+          "candidate_direct_calls": [
+            {
+              "section": ".text",
+              "candidates": []
+            }
+          ],
+          "byte_matches_vs_launcher_160": 129
+        }
+      ]
+    }
+  ],
+  "listing_rows": 36,
+  "listing_bytes": 160,
+  "decoded_stream_mapping": [
+    "../launcher-static-20261111/stream-evidence.json",
+    "../core-static-20261111/mapped-stream-probe.json",
+    "../component-build-comparison-20261118/evidence.json"
+  ],
+  "limits": [
+    "Direct relative-call byte candidates are not execution observations; other transfer forms and other sections are outside scope.",
+    "Decompiler signature omits the 16-bit register input. Post-call linear decoding is ambiguous. Specific API or account-service attribution unverified."
+  ]
+}
