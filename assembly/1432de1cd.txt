@@ -1,0 +1,183 @@
+Evidence-ID: GHIDRA-R3-LISTING-1432de1cd
+1432de1cd [81] PUSH RCX
+1432de1ce [72, -71, -89, -25, -99, 65, -128, -96, -82, -68] MOV RCX,-0x43515f7fbe621859
+1432de1d8 [51, -55] XOR ECX,ECX
+1432de1da [72, -127, -124, 12, 8, 0, 0, 0, -31, -101, -51, -68] ADD qword ptr [RSP + RCX*0x1 + 0x8],-0x4332641f
+1432de1e6 [34, -51] AND CL,CH
+1432de1e8 [-1, -76, -52, 16, 0, 0, 0] PUSH qword ptr [RSP + RCX*0x8 + 0x10]
+1432de1ef [-99] POPFQ
+1432de1f0 [72, -57, 68, 36, 16, 66, -55, -76, -124] MOV qword ptr [RSP + 0x10],-0x7b4b36be
+1432de1f9 [72, -117, -116, 76, 0, 0, 0, 0] MOV RCX,qword ptr [RSP + RCX*0x2]
+1432de201 [72, -115, 100, 36, 16] LEA RSP,[RSP + 0x10]
+1432de206 [-24, -67, 94, -94, 2] CALL 0x145d040c8
+1432de20b [-14, 4, 41] ADD AL,0x29
+1432de20e [-14, 42, 13, -121, -15, -99, 4] SUB CL,byte ptr [0x147cbd39c]
+1432de215 [79, 10, 71, 99] OR R8B,byte ptr [R15 + 0x63]
+1432de219 [125, 4] JGE 0x1432de21f
+1432de21b [79, 10, -89, 11, 29, 4, 79] OR R12B,byte ptr [R15 + 0x4f041d0b]
+1432de222 [10, -57] OR AL,BH
+1432de224 [15, 21, 4, 79] UNPCKHPS XMM0,xmmword ptr [RDI + RCX*0x2]
+1432de228 [10, -49] OR CL,BH
+1432de22a 8d undefined
+1432de22b ed undefined
+1432de22c 04 undefined
+1432de22d 4f undefined
+1432de22e 0a undefined
+1432de22f 37 undefined
+1432de230 41 undefined
+1432de231 25 undefined
+1432de232 04 undefined
+1432de233 4f undefined
+1432de234 0a undefined
+1432de235 8e undefined
+1432de236 20 undefined
+1432de237 60 undefined
+1432de238 f1 undefined
+1432de239 3b undefined
+1432de23a c1 undefined
+1432de23b 99 undefined
+1432de23c ad undefined
+1432de23d 8d undefined
+1432de23e c9 undefined
+1432de23f f2 undefined
+1432de240 a5 undefined
+1432de241 b1 undefined
+1432de242 57 undefined
+1432de243 a0 undefined
+1432de244 ba undefined
+1432de245 89 undefined
+1432de246 86 undefined
+1432de247 a0 undefined
+1432de248 9e undefined
+1432de249 1b undefined
+1432de24a 24 undefined
+1432de24b e9 undefined
+1432de24c f3 undefined
+1432de24d cf undefined
+1432de24e e9 undefined
+1432de24f d8 undefined
+1432de250 67 undefined
+1432de251 ce undefined
+1432de252 c0 undefined
+1432de253 b1 undefined
+1432de254 76 undefined
+1432de255 45 undefined
+1432de256 b6 undefined
+1432de257 42 undefined
+1432de258 d7 undefined
+1432de259 4e undefined
+1432de25a b5 undefined
+1432de25b a0 undefined
+1432de25c 56 undefined
+1432de25d 37 undefined
+1432de25e 3f undefined
+1432de25f 93 undefined
+1432de260 ac undefined
+1432de261 0f undefined
+1432de262 65 undefined
+1432de263 16 undefined
+1432de264 3e undefined
+1432de265 3f undefined
+1432de266 1f undefined
+1432de267 21 undefined
+1432de268 e3 undefined
+1432de269 99 undefined
+1432de26a dd undefined
+1432de26b 2e undefined
+1432de26c 3f undefined
+1432de26d 03 undefined
+1432de26e 98 undefined
+1432de26f 5b undefined
+1432de270 99 undefined
+1432de271 dd undefined
+1432de272 2e undefined
+1432de273 3f undefined
+1432de274 b3 undefined
+1432de275 b8 undefined
+1432de276 db undefined
+1432de277 89 undefined
+1432de278 dd undefined
+1432de279 2e undefined
+1432de27a 3f undefined
+1432de27b 87 undefined
+1432de27c 18 undefined
+1432de27d 6b undefined
+1432de27e 49 undefined
+1432de27f dd undefined
+1432de280 2e undefined
+1432de281 3f undefined
+1432de282 7f undefined
+1432de283 e5 undefined
+1432de284 dd undefined
+1432de285 d5 undefined
+1432de286 22 undefined
+1432de287 cf undefined
+1432de288 cd undefined
+1432de289 ea undefined
+1432de28a 08 undefined
+1432de28b 99 undefined
+1432de28c 53 undefined
+1432de28d e4 undefined
+1432de28e 3e undefined
+1432de28f 58 undefined
+1432de290 39 undefined
+1432de291 79 undefined
+1432de292 53 undefined
+1432de293 e4 undefined
+1432de294 3e undefined
+1432de295 b0 undefined
+1432de296 fd undefined
+1432de297 c9 undefined
+1432de298 53 undefined
+1432de299 e4 undefined
+1432de29a 3e undefined
+1432de29b 60 undefined
+1432de29c 39 undefined
+1432de29d f1 undefined
+1432de29e 53 undefined
+1432de29f e4 undefined
+1432de2a0 3e undefined
+1432de2a1 00 undefined
+1432de2a2 49 undefined
+1432de2a3 d1 undefined
+1432de2a4 53 undefined
+1432de2a5 e4 undefined
+1432de2a6 3e undefined
+1432de2a7 58 undefined
+1432de2a8 bd undefined
+1432de2a9 f1 undefined
+1432de2aa 53 undefined
+1432de2ab e4 undefined
+1432de2ac 3e undefined
+1432de2ad c0 undefined
+1432de2ae fd undefined
+1432de2af f9 undefined
+1432de2b0 53 undefined
+1432de2b1 e4 undefined
+1432de2b2 3e undefined
+1432de2b3 00 undefined
+1432de2b4 61 undefined
+1432de2b5 7c undefined
+1432de2b6 8a undefined
+1432de2b7 1b undefined
+1432de2b8 67 undefined
+1432de2b9 2c undefined
+1432de2ba e5 undefined
+1432de2bb 9c undefined
+1432de2bc 62 undefined
+1432de2bd ec undefined
+1432de2be b2 undefined
+1432de2bf 3c undefined
+1432de2c0 8f undefined
+1432de2c1 07 undefined
+1432de2c2 e0 undefined
+1432de2c3 0d undefined
+1432de2c4 f9 undefined
+1432de2c5 48 undefined
+1432de2c6 00 undefined
+1432de2c7 84 undefined
+1432de2c8 a1 undefined
+1432de2c9 bb undefined
+1432de2ca be undefined
+1432de2cb 7b undefined
+1432de2cc 5c undefined
