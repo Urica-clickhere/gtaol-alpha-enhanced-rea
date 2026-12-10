@@ -1,0 +1,17 @@
+{
+  "evidence_id": "AUTH8-CONFIG-LOG-RELATION",
+  "config_sha256": "fcd33fa9b1e6a455671f26b7e2b5903e585171c0da4bda4a13157dc8fe15000a",
+  "log_sha256": "f18d327cf4be5cab7387f1e24785054a2af23295e046ed26dc404084acbdc970",
+  "previous_config_sha256": "fcd33fa9b1e6a455671f26b7e2b5903e585171c0da4bda4a13157dc8fe15000a",
+  "previous_log_sha256": "1ea07983376879150540a4f43cb1bb4f6d090d372f977a47fd5977a0a78cc3e8",
+  "current_files_match_snapshots": false,
+  "username_matches": [
+    {
+      "line": 94,
+      "file_offset": 7048,
+      "relation": "exact_username_value_match"
+    }
+  ],
+  "values_disclosed": false,
+  "scope": "Same value in config and historical log. Producer, transfer direction and authorization outcome remain unknown."
+}

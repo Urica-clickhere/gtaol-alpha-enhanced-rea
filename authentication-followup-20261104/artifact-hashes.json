@@ -1,0 +1,164 @@
+{
+  "files": [
+    {
+      "path": "anchor-references.csv",
+      "size": 1981,
+      "sha256": "d9dbf8ebce0fc889b022d98d6faae0394058d6238c0f1429382a5a97bf1c5afa"
+    },
+    {
+      "path": "anchor-search.json",
+      "size": 26042,
+      "sha256": "d697899fe76e601fd7330d46da0fa690c0bf337d015548169111b4b23eacd4b1"
+    },
+    {
+      "path": "anchors.tsv",
+      "size": 145,
+      "sha256": "4e46e49f516090f3ec1d2b95ef976c00b2ce786ac435b5c7a941e32cb451fc85"
+    },
+    {
+      "path": "astra-review-20261104.md",
+      "size": 2920,
+      "sha256": "41ca333616a5465195ed8ce9ffff0a5f1a4312c009f26d89af25ca85be5576be"
+    },
+    {
+      "path": "authorization-findings.md",
+      "size": 9606,
+      "sha256": "1bae6a5cf3c119478994893896583f4e552f5a5b424c1d5f91f64d28ffa394ee"
+    },
+    {
+      "path": "database-anchors.csv",
+      "size": 1639,
+      "sha256": "54882e8fe05231ea21da9137e01717d00dc0c01afd9cff55886d87f73f78f85b"
+    },
+    {
+      "path": "database-status.txt",
+      "size": 273,
+      "sha256": "93744a74f82ff29cbdb73e542d96dcb36a870b28e2cac3bb02f57b03ff1ebc87"
+    },
+    {
+      "path": "decoder-review.md",
+      "size": 2929,
+      "sha256": "42a215d1164ed6caa160f4288c922a17c902d5660bcda1a55e05728a8f5cb014"
+    },
+    {
+      "path": "defined-strings.csv",
+      "size": 2785,
+      "sha256": "d1b988f30fdda9761b06482d3cc7075ad5e2b08b32c009f501b502b113ba56e9"
+    },
+    {
+      "path": "entry-edges.csv",
+      "size": 5363,
+      "sha256": "d446ab6dedc813313044b104963d990f04ad6edd33c3cc4f96cbe45a9364b32f"
+    },
+    {
+      "path": "entry-flow-branches.txt",
+      "size": 41904,
+      "sha256": "173c39749742f60f45ad98e5a645e2b3beb1abb59c7677ded493e27d8cf6d073"
+    },
+    {
+      "path": "entry-flow-expanded.txt",
+      "size": 11414,
+      "sha256": "9ce8746dc951c352eb1f9403a8e9ee0b9c932a940ef4469347ef7808f8e3f098"
+    },
+    {
+      "path": "entry-flow.txt",
+      "size": 3805,
+      "sha256": "ef2cf65c605361cabba9d192b043076b7f10db8c3f0da2c38540ff9eb76e2005"
+    },
+    {
+      "path": "entry-graph.dot",
+      "size": 4053,
+      "sha256": "992e9a56641c9dc0da18b0d2ae5cb558614d7d95b34288aa364c5bd637a261f7"
+    },
+    {
+      "path": "entry-trace-branches.log",
+      "size": 1119,
+      "sha256": "1f2cf3928d06ac438da10beeabfbdb43ddbd896d500f34de88bb97b9d4d1d46b"
+    },
+    {
+      "path": "entry-trace-expanded.log",
+      "size": 1119,
+      "sha256": "b3081a00d903e6992037a28ae6d42d6469dd5065758bb73349875fade64ad6e3"
+    },
+    {
+      "path": "entry-trace.log",
+      "size": 1120,
+      "sha256": "00a4ef50ab6abf1e42931625e03de29d31cb72e74aa70b05f00bb9cb6868043c"
+    },
+    {
+      "path": "evidence-index.json",
+      "size": 5548,
+      "sha256": "3deb9487ddd5d5ed4c5bc2aa7a919306d732e964130742169aa543e7e2d400f3"
+    },
+    {
+      "path": "focused-decompilation.csv",
+      "size": 45,
+      "sha256": "36d4e320fe3012dbf8eed96643324d5a7e3988889447d1402389911e129ac6c2"
+    },
+    {
+      "path": "ghidra-focus.log",
+      "size": 1114,
+      "sha256": "3b3695eb66cf21f140eef42915411abbf0615e02f21b3ed1c6aa50b013ef332d"
+    },
+    {
+      "path": "listing-1432de1cd.txt",
+      "size": 2762,
+      "sha256": "cfa66cb739cb3fa6fa0126c4ca1b53f93afcf48c457752c638672cfcb0f592b2"
+    },
+    {
+      "path": "listing-143326419.txt",
+      "size": 4952,
+      "sha256": "d5ceb8b48d478281f8c4678308548d0fd48ec9213445106fd496697adbefffd2"
+    },
+    {
+      "path": "listing-14596afad.txt",
+      "size": 1970,
+      "sha256": "7d3c908a7663cee008edcb3b8f841bd3e1663bb737a3bae6a7280fd98ed31fbb"
+    },
+    {
+      "path": "module-relations.json",
+      "size": 1814,
+      "sha256": "b8a3cb232b62841b196987b019c2a1b84d60bd0b836a1ba382ad26c0e4b3a6e7"
+    },
+    {
+      "path": "rea-session.json",
+      "size": 4670,
+      "sha256": "7967ae94f52c8d4d9ec65b25c7129df2cf0165e5a51c145f32fcd996b7c1b401"
+    },
+    {
+      "path": "symbols.csv",
+      "size": 3181395,
+      "sha256": "629e00fb4b7a830c7ae63a985a738f886db2056d727d2a05ad2bef32fa234051"
+    },
+    {
+      "path": "user-interface.png",
+      "size": 399982,
+      "sha256": "a970a075ca7a750fde2919de0953fe8b8c839a04267d6f1ba635784eaa720478"
+    },
+    {
+      "path": "verification.json",
+      "size": 145225,
+      "sha256": "f2f90db70064a98b9ad9ab669bbda07b664e9a3103dc1af789234f3f303676fc"
+    },
+    {
+      "path": "C:\\Users\\cwy66\\Documents\\Alpha_RE_Analysis\\scripts\\AuthAnchorSearch.py",
+      "size": 4473,
+      "sha256": "2f1f833bd69575c62bf1eb46240f5259694dc5c83e367954947d24688e292db0"
+    },
+    {
+      "path": "C:\\Users\\cwy66\\Documents\\Alpha_RE_Analysis\\scripts\\AuthFocus.java",
+      "size": 10285,
+      "sha256": "075fae08aa7692a9b38035625640d3a8b9fffd7f6df7b1a5f211b905997b664f"
+    },
+    {
+      "path": "C:\\Users\\cwy66\\Documents\\Alpha_RE_Analysis\\scripts\\AuthEntryTrace.java",
+      "size": 5349,
+      "sha256": "64e4811a2665a5c09247f1791a6f48d2ffed2de87e2e0e8d38fb17a6d5c95cd7"
+    },
+    {
+      "path": "C:\\Users\\cwy66\\Documents\\Alpha_RE_Analysis\\scripts\\FinalizeAuthFollowup.py",
+      "size": 6918,
+      "sha256": "2916cef2b5a659f90e49321a46bb8b82bb500ef8964ca559adc94dd7c49c7cf4"
+    }
+  ]
+}

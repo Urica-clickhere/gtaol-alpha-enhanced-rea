@@ -1,0 +1,751 @@
+Evidence-ID AUTH4-ENTRY-FLOW
+Static Listing traversal. Maximum 64 blocks, 48 instructions per block. Stop each block at first branch or call. No reachability assertion.
+BLOCK 143326419 file=1493529
+143326419 file=1493529 bytes=9c PUSHFQ
+14332641a file=1493530 bytes=e8ae7dfbff CALL 0x1432de1cd
+FLOW 14332641a -> 1432de1cd type=UNCONDITIONAL_CALL
+Fallthrough not followed at control transfer
+BLOCK 1432de1cd file=1198029
+1432de1cd file=1198029 bytes=51 PUSH RCX
+1432de1ce file=1198030 bytes=48b9a7e79d4180a0aebc MOV RCX,-0x43515f7fbe621859
+1432de1d8 file=1198040 bytes=33c9 XOR ECX,ECX
+1432de1da file=1198042 bytes=4881840c08000000e19bcdbc ADD qword ptr [RSP + RCX*0x1 + 0x8],-0x4332641f
+1432de1e6 file=1198054 bytes=22cd AND CL,CH
+1432de1e8 file=1198056 bytes=ffb4cc10000000 PUSH qword ptr [RSP + RCX*0x8 + 0x10]
+1432de1ef file=1198063 bytes=9d POPFQ
+1432de1f0 file=1198064 bytes=48c744241042c9b484 MOV qword ptr [RSP + 0x10],-0x7b4b36be
+1432de1f9 file=1198073 bytes=488b8c4c00000000 MOV RCX,qword ptr [RSP + RCX*0x2]
+1432de201 file=1198081 bytes=488d642410 LEA RSP,[RSP + 0x10]
+1432de206 file=1198086 bytes=e8bd5ea202 CALL 0x145d040c8
+FLOW 1432de206 -> 145d040c8 type=UNCONDITIONAL_CALL
+Fallthrough not followed at control transfer
+BLOCK 145d040c8 file=45393608
+145d040c8 file=45393608 bytes=e96dfaedff JMP 0x145be3b3a
+FLOW 145d040c8 -> 145be3b3a type=UNCONDITIONAL_JUMP
+Fallthrough not followed at control transfer
+BLOCK 145be3b3a file=44212538
+145be3b3a file=44212538 bytes=e82a65f3ff CALL 0x145b1a069
+FLOW 145be3b3a -> 145b1a069 type=UNCONDITIONAL_CALL
+Fallthrough not followed at control transfer
+BLOCK 145b1a069 file=43386473
+145b1a069 file=43386473 bytes=4c896c2400 MOV qword ptr [RSP + 0x0],R13
+145b1a06e file=43386478 bytes=e8cbbdfbff CALL 0x145ad5e3e
+FLOW 145b1a06e -> 145ad5e3e type=UNCONDITIONAL_CALL
+Fallthrough not followed at control transfer
+BLOCK 145ad5e3e file=43107390
+145ad5e3e file=43107390 bytes=4c89442400 MOV qword ptr [RSP + 0x0],R8
+145ad5e43 file=43107395 bytes=53 PUSH RBX
+145ad5e44 file=43107396 bytes=68ad41b830 PUSH 0x30b841ad
+145ad5e49 file=43107401 bytes=4c89542400 MOV qword ptr [RSP + 0x0],R10
+145ad5e4e file=43107406 bytes=bb9870058e MOV EBX,0x8e057098
+145ad5e53 file=43107411 bytes=e9df662500 JMP 0x145d2c537
+FLOW 145ad5e53 -> 145d2c537 type=UNCONDITIONAL_JUMP
+Fallthrough not followed at control transfer
+BLOCK 145d2c537 file=45558583
+145d2c537 file=45558583 bytes=4157 PUSH R15
+145d2c539 file=45558585 bytes=51 PUSH RCX
+145d2c53a file=45558586 bytes=57 PUSH RDI
+145d2c53b file=45558587 bytes=e96fa2efff JMP 0x145c267af
+FLOW 145d2c53b -> 145c267af type=UNCONDITIONAL_JUMP
+Fallthrough not followed at control transfer
+BLOCK 145c267af file=44486063
+145c267af file=44486063 bytes=e9a7ceefff JMP 0x145b2365b
+FLOW 145c267af -> 145b2365b type=UNCONDITIONAL_JUMP
+Fallthrough not followed at control transfer
+BLOCK 145b2365b file=43424859
+145b2365b file=43424859 bytes=440fbfd3 MOVSX R10D,BX
+145b2365f file=43424863 bytes=55 PUSH RBP
+145b23660 file=43424864 bytes=9c PUSHFQ
+145b23661 file=43424865 bytes=418bca MOV ECX,R10D
+145b23664 file=43424868 bytes=41c1eaba SHR R10D,0xba
+145b23668 file=43424872 bytes=4156 PUSH R14
+145b2366a file=43424874 bytes=0f844bb21200 JZ 0x145c4e8bb
+FLOW 145b2366a -> 145c4e8bb type=CONDITIONAL_JUMP
+CONDITIONAL-FALLTHROUGH 145b23670
+BLOCK 145c4e8bb file=44650171
+145c4e8bb file=44650171 bytes=48bd0000000000000000 MOV RBP,0x0
+145c4e8c5 file=44650181 bytes=0f8ad029fdff JP 0x145c2129b
+FLOW 145c4e8c5 -> 145c2129b type=CONDITIONAL_JUMP
+CONDITIONAL-FALLTHROUGH 145c4e8cb
+BLOCK 145b23670 file=43424880
+145b23670 file=43424880 bytes=bb8d21345a MOV EBX,0x5a34218d
+145b23675 file=43424885 bytes=8bf3 MOV ESI,EBX
+145b23677 file=43424887 bytes=428bb40373decba5 MOV ESI,dword ptr [RBX + R8*0x1 + -0x5a34218d]
+145b2367f file=43424895 bytes=0bdb OR EBX,EBX
+145b23681 file=43424897 bytes=488d0c9d36ffbcca LEA RCX,[-0x354300ca + RBX*0x4]
+145b23689 file=43424905 bytes=420fb69c1373decba5 MOVZX EBX,byte ptr [RBX + R10*0x1 + -0x5a34218d]
+145b23692 file=43424914 bytes=4132db XOR BL,R11B
+145b23695 file=43424917 bytes=80f323 XOR BL,0x23
+145b23698 file=43424920 bytes=e81b0eebff CALL 0x1459d44b8
+FLOW 145b23698 -> 1459d44b8 type=UNCONDITIONAL_CALL
+Fallthrough not followed at control transfer
+BLOCK 145c2129b file=44464283
+145c2129b file=44464283 bytes=4e8d4494d8 LEA R8,[RSP + R10*0x4 + -0x28]
+145c212a0 file=44464288 bytes=50 PUSH RAX
+145c212a1 file=44464289 bytes=ffc9 DEC ECX
+145c212a3 file=44464291 bytes=66450fafd2 IMUL R10W,R10W
+145c212a8 file=44464296 bytes=23db AND EBX,EBX
+145c212aa file=44464298 bytes=52 PUSH RDX
+145c212ab file=44464299 bytes=66c1f38b SHL BX,0x8b
+145c212af file=44464303 bytes=4151 PUSH R9
+145c212b1 file=44464305 bytes=4e89649468 MOV qword ptr [RSP + R10*0x4 + 0x68],R12
+145c212b6 file=44464310 bytes=410fb7c2 MOVZX EAX,R10W
+145c212ba file=44464314 bytes=4153 PUSH R11
+145c212bc file=44464316 bytes=55 PUSH RBP
+145c212bd file=44464317 bytes=41c1e2dc SHL R10D,0xdc
+145c212c1 file=44464321 bytes=428bbc9480000000 MOV EDI,dword ptr [RSP + R10*0x4 + 0x80]
+145c212c9 file=44464329 bytes=0f84db780c00 JZ 0x145ce8baa
+FLOW 145c212c9 -> 145ce8baa type=CONDITIONAL_JUMP
+CONDITIONAL-FALLTHROUGH 145c212cf
+BLOCK 145c4e8cb file=44650187
+145c4e8cb file=44650187 bytes=ffc8 DEC EAX
+145c4e8cd file=44650189 bytes=53 PUSH RBX
+145c4e8ce file=44650190 bytes=66c1c54c ROL BP,0x4c
+145c4e8d2 file=44650194 bytes=56 PUSH RSI
+145c4e8d3 file=44650195 bytes=f79434fa86f1fc NOT dword ptr [RSP + RSI*0x1 + -0x30e7906]
+145c4e8da file=44650202 bytes=3184340087f1fc XOR dword ptr [RSP + RSI*0x1 + -0x30e7900],EAX
+145c4e8e1 file=44650209 bytes=488b9c74f80de3f9 MOV RBX,qword ptr [RSP + RSI*0x2 + -0x61cf208]
+145c4e8e9 file=44650217 bytes=660fb3fe BTR SI,DI
+145c4e8ed file=44650221 bytes=480f43d7 CMOVNC RDX,RDI
+145c4e8f1 file=44650225 bytes=4863c0 MOVSXD RAX,EAX
+145c4e8f4 file=44650228 bytes=4881dd0d722f82 SBB RBP,-0x7dd08df3
+145c4e8fb file=44650235 bytes=4c03c8 ADD R9,RAX
+145c4e8fe file=44650238 bytes=480fcd BSWAP RBP
+145c4e901 file=44650241 bytes=66f7da NEG DX
+145c4e904 file=44650244 bytes=4c898c1404424cfc MOV qword ptr [RSP + RDX*0x1 + -0x3b3bdfc],R9
+145c4e90c file=44650252 bytes=c20800 RET 0x8
+Fallthrough not followed at control transfer
+BLOCK 1459d44b8 file=42052280
+1459d44b8 file=42052280 bytes=f6db NEG BL
+1459d44ba file=42052282 bytes=0fb7e9 MOVZX EBP,CX
+1459d44bd file=42052285 bytes=48898c6c2cf5feff MOV qword ptr [RSP + RBP*0x2 + -0x10ad4],RCX
+1459d44c5 file=42052293 bytes=8bbc6c2cf5feff MOV EDI,dword ptr [RSP + RBP*0x2 + -0x10ad4]
+1459d44cc file=42052300 bytes=fecb DEC BL
+1459d44ce file=42052302 bytes=0fb6c1 MOVZX EAX,CL
+1459d44d1 file=42052305 bytes=66ffc0 INC AX
+1459d44d4 file=42052308 bytes=0f8b3b2e3100 JNP 0x145ce7315
+FLOW 1459d44d4 -> 145ce7315 type=CONDITIONAL_JUMP
+CONDITIONAL-FALLTHROUGH 1459d44da
+BLOCK 145ce8baa file=45281706
+145ce8baa file=45281706 bytes=f7d7 NOT EDI
+145ce8bac file=45281708 bytes=81f7153f1526 XOR EDI,0x26153f15
+145ce8bb2 file=45281714 bytes=ffcf DEC EDI
+145ce8bb4 file=45281716 bytes=d3cb ROR EBX,CL
+145ce8bb6 file=45281718 bytes=81f72d2b2918 XOR EDI,0x18292b2d
+145ce8bbc file=45281724 bytes=448bd9 MOV R11D,ECX
+145ce8bbf file=45281727 bytes=99 CDQ
+145ce8bc0 file=45281728 bytes=4803fd ADD RDI,RBP
+145ce8bc3 file=45281731 bytes=418d8a00000001 LEA ECX,[R10 + 0x1000000]
+145ce8bca file=45281738 bytes=48c1f108 SHL RCX,0x8
+145ce8bce file=45281742 bytes=4803f9 ADD RDI,RCX
+145ce8bd1 file=45281745 bytes=664423db AND R11W,BX
+145ce8bd5 file=45281749 bytes=4889b45c48feffe8 MOV qword ptr [RSP + RBX*0x2 + -0x170001b8],RSI
+145ce8bdd file=45281757 bytes=4823db AND RBX,RBX
+145ce8be0 file=45281760 bytes=4d8d8c5890fbffe8 LEA R9,[R8 + RBX*0x2 + -0x17000470]
+145ce8be8 file=45281768 bytes=0fbfcb MOVSX ECX,BX
+145ce8beb file=45281771 bytes=0f9fc2 SETG DL
+145ce8bee file=45281774 bytes=0fafdb IMUL EBX,EBX
+145ce8bf1 file=45281777 bytes=4180e1f0 AND R9B,0xf0
+145ce8bf5 file=45281781 bytes=418bf3 MOV ESI,R11D
+145ce8bf8 file=45281784 bytes=498be1 MOV RSP,R9
+145ce8bfb file=45281787 bytes=bd3410baed MOV EBP,0xedba1034
+145ce8c00 file=45281792 bytes=448bcd MOV R9D,EBP
+145ce8c03 file=45281795 bytes=4151 PUSH R9
+145ce8c05 file=45281797 bytes=4c8bdf MOV R11,RDI
+145ce8c08 file=45281800 bytes=e89ac2f1ff CALL 0x145c04ea7
+FLOW 145ce8c08 -> 145c04ea7 type=UNCONDITIONAL_CALL
+Fallthrough not followed at control transfer
+BLOCK 145c212cf file=44464335
+145c212cf file=44464335 bytes=41f6fa IDIV R10B
+145c212d2 file=44464338 bytes=41c1c303 ROL R11D,0x3
+145c212d6 file=44464342 bytes=4181f31cf386ba XOR R11D,0xba86f31c
+145c212dd file=44464349 bytes=490fc8 BSWAP R8
+145c212e0 file=44464352 bytes=418bc8 MOV ECX,R8D
+145c212e3 file=44464355 bytes=478d9c539c40e522 LEA R11D,[R11 + R10*0x2 + 0x22e5409c]
+145c212eb file=44464363 bytes=41d1cb ROR R11D,0x1
+145c212ee file=44464366 bytes=48c1f19c SHL RCX,0x9c
+145c212f2 file=44464370 bytes=41b93e6892fb MOV R9D,0xfb92683e
+145c212f8 file=44464376 bytes=490fc8 BSWAP R8
+145c212fb file=44464379 bytes=57 PUSH RDI
+145c212fc file=44464380 bytes=e82db21300 CALL 0x145d5c52e
+FLOW 145c212fc -> 145d5c52e type=UNCONDITIONAL_CALL
+Fallthrough not followed at control transfer
+BLOCK 145ce7315 file=45275413
+145ce7315 file=45275413 bytes=f6db NEG BL
+145ce7317 file=45275415 bytes=c0f9c1 SAR CL,0xc1
+145ce731a file=45275418 bytes=0fbae5a6 BT EBP,0xa6
+145ce731e file=45275422 bytes=48d3cf ROR RDI,CL
+145ce7321 file=45275425 bytes=4432db XOR R11B,BL
+145ce7324 file=45275428 bytes=66c1e506 SHL BP,0x6
+145ce7328 file=45275432 bytes=488d5c1c08 LEA RBX,[RSP + RBX*0x1 + 0x8]
+145ce732d file=45275437 bytes=e817a70a00 CALL 0x145d91a49
+FLOW 145ce732d -> 145d91a49 type=UNCONDITIONAL_CALL
+Fallthrough not followed at control transfer
+BLOCK 1459d44da file=42052314
+1459d44da file=42052314 bytes=13c8 ADC ECX,EAX
+1459d44dc file=42052316 bytes=49c1ca17 ROR R10,0x17
+1459d44e0 file=42052320 bytes=664103d2 ADD DX,R10W
+1459d44e4 file=42052324 bytes=11545c10 ADC dword ptr [RSP + RBX*0x2 + 0x10],EDX
+1459d44e8 file=42052328 bytes=4c899c54b066ffff MOV qword ptr [RSP + RDX*0x2 + -0x9950],R11
+1459d44f0 file=42052336 bytes=0fbeea MOVSX EBP,DL
+1459d44f3 file=42052339 bytes=314c1c10 XOR dword ptr [RSP + RBX*0x1 + 0x10],ECX
+1459d44f7 file=42052343 bytes=fec3 INC BL
+1459d44f9 file=42052345 bytes=6699 CWD
+1459d44fb file=42052347 bytes=4c894c1cff MOV qword ptr [RSP + RBX*0x1 + -0x1],R9
+1459d4500 file=42052352 bytes=4c8b5c1c0f MOV R11,qword ptr [RSP + RBX*0x1 + 0xf]
+1459d4505 file=42052357 bytes=480fcd BSWAP RBP
+1459d4508 file=42052360 bytes=58 POP RAX
+1459d4509 file=42052361 bytes=4863c9 MOVSXD RCX,ECX
+1459d450c file=42052364 bytes=4c894c5c06 MOV qword ptr [RSP + RBX*0x2 + 0x6],R9
+1459d4511 file=42052369 bytes=0f80ee543100 JO 0x145ce9a05
+FLOW 1459d4511 -> 145ce9a05 type=CONDITIONAL_JUMP
+CONDITIONAL-FALLTHROUGH 1459d4517
+BLOCK 145c04ea7 file=44348583
+145c04ea7 file=44348583 bytes=41ba9bc70ea4 MOV R10D,0xa40ec79b
+145c04ead file=44348589 bytes=49b90000000000000000 MOV R9,0x0
+145c04eb7 file=44348599 bytes=4152 PUSH R10
+145c04eb9 file=44348601 bytes=4d2bd9 SUB R11,R9
+145c04ebc file=44348604 bytes=488d642418 LEA RSP,[RSP + 0x18]
+145c04ec1 file=44348609 bytes=bd800cbc5b MOV EBP,0x5bbc0c80
+145c04ec6 file=44348614 bytes=488d35f4ffffff LEA RSI,[0x145c04ec1]
+145c04ecd file=44348621 bytes=e8ce1f0e00 CALL 0x145ce6ea0
+FLOW 145c04ecd -> 145ce6ea0 type=UNCONDITIONAL_CALL
+Fallthrough not followed at control transfer
+BLOCK 145d5c52e file=45755182
+145d5c52e file=45755182 bytes=4ac78414b2fe1cdc39c1a149 MOV qword ptr [RSP + R10*0x1 + -0x23e3014e],0x49a1c139
+145d5c53a file=45755194 bytes=46319c14bafe1cdc XOR dword ptr [RSP + R10*0x1 + -0x23e30146],R11D
+145d5c542 file=45755202 bytes=66410fbaf83a BTC R8W,0x3a
+145d5c548 file=45755208 bytes=c0c206 ROL DL,0x6
+145d5c54b file=45755211 bytes=4a8bbc14bafe1cdc MOV RDI,qword ptr [RSP + R10*0x1 + -0x23e30146]
+145d5c553 file=45755219 bytes=feca DEC DL
+145d5c555 file=45755221 bytes=4ac78444a6f6ffff82da2fcb MOV qword ptr [RSP + R8*0x2 + -0x95a],-0x34d0257e
+145d5c561 file=45755233 bytes=6641c1fa6f SAR R10W,0x6f
+145d5c566 file=45755238 bytes=4d63db MOVSXD R11,R11D
+145d5c569 file=45755241 bytes=4913eb ADC RBP,R11
+145d5c56c file=45755244 bytes=428b9c1300001ddc MOV EBX,dword ptr [RBX + R10*0x1 + -0x23e30000]
+145d5c574 file=45755252 bytes=6681c21df7 ADD DX,0xf71d
+145d5c579 file=45755257 bytes=450fb6d9 MOVZX R11D,R9B
+145d5c57d file=45755261 bytes=59 POP RCX
+145d5c57e file=45755262 bytes=4159 POP R9
+145d5c580 file=45755264 bytes=0f889404ecff JS 0x145c1ca1a
+FLOW 145d5c580 -> 145c1ca1a type=CONDITIONAL_JUMP
+CONDITIONAL-FALLTHROUGH 145d5c586
+BLOCK 145d91a49 file=45973577
+145d91a49 file=45973577 bytes=5a POP RDX
+145d91a4a file=45973578 bytes=4881c2dfb90900 ADD RDX,0x9b9df
+145d91a51 file=45973585 bytes=ffe2 JMP RDX
+Fallthrough not followed at control transfer
+BLOCK 145ce9a05 file=45285381
+145ce9a05 file=45285381 bytes=4d0fabc3 BTS R11,R8
+145ce9a09 file=45285385 bytes=418beb MOV EBP,R11D
+145ce9a0c file=45285388 bytes=480bca OR RCX,RDX
+145ce9a0f file=45285391 bytes=410fbfd3 MOVSX EDX,R11W
+145ce9a13 file=45285395 bytes=450fbbd8 BTC R8D,R11D
+145ce9a17 file=45285399 bytes=0f822421edff JC 0x145bbbb41
+FLOW 145ce9a17 -> 145bbbb41 type=CONDITIONAL_JUMP
+CONDITIONAL-FALLTHROUGH 145ce9a1d
+BLOCK 1459d4517 file=42052375
+1459d4517 file=42052375 bytes=0f95441c0c SETNZ byte ptr [RSP + RBX*0x1 + 0xc]
+1459d451c file=42052380 bytes=4803f1 ADD RSI,RCX
+1459d451f file=42052383 bytes=53 PUSH RBX
+1459d4520 file=42052384 bytes=48c1441c013e ROL qword ptr [RSP + RBX*0x1 + 0x1],0x3e
+1459d4526 file=42052390 bytes=0f92c3 SETC BL
+1459d4529 file=42052393 bytes=4889341c MOV qword ptr [RSP + RBX*0x1],RSI
+1459d452d file=42052397 bytes=c21000 RET 0x10
+Fallthrough not followed at control transfer
+BLOCK 145ce6ea0 file=45274272
+145ce6ea0 file=45274272 bytes=448bd5 MOV R10D,EBP
+145ce6ea3 file=45274275 bytes=8bc5 MOV EAX,EBP
+145ce6ea5 file=45274277 bytes=458b8c3a80f343a4 MOV R9D,dword ptr [R10 + RDI*0x1 + -0x5bbc0c80]
+145ce6ead file=45274285 bytes=66412bea SUB BP,R10W
+145ce6eb1 file=45274289 bytes=488dbc0784f343a4 LEA RDI,[RDI + RAX*0x1 + -0x5bbc0c7c]
+145ce6eb9 file=45274297 bytes=4889ac0480f343a4 MOV qword ptr [RSP + RAX*0x1 + -0x5bbc0c80],RBP
+145ce6ec1 file=45274305 bytes=428b941480f343a4 MOV EDX,dword ptr [RSP + R10*0x1 + -0x5bbc0c80]
+145ce6ec9 file=45274313 bytes=4533cb XOR R9D,R11D
+145ce6ecc file=45274316 bytes=e88260f8ff CALL 0x145c6cf53
+FLOW 145ce6ecc -> 145c6cf53 type=UNCONDITIONAL_CALL
+Fallthrough not followed at control transfer
+BLOCK 145c1ca1a file=44445722
+145c1ca1a file=44445722 bytes=41b91e1e3b24 MOV R9D,0x243b1e1e
+145c1ca20 file=44445728 bytes=4e8d8c4c7cc589b7 LEA R9,[RSP + R9*0x2 + -0x48763a84]
+145c1ca28 file=44445736 bytes=e978860000 JMP 0x145c250a5
+FLOW 145c1ca28 -> 145c250a5 type=UNCONDITIONAL_JUMP
+Fallthrough not followed at control transfer
+BLOCK 145d5c586 file=45755270
+145d5c586 file=45755270 bytes=488b7c2450 MOV RDI,qword ptr [RSP + 0x50]
+145d5c58b file=45755275 bytes=488b442408 MOV RAX,qword ptr [RSP + 0x8]
+145d5c590 file=45755280 bytes=488d8420b2250d00 LEA RAX,[RAX + 0xd25b2]
+145d5c598 file=45755288 bytes=ffe0 JMP RAX
+Fallthrough not followed at control transfer
+BLOCK 145bbbb41 file=44048705
+145bbbb41 file=44048705 bytes=4a8d148d9b039c1a LEA RDX,[0x1a9c039b + R9*0x4]
+145bbbb49 file=44048713 bytes=498dbc39dec9ffff LEA RDI,[R9 + RDI*0x1 + -0x3622]
+145bbbb51 file=44048721 bytes=468b844fc493ffff MOV R8D,dword ptr [RDI + R9*0x2 + -0x6c3c]
+145bbbb59 file=44048729 bytes=66050a92 ADD AX,0x920a
+145bbbb5d file=44048733 bytes=e8b9dc1d00 CALL 0x145d9981b
+FLOW 145bbbb5d -> 145d9981b type=UNCONDITIONAL_CALL
+Fallthrough not followed at control transfer
+BLOCK 145ce9a1d file=45285405
+145ce9a1d file=45285405 bytes=4b898c01fb08d5e4 MOV qword ptr [R9 + R8*0x1 + -0x1b2af705],RCX
+145ce9a25 file=45285413 bytes=488d345589e7bd0f LEA RSI,[0xfbde789 + RDX*0x2]
+145ce9a2d file=45285421 bytes=4012ea ADC BPL,DL
+145ce9a30 file=45285424 bytes=418b6c1bfe MOV EBP,dword ptr [R11 + RBX*0x1 + -0x2]
+145ce9a35 file=45285429 bytes=0f8d07d7e9ff JGE 0x145b87142
+FLOW 145ce9a35 -> 145b87142 type=CONDITIONAL_JUMP
+CONDITIONAL-FALLTHROUGH 145ce9a3b
+BLOCK 145c6cf53 file=44774739
+145c6cf53 file=44774739 bytes=4181f18d080214 XOR R9D,0x1402088d
+145c6cf5a file=44774746 bytes=41f7d9 NEG R9D
+145c6cf5d file=44774749 bytes=4889842c000044a4 MOV qword ptr [RSP + RBP*0x1 + -0x5bbc0000],RAX
+145c6cf65 file=44774757 bytes=0fbfca MOVSX ECX,DX
+145c6cf68 file=44774760 bytes=99 CDQ
+145c6cf69 file=44774761 bytes=41d1c9 ROR R9D,0x1
+145c6cf6c file=44774764 bytes=41ffc1 INC R9D
+145c6cf6f file=44774767 bytes=480fca BSWAP RDX
+145c6cf72 file=44774770 bytes=4e899c1488f343a4 MOV qword ptr [RSP + R10*0x1 + -0x5bbc0c78],R11
+145c6cf7a file=44774778 bytes=4831ac2c000044a4 XOR qword ptr [RSP + RBP*0x1 + -0x5bbc0000],RBP
+145c6cf82 file=44774786 bytes=23c5 AND EAX,EBP
+145c6cf84 file=44774788 bytes=420fc1ac1484f343a4 XADD dword ptr [RSP + R10*0x1 + -0x5bbc0c7c],EBP
+145c6cf8d file=44774797 bytes=44314c2c08 XOR dword ptr [RSP + RBP*0x1 + 0x8],R9D
+145c6cf92 file=44774802 bytes=f61cac NEG byte ptr [RSP + RBP*0x4]
+145c6cf95 file=44774805 bytes=4c8b5c2c08 MOV R11,qword ptr [RSP + RBP*0x1 + 0x8]
+145c6cf9a file=44774810 bytes=48f7e5 MUL RBP
+145c6cf9d file=44774813 bytes=4080cda4 OR BPL,0xa4
+145c6cfa1 file=44774817 bytes=0f8d7942dcff JGE 0x145a31220
+FLOW 145c6cfa1 -> 145a31220 type=CONDITIONAL_JUMP
+CONDITIONAL-FALLTHROUGH 145c6cfa7
+BLOCK 145c250a5 file=44480165
+145c250a5 file=44480165 bytes=493bd9 CMP RBX,R9
+145c250a8 file=44480168 bytes=e886180400 CALL 0x145c66933
+FLOW 145c250a8 -> 145c66933 type=UNCONDITIONAL_CALL
+Fallthrough not followed at control transfer
+BLOCK 145d9981b file=46005787
+145d9981b file=46005787 bytes=4533c3 XOR R8D,R11D
+145d9981e file=46005790 bytes=41f7d0 NOT R8D
+145d99821 file=46005793 bytes=6698 CBW
+145d99823 file=46005795 bytes=41c1c803 ROR R8D,0x3
+145d99827 file=46005799 bytes=41ffc0 INC R8D
+145d9982a file=46005802 bytes=4ac7844cc493ffff2adaa97b MOV qword ptr [RSP + R9*0x2 + -0x6c3c],0x7ba9da2a
+145d99836 file=46005814 bytes=41f7d8 NEG R8D
+145d99839 file=46005817 bytes=0bf0 OR ESI,EAX
+145d9983b file=46005819 bytes=6642898c0ce8c9ffff MOV word ptr [RSP + R9*0x1 + -0x3618],CX
+145d99844 file=46005828 bytes=664209840ce2c9ffff OR word ptr [RSP + R9*0x1 + -0x361e],AX
+145d9984d file=46005837 bytes=41f7d0 NOT R8D
+145d99850 file=46005840 bytes=0f96c0 SETBE AL
+145d99853 file=46005843 bytes=442bca SUB R9D,EDX
+145d99856 file=46005846 bytes=66c1e107 SHL CX,0x7
+145d9985a file=46005850 bytes=4c899c34443fede6 MOV qword ptr [RSP + RSI*0x1 + -0x1912c0bc],R11
+145d99862 file=46005858 bytes=44318434443fede6 XOR dword ptr [RSP + RSI*0x1 + -0x1912c0bc],R8D
+145d9986a file=46005866 bytes=415b POP R11
+145d9986c file=46005868 bytes=4423c9 AND R9D,ECX
+145d9986f file=46005871 bytes=4881d120202912 ADC RCX,0x12292020
+145d99876 file=46005878 bytes=4d63c0 MOVSXD R8,R8D
+145d99879 file=46005881 bytes=4d13d0 ADC R10,R8
+145d9987c file=46005884 bytes=4903c2 ADD RAX,R10
+145d9987f file=46005887 bytes=ffe0 JMP RAX
+Fallthrough not followed at control transfer
+BLOCK 145b87142 file=43833154
+145b87142 file=43833154 bytes=66440fc1c2 XADD DX,R8W
+145b87147 file=43833159 bytes=49f7d8 NEG R8
+145b8714a file=43833162 bytes=4a8d9c0306002a1b LEA RBX,[RBX + R8*0x1 + 0x1b2a0006]
+145b87152 file=43833170 bytes=33ef XOR EBP,EDI
+145b87154 file=43833172 bytes=41c0f083 SHL R8B,0x83
+145b87158 file=43833176 bytes=d1c5 ROL EBP,0x1
+145b8715a file=43833178 bytes=4881eaac300775 SUB RDX,0x750730ac
+145b87161 file=43833185 bytes=41c0f387 SHL R11B,0x87
+145b87165 file=43833189 bytes=0f86da270500 JBE 0x145bd9945
+FLOW 145b87165 -> 145bd9945 type=CONDITIONAL_JUMP
+CONDITIONAL-FALLTHROUGH 145b8716b
+BLOCK 145ce9a3b file=45285435
+145ce9a3b file=45285435 bytes=ffc3 INC EBX
+145ce9a3d file=45285437 bytes=66450fb6941bff834d90 MOVZX R10W,byte ptr [R11 + RBX*0x1 + -0x6fb27c01]
+145ce9a47 file=45285447 bytes=0fbed3 MOVSX EDX,BL
+145ce9a4a file=45285450 bytes=418a5c1301 MOV BL,byte ptr [R11 + RDX*0x1 + 0x1]
+145ce9a4f file=45285455 bytes=4d8d1c53 LEA R11,[R11 + RDX*0x2]
+145ce9a53 file=45285459 bytes=4c8d04550311947c LEA R8,[0x7c941103 + RDX*0x2]
+145ce9a5b file=45285467 bytes=4402d3 ADD R10B,BL
+145ce9a5e file=45285470 bytes=e89a77edff CALL 0x145bc11fd
+FLOW 145ce9a5e -> 145bc11fd type=UNCONDITIONAL_CALL
+Fallthrough not followed at control transfer
+BLOCK 145a31220 file=42432544
+145a31220 file=42432544 bytes=4133f8 XOR EDI,R8D
+145a31223 file=42432547 bytes=c1cf02 ROR EDI,0x2
+145a31226 file=42432550 bytes=81f7128a39ba XOR EDI,0xba398a12
+145a3122c file=42432556 bytes=98 CWDE
+145a3122d file=42432557 bytes=c1cf02 ROR EDI,0x2
+145a31230 file=42432560 bytes=c0c364 ROL BL,0x64
+145a31233 file=42432563 bytes=f7d7 NOT EDI
+145a31235 file=42432565 bytes=66c1ac14ecf5519246 SHR word ptr [RSP + RDX*0x1 + -0x6dae0a14],0x46
+145a3123e file=42432574 bytes=8bf1 MOV ESI,ECX
+145a31240 file=42432576 bytes=48818c14e6f5519207718da0 OR qword ptr [RSP + RDX*0x1 + -0x6dae0a1a],-0x5f728ef9
+145a3124c file=42432588 bytes=0fcf BSWAP EDI
+145a3124e file=42432590 bytes=6641c1f9c4 SAR R9W,0xc4
+145a31253 file=42432595 bytes=ffc7 INC EDI
+145a31255 file=42432597 bytes=4c898414e6f55192 MOV qword ptr [RSP + RDX*0x1 + -0x6dae0a1a],R8
+145a3125d file=42432605 bytes=448bc0 MOV R8D,EAX
+145a31260 file=42432608 bytes=31bc14e6f55192 XOR dword ptr [RSP + RDX*0x1 + -0x6dae0a1a],EDI
+145a31267 file=42432615 bytes=4158 POP R8
+145a31269 file=42432617 bytes=49ffc1 INC R9
+145a3126c file=42432620 bytes=6687f3 XCHG BX,SI
+145a3126f file=42432623 bytes=48c1f8c5 SAR RAX,0xc5
+145a31273 file=42432627 bytes=4863ff MOVSXD RDI,EDI
+145a31276 file=42432630 bytes=0f82fb7d1700 JC 0x145ba9077
+FLOW 145a31276 -> 145ba9077 type=CONDITIONAL_JUMP
+CONDITIONAL-FALLTHROUGH 145a3127c
+BLOCK 145c6cfa7 file=44774823
+145c6cfa7 file=44774823 bytes=4d63c9 MOVSXD R9,R9D
+145c6cfaa file=44774826 bytes=0f871286e1ff JA 0x145a855c2
+FLOW 145c6cfaa -> 145a855c2 type=CONDITIONAL_JUMP
+CONDITIONAL-FALLTHROUGH 145c6cfb0
+BLOCK 145c66933 file=44748595
+145c66933 file=44748595 bytes=48c74424008d4b8311 MOV qword ptr [RSP + 0x0],0x11834b8d
+145c6693c file=44748604 bytes=e8a83ffdff CALL 0x145c3a8e9
+FLOW 145c6693c -> 145c3a8e9 type=UNCONDITIONAL_CALL
+Fallthrough not followed at control transfer
+BLOCK 145bd9945 file=44171077
+145bd9945 file=44171077 bytes=f7d5 NOT EBP
+145bd9947 file=44171079 bytes=0fcd BSWAP EBP
+145bd9949 file=44171081 bytes=41fecb DEC R11B
+145bd994c file=44171084 bytes=0fbeca MOVSX ECX,DL
+145bd994f file=44171087 bytes=4153 PUSH R11
+145bd9951 file=44171089 bytes=d1c5 ROL EBP,0x1
+145bd9953 file=44171091 bytes=59 POP RCX
+145bd9954 file=44171092 bytes=49c1c8ef ROR R8,0xef
+145bd9958 file=44171096 bytes=4887f1 XCHG RCX,RSI
+145bd995b file=44171099 bytes=57 PUSH RDI
+145bd995c file=44171100 bytes=d3ea SHR EDX,CL
+145bd995e file=44171102 bytes=6641d3f3 SHL R11W,CL
+145bd9962 file=44171106 bytes=410fabf3 BTS R11D,ESI
+145bd9966 file=44171110 bytes=31ac94c8a0eeff XOR dword ptr [RSP + RDX*0x4 + -0x115f38],EBP
+145bd996d file=44171117 bytes=5f POP RDI
+145bd996e file=44171118 bytes=41f7d8 NEG R8D
+145bd9971 file=44171121 bytes=4150 PUSH R8
+145bd9973 file=44171123 bytes=4863ed MOVSXD RBP,EBP
+145bd9976 file=44171126 bytes=4c03d5 ADD R10,RBP
+145bd9979 file=44171129 bytes=f6d2 NOT DL
+145bd997b file=44171131 bytes=8bc6 MOV EAX,ESI
+145bd997d file=44171133 bytes=4e899484fcff87ff MOV qword ptr [RSP + R8*0x4 + -0x780004],R10
+145bd9985 file=44171141 bytes=c3 RET
+Fallthrough not followed at control transfer
+BLOCK 145b8716b file=43833195
+145b8716b file=43833195 bytes=f6542404 NOT byte ptr [RSP + 0x4]
+145b8716f file=43833199 bytes=4981eb02000000 SUB R11,0x2
+145b87176 file=43833206 bytes=e8fcc30000 CALL 0x145b93577
+FLOW 145b87176 -> 145b93577 type=UNCONDITIONAL_CALL
+Fallthrough not followed at control transfer
+BLOCK 145bc11fd file=44070909
+145bc11fd file=44070909 bytes=6645895453fe MOV word ptr [R11 + RDX*0x2 + -0x2],R10W
+145bc1203 file=44070915 bytes=448b4c57fe MOV R9D,dword ptr [RDI + RDX*0x2 + -0x2]
+145bc1208 file=44070920 bytes=488d7c3a03 LEA RDI,[RDX + RDI*0x1 + 0x3]
+145bc120d file=44070925 bytes=4433cd XOR R9D,EBP
+145bc1210 file=44070928 bytes=41d1c9 ROR R9D,0x1
+145bc1213 file=44070931 bytes=450fbfd0 MOVSX R10D,R8W
+145bc1217 file=44070935 bytes=4d0fabd0 BTS R8,R10
+145bc121b file=44070939 bytes=c0f266 SHL DL,0x66
+145bc121e file=44070942 bytes=41ffc9 DEC R9D
+145bc1221 file=44070945 bytes=4c895414c0 MOV qword ptr [RSP + RDX*0x1 + -0x40],R10
+145bc1226 file=44070950 bytes=41f7d9 NEG R9D
+145bc1229 file=44070953 bytes=bb97b8aca3 MOV EBX,0xa3acb897
+145bc122e file=44070958 bytes=4c87442408 XCHG qword ptr [RSP + 0x8],R8
+145bc1233 file=44070963 bytes=4981c0d2492200 ADD R8,0x2249d2
+145bc123a file=44070970 bytes=41ffe0 JMP R8
+Fallthrough not followed at control transfer
+BLOCK 145ba9077 file=43972215
+145ba9077 file=43972215 bytes=4803ef ADD RBP,RDI
+145ba907a file=43972218 bytes=f7db NEG EBX
+145ba907c file=43972220 bytes=66f7d9 NEG CX
+145ba907f file=43972223 bytes=ffe5 JMP RBP
+Fallthrough not followed at control transfer
+BLOCK 145a3127c file=42432636
+145a3127c file=42432636 bytes=e862512d00 CALL 0x145d063e3
+FLOW 145a3127c -> 145d063e3 type=UNCONDITIONAL_CALL
+Fallthrough not followed at control transfer
+BLOCK 145a855c2 file=42777538
+145a855c2 file=42777538 bytes=5d POP RBP
+145a855c3 file=42777539 bytes=52 PUSH RDX
+145a855c4 file=42777540 bytes=4913f1 ADC RSI,R9
+145a855c7 file=42777543 bytes=ffc0 INC EAX
+145a855c9 file=42777545 bytes=48017484fc ADD qword ptr [RSP + RAX*0x4 + -0x4],RSI
+145a855ce file=42777550 bytes=c20800 RET 0x8
+Fallthrough not followed at control transfer
+BLOCK 145c6cfb0 file=44774832
+145c6cfb0 file=44774832 bytes=4813dc ADC RBX,RSP
+145c6cfb3 file=44774835 bytes=4c890c43 MOV qword ptr [RBX + RAX*0x2],R9
+145c6cfb7 file=44774839 bytes=0fb64c38fe MOVZX ECX,byte ptr [RAX + RDI*0x1 + -0x2]
+145c6cfbc file=44774844 bytes=480fbae887 BTS RAX,0x87
+145c6cfc1 file=44774849 bytes=48c1cec4 ROR RSI,0xc4
+145c6cfc5 file=44774853 bytes=6681d2997d ADC DX,0x7d99
+145c6cfca file=44774858 bytes=4132cb XOR CL,R11B
+145c6cfcd file=44774861 bytes=0fb6d8 MOVZX EBX,AL
+145c6cfd0 file=44774864 bytes=440fb6c0 MOVZX R8D,AL
+145c6cfd4 file=44774868 bytes=80e935 SUB CL,0x35
+145c6cfd7 file=44774871 bytes=d0c9 ROR CL,0x1
+145c6cfd9 file=44774873 bytes=66f7d3 NOT BX
+145c6cfdc file=44774876 bytes=41c1c84c ROR R8D,0x4c
+145c6cfe0 file=44774880 bytes=4080f6a5 XOR SIL,0xa5
+145c6cfe4 file=44774884 bytes=fec1 INC CL
+145c6cfe6 file=44774886 bytes=f6d1 NOT CL
+145c6cfe8 file=44774888 bytes=50 PUSH RAX
+145c6cfe9 file=44774889 bytes=6633944403ffffff XOR DX,word ptr [RSP + RAX*0x2 + -0xfd]
+145c6cff1 file=44774897 bytes=0f94c2 SETZ DL
+145c6cff4 file=44774900 bytes=80d921 SBB CL,0x21
+145c6cff7 file=44774903 bytes=4432d9 XOR R11B,CL
+145c6cffa file=44774906 bytes=41f6d8 NEG R8B
+145c6cffd file=44774909 bytes=66894c0586 MOV word ptr [RBP + RAX*0x1 + -0x7a],CX
+145c6d002 file=44774914 bytes=4d8d84c00e22a469 LEA R8,[R8 + RAX*0x8 + 0x69a4220e]
+145c6d00a file=44774922 bytes=442b844403ffffff SUB R8D,dword ptr [RSP + RAX*0x2 + -0xfd]
+145c6d012 file=44774930 bytes=0fb69447fdfeffff MOVZX EDX,byte ptr [RDI + RAX*0x2 + -0x103]
+145c6d01a file=44774938 bytes=66c1ac4401ffffff86 SHR word ptr [RSP + RAX*0x2 + -0xff],0x86
+145c6d023 file=44774947 bytes=4132d3 XOR DL,R11B
+145c6d026 file=44774950 bytes=4032d6 XOR DL,SIL
+145c6d029 file=44774953 bytes=440fb7ce MOVZX R9D,SI
+145c6d02d file=44774957 bytes=66c1a48403feffffea SHL word ptr [RSP + RAX*0x4 + -0x1fd],0xea
+145c6d036 file=44774966 bytes=08bc4406ffffff OR byte ptr [RSP + RAX*0x2 + -0xfa],BH
+145c6d03d file=44774973 bytes=80da84 SBB DL,0x84
+145c6d040 file=44774976 bytes=c1e6cf SHL ESI,0xcf
+145c6d043 file=44774979 bytes=48ffc6 INC RSI
+145c6d046 file=44774982 bytes=f6d2 NOT DL
+145c6d048 file=44774984 bytes=0fb78c340180adff MOVZX ECX,word ptr [RSP + RSI*0x1 + -0x527fff]
+145c6d050 file=44774992 bytes=c0a4340080adff67 SHL byte ptr [RSP + RSI*0x1 + -0x528000],0x67
+145c6d058 file=44775000 bytes=401ad6 SBB DL,SIL
+145c6d05b file=44775003 bytes=4159 POP R9
+145c6d05d file=44775005 bytes=f6da NEG DL
+145c6d05f file=44775007 bytes=e86bf10c00 CALL 0x145d3c1cf
+FLOW 145c6d05f -> 145d3c1cf type=UNCONDITIONAL_CALL
+Fallthrough not followed at control transfer
+BLOCK 145c3a8e9 file=44568297
+145c3a8e9 file=44568297 bytes=488d642410 LEA RSP,[RSP + 0x10]
+145c3a8ee file=44568302 bytes=0f879c89ffff JA 0x145c33290
+FLOW 145c3a8ee -> 145c33290 type=CONDITIONAL_JUMP
+CONDITIONAL-FALLTHROUGH 145c3a8f4
+BLOCK 145b93577 file=43883383
+145b93577 file=43883383 bytes=66418913 MOV word ptr [R11],DX
+145b9357b file=43883387 bytes=415a POP R10
+145b9357d file=43883389 bytes=8b4c2400 MOV ECX,dword ptr [RSP + 0x0]
+145b93581 file=43883393 bytes=488d89311bb28d LEA RCX,[RCX + -0x724de4cf]
+145b93588 file=43883400 bytes=8b844f7a1662d0 MOV EAX,dword ptr [RDI + RCX*0x2 + -0x2f9de986]
+145b9358f file=43883407 bytes=4c8d9489374d85fc LEA R10,[RCX + RCX*0x4 + -0x37ab2c9]
+145b93597 file=43883415 bytes=ba03003ede MOV EDX,0xde3e0003
+145b9359c file=43883420 bytes=488dbc8ff82cc4a0 LEA RDI,[RDI + RCX*0x4 + -0x5f3bd308]
+145b935a4 file=43883428 bytes=c1840c400b31e852 ROL dword ptr [RSP + RCX*0x1 + -0x17cef4c0],0x52
+145b935ac file=43883436 bytes=4c8d8c8a322389f5 LEA R9,[RDX + RCX*0x4 + -0xa76dcce]
+145b935b4 file=43883444 bytes=4429940c410b31e8 SUB dword ptr [RSP + RCX*0x1 + -0x17cef4bf],R10D
+145b935bc file=43883452 bytes=33c5 XOR EAX,EBP
+145b935be file=43883454 bytes=4158 POP R8
+145b935c0 file=43883456 bytes=80cab7 OR DL,0xb7
+145b935c3 file=43883459 bytes=4186ca XCHG R10B,CL
+145b935c6 file=43883462 bytes=ffc8 DEC EAX
+145b935c8 file=43883464 bytes=e8be34fdff CALL 0x145b66a8b
+FLOW 145b935c8 -> 145b66a8b type=UNCONDITIONAL_CALL
+Fallthrough not followed at control transfer
+BLOCK 145d063e3 file=45402595
+145d063e3 file=45402595 bytes=48ff8c1c56d03f68 DEC qword ptr [RSP + RBX*0x1 + 0x683fd056]
+145d063eb file=45402603 bytes=4889ac1c36d03f68 MOV qword ptr [RSP + RBX*0x1 + 0x683fd036],RBP
+145d063f3 file=45402611 bytes=c22000 RET 0x20
+Fallthrough not followed at control transfer
+BLOCK 145d3c1cf file=45623247
+145d3c1cf file=45623247 bytes=4432da XOR R11B,DL
+145d3c1d2 file=45623250 bytes=41f6d0 NOT R8B
+145d3c1d5 file=45623253 bytes=488d541408 LEA RDX,[RSP + RDX*0x1 + 0x8]
+145d3c1da file=45623258 bytes=4c898cf4f8ff6bfd MOV qword ptr [RSP + RSI*0x8 + -0x2940008],R9
+145d3c1e2 file=45623266 bytes=41ffc9 DEC R9D
+145d3c1e5 file=45623269 bytes=488b8432ff7fadff MOV RAX,qword ptr [RDX + RSI*0x1 + -0x528001]
+145d3c1ed file=45623277 bytes=48898435fd7fadff MOV qword ptr [RBP + RSI*0x1 + -0x528003],RAX
+145d3c1f5 file=45623285 bytes=49f7d9 NEG R9
+145d3c1f8 file=45623288 bytes=450fabc9 BTS R9D,R9D
+145d3c1fc file=45623292 bytes=488dac75fcff5aff LEA RBP,[RBP + RSI*0x2 + -0xa50004]
+145d3c204 file=45623300 bytes=44878474feff5aff XCHG dword ptr [RSP + RSI*0x2 + -0xa50002],R8D
+145d3c20c file=45623308 bytes=338c3ef87fadff XOR ECX,dword ptr [RSI + RDI*0x1 + -0x528008]
+145d3c213 file=45623315 bytes=4b8d94012e2ba69e LEA RDX,[R9 + R8*0x1 + -0x6159d4d2]
+145d3c21b file=45623323 bytes=488dbc3ef87fadff LEA RDI,[RSI + RDI*0x1 + -0x528008]
+145d3c223 file=45623331 bytes=4150 PUSH R8
+145d3c225 file=45623333 bytes=480fc194340180adff XADD qword ptr [RSP + RSI*0x1 + -0x527fff],RDX
+145d3c22e file=45623342 bytes=80a4b40700b6feb1 AND byte ptr [RSP + RSI*0x4 + -0x149fff9],0xb1
+145d3c236 file=45623350 bytes=4133cb XOR ECX,R11D
+145d3c239 file=45623353 bytes=c1ee13 SHR ESI,0x13
+145d3c23c file=45623356 bytes=66ffca DEC DX
+145d3c23f file=45623359 bytes=41ffc1 INC R9D
+145d3c242 file=45623362 bytes=ffc9 DEC ECX
+145d3c244 file=45623364 bytes=d1c1 ROL ECX,0x1
+145d3c246 file=45623366 bytes=48c14c34fe0e ROR qword ptr [RSP + RSI*0x1 + -0x2],0xe
+145d3c24c file=45623372 bytes=e87ddedbff CALL 0x145afa0ce
+FLOW 145d3c24c -> 145afa0ce type=UNCONDITIONAL_CALL
+Fallthrough not followed at control transfer
+BLOCK 145c33290 file=44538000
+145c33290 file=44538000 bytes=68b4621c7a PUSH 0x7a1c62b4
+145c33295 file=44538005 bytes=e8caa71300 CALL 0x145d6da64
+FLOW 145c33295 -> 145d6da64 type=UNCONDITIONAL_CALL
+Fallthrough not followed at control transfer
+BLOCK 145c3a8f4 file=44568308
+145c3a8f4 file=44568308 bytes=4c8bc4 MOV R8,RSP
+145c3a8f7 file=44568311 bytes=b9a170a36d MOV ECX,0x6da370a1
+145c3a8fc file=44568316 bytes=8d8997905c92 LEA ECX,[RCX + -0x6da36f69]
+145c3a902 file=44568322 bytes=41ba14869065 MOV R10D,0x65908614
+145c3a908 file=44568328 bytes=4d8d941a6c796f9a LEA R10,[R10 + RBX*0x1 + -0x65908694]
+145c3a910 file=44568336 bytes=e8a0b4ddff CALL 0x145a15db5
+FLOW 145c3a910 -> 145a15db5 type=UNCONDITIONAL_CALL
+Fallthrough not followed at control transfer
+BLOCK 145b66a8b file=43700363
+145b66a8b file=43700363 bytes=664181c28b16 ADD R10W,0x168b
+145b66a91 file=43700369 bytes=0fc8 BSWAP EAX
+145b66a93 file=43700371 bytes=4a8d9c52b6eab9f6 LEA RBX,[RDX + R10*0x2 + -0x946154a]
+145b66a9b file=43700379 bytes=410fafca IMUL ECX,R10D
+145b66a9f file=43700383 bytes=410ad1 OR DL,R9B
+145b66aa2 file=43700386 bytes=f7d0 NOT EAX
+145b66aa4 file=43700388 bytes=4c8d14cda204ad3b LEA R10,[0x3bad04a2 + RCX*0x8]
+145b66aac file=43700396 bytes=2acb SUB CL,BL
+145b66aae file=43700398 bytes=6641f7d8 NEG R8W
+145b66ab2 file=43700402 bytes=0fc8 BSWAP EAX
+145b66ab4 file=43700404 bytes=4c89542400 MOV qword ptr [RSP + 0x0],R10
+145b66ab9 file=43700409 bytes=e88eee1700 CALL 0x145ce594c
+FLOW 145b66ab9 -> 145ce594c type=UNCONDITIONAL_CALL
+Fallthrough not followed at control transfer
+BLOCK 145afa0ce file=43255502
+145afa0ce file=43255502 bytes=ffc9 DEC ECX
+145afa0d0 file=43255504 bytes=4159 POP R9
+145afa0d2 file=43255506 bytes=4981c12c7c0a00 ADD R9,0xa7c2c
+145afa0d9 file=43255513 bytes=41ffe1 JMP R9
+Fallthrough not followed at control transfer
+BLOCK 145d6da64 file=45826148
+145d6da64 file=45826148 bytes=e9a0e8d5ff JMP 0x145acc309
+FLOW 145d6da64 -> 145acc309 type=UNCONDITIONAL_JUMP
+Fallthrough not followed at control transfer
+BLOCK 145a15db5 file=42320821
+145a15db5 file=42320821 bytes=689398b9f1 PUSH -0xe46676d
+145a15dba file=42320826 bytes=e800c43c00 CALL 0x145de21bf
+FLOW 145a15dba -> 145de21bf type=UNCONDITIONAL_CALL
+Fallthrough not followed at control transfer
+BLOCK 145ce594c file=45268812
+145ce594c file=45268812 bytes=4d8d948abe983900 LEA R10,[R10 + RCX*0x4 + 0x3998be]
+145ce5954 file=45268820 bytes=d1c8 ROR EAX,0x1
+145ce5956 file=45268822 bytes=48896c2408 MOV qword ptr [RSP + 0x8],RBP
+145ce595b file=45268827 bytes=4c89442400 MOV qword ptr [RSP + 0x0],R8
+145ce5960 file=45268832 bytes=31442408 XOR dword ptr [RSP + 0x8],EAX
+145ce5964 file=45268836 bytes=4c8d045520d4334a LEA R8,[0x4a33d420 + RDX*0x2]
+145ce596c file=45268844 bytes=48ffc2 INC RDX
+145ce596f file=45268847 bytes=410f9ac2 SETP R10B
+145ce5973 file=45268851 bytes=488b6c2408 MOV RBP,qword ptr [RSP + 0x8]
+145ce5978 file=45268856 bytes=f6542407 NOT byte ptr [RSP + 0x7]
+145ce597c file=45268860 bytes=4863c0 MOVSXD RAX,EAX
+145ce597f file=45268863 bytes=48ff4c2400 DEC qword ptr [RSP + 0x0]
+145ce5984 file=45268868 bytes=48894c2408 MOV qword ptr [RSP + 0x8],RCX
+145ce5989 file=45268873 bytes=4803f0 ADD RSI,RAX
+145ce598c file=45268876 bytes=52 PUSH RDX
+145ce598d file=45268877 bytes=66f75c2411 NEG word ptr [RSP + 0x11]
+145ce5992 file=45268882 bytes=5a POP RDX
+145ce5993 file=45268883 bytes=415a POP R10
+145ce5995 file=45268885 bytes=58 POP RAX
+145ce5996 file=45268886 bytes=0f8c74aad1ff JL 0x145a00410
+FLOW 145ce5996 -> 145a00410 type=CONDITIONAL_JUMP
+CONDITIONAL-FALLTHROUGH 145ce599c
+BLOCK 145acc309 file=43067657
+145acc309 file=43067657 bytes=488d642410 LEA RSP,[RSP + 0x10]
+145acc30e file=43067662 bytes=ffe5 JMP RBP
+Fallthrough not followed at control transfer
+BLOCK 145de21bf file=46303167
+145de21bf file=46303167 bytes=4981e2f0ffffff AND R10,-0x10
+145de21c6 file=46303174 bytes=e9814d0000 JMP 0x145de6f4c
+FLOW 145de21c6 -> 145de6f4c type=UNCONDITIONAL_JUMP
+Fallthrough not followed at control transfer
+BLOCK 145a00410 file=42232336
+145a00410 file=42232336 bytes=ba0b7b2582 MOV EDX,0x82257b0b
+145a00415 file=42232341 bytes=48c1fac7 SAR RDX,0xc7
+145a00419 file=42232345 bytes=480fafd2 IMUL RDX,RDX
+145a0041d file=42232349 bytes=488d9424b8010000 LEA RDX,[RSP + 0x1b8]
+145a00425 file=42232357 bytes=4c3bda CMP R11,RDX
+145a00428 file=42232360 bytes=6886a7045b PUSH 0x5b04a786
+145a0042d file=42232365 bytes=488d642408 LEA RSP,[RSP + 0x8]
+145a00432 file=42232370 bytes=0f8717c51e00 JA 0x145bec94f
+FLOW 145a00432 -> 145bec94f type=CONDITIONAL_JUMP
+CONDITIONAL-FALLTHROUGH 145a00438
+BLOCK 145ce599c file=45268892
+145ce599c file=45268892 bytes=498bac317103f6b1 MOV RBP,qword ptr [R9 + RSI*0x1 + -0x4e09fc8f]
+145ce59a4 file=45268900 bytes=8bce MOV ECX,ESI
+145ce59a6 file=45268902 bytes=458b9c097903f6b1 MOV R11D,dword ptr [R9 + RCX*0x1 + -0x4e09fc87]
+145ce59ae file=45268910 bytes=4d8d8c317d03f6b1 LEA R9,[R9 + RSI*0x1 + -0x4e09fc83]
+145ce59b6 file=45268918 bytes=44899c0d7103f6b1 MOV dword ptr [RBP + RCX*0x1 + -0x4e09fc8f],R11D
+145ce59be file=45268926 bytes=448b840b7103f6b1 MOV R8D,dword ptr [RBX + RCX*0x1 + -0x4e09fc8f]
+145ce59c6 file=45268934 bytes=488d9c1e7503f6b1 LEA RBX,[RSI + RBX*0x1 + -0x4e09fc8b]
+145ce59ce file=45268942 bytes=0fbec1 MOVSX EAX,CL
+145ce59d1 file=45268945 bytes=6698 CBW
+145ce59d3 file=45268947 bytes=4889b4347103f6b1 MOV qword ptr [RSP + RSI*0x1 + -0x4e09fc8f],RSI
+145ce59db file=45268955 bytes=4433c7 XOR R8D,EDI
+145ce59de file=45268958 bytes=48f7d6 NOT RSI
+145ce59e1 file=45268961 bytes=6698 CBW
+145ce59e3 file=45268963 bytes=41f7d8 NEG R8D
+145ce59e6 file=45268966 bytes=48f7e9 IMUL RCX
+145ce59e9 file=45268969 bytes=660fc1943496fc094e XADD word ptr [RSP + RSI*0x1 + 0x4e09fc96],DX
+145ce59f2 file=45268978 bytes=0f950454 SETNZ byte ptr [RSP + RDX*0x2]
+145ce59f6 file=45268982 bytes=458d847000e2f57d LEA R8D,[R8 + RSI*0x2 + 0x7df5e200]
+145ce59fe file=45268990 bytes=48d3b43490fc094e SHL qword ptr [RSP + RSI*0x1 + 0x4e09fc90],CL
+145ce5a06 file=45268998 bytes=4181f0833e20de XOR R8D,0xde203e83
+145ce5a0d file=45269005 bytes=480bd1 OR RDX,RCX
+145ce5a10 file=45269008 bytes=660fbbc2 BTC DX,AX
+145ce5a14 file=45269012 bytes=48c1feb4 SAR RSI,0xb4
+145ce5a18 file=45269016 bytes=4433c6 XOR R8D,ESI
+145ce5a1b file=45269019 bytes=5d POP RBP
+145ce5a1c file=45269020 bytes=33c2 XOR EAX,EDX
+145ce5a1e file=45269022 bytes=c1fe77 SAR ESI,0x77
+145ce5a21 file=45269025 bytes=57 PUSH RDI
+145ce5a22 file=45269026 bytes=443184147303f6b1 XOR dword ptr [RSP + RDX*0x1 + -0x4e09fc8d],R8D
+145ce5a2a file=45269034 bytes=f7d6 NOT ESI
+145ce5a2c file=45269036 bytes=f7f1 DIV ECX
+145ce5a2e file=45269038 bytes=5f POP RDI
+145ce5a2f file=45269039 bytes=f6d8 NEG AL
+145ce5a31 file=45269041 bytes=4d63c0 MOVSXD R8,R8D
+145ce5a34 file=45269044 bytes=52 PUSH RDX
+145ce5a35 file=45269045 bytes=4d03d0 ADD R10,R8
+145ce5a38 file=45269048 bytes=4c891434 MOV qword ptr [RSP + RSI*0x1],R10
+145ce5a3c file=45269052 bytes=c3 RET
+Fallthrough not followed at control transfer
+BLOCK 145de6f4c file=46323020
+145de6f4c file=46323020 bytes=e81328e0ff CALL 0x145be9764
+FLOW 145de6f4c -> 145be9764 type=UNCONDITIONAL_CALL
+Fallthrough not followed at control transfer
+BLOCK 145bec94f file=44248911
+145bec94f file=44248911 bytes=e88f4dfbff CALL 0x145ba16e3
+FLOW 145bec94f -> 145ba16e3 type=UNCONDITIONAL_CALL
+Fallthrough not followed at control transfer
+BLOCK 145a00438 file=42232376
+145a00438 file=42232376 bytes=488bd4 MOV RDX,RSP
+145a0043b file=42232379 bytes=41b9bf36ad39 MOV R9D,0x39ad36bf
+145a00441 file=42232385 bytes=4a8d0c8d9594833b LEA RCX,[0x3b839495 + R9*0x4]
+145a00449 file=42232393 bytes=418d8979ca52c6 LEA ECX,[R9 + -0x39ad3587]
+145a00450 file=42232400 bytes=4f8d8c4b0292a58c LEA R9,[R11 + R9*0x2 + -0x735a6dfe]
+145a00458 file=42232408 bytes=e9644a2b00 JMP 0x145cb4ec1
+FLOW 145a00458 -> 145cb4ec1 type=UNCONDITIONAL_JUMP
+Fallthrough not followed at control transfer
+BLOCK 145be9764 file=44236132
+145be9764 file=44236132 bytes=689c0537ea PUSH -0x15c8fa64
+145be9769 file=44236137 bytes=4c2bd1 SUB R10,RCX
+145be976c file=44236140 bytes=e99dc81500 JMP 0x145d4600e
+FLOW 145be976c -> 145d4600e type=UNCONDITIONAL_JUMP
+Fallthrough not followed at control transfer
+BLOCK 145ba16e3 file=43941091
+145ba16e3 file=43941091 bytes=68b6af9cf9 PUSH -0x663504a
+145ba16e8 file=43941096 bytes=488d642410 LEA RSP,[RSP + 0x10]
+145ba16ed file=43941101 bytes=ffe6 JMP RSI
+Fallthrough not followed at control transfer
+BLOCK 145cb4ec1 file=45069505
+145cb4ec1 file=45069505 bytes=6880d3ab0b PUSH 0xbabd380
+145cb4ec6 file=45069510 bytes=4981e1f0ffffff AND R9,-0x10
+145cb4ecd file=45069517 bytes=688b32b62d PUSH 0x2db6328b
+145cb4ed2 file=45069522 bytes=e9d9d3ecff JMP 0x145b822b0
+FLOW 145cb4ed2 -> 145b822b0 type=UNCONDITIONAL_JUMP
+Fallthrough not followed at control transfer
+Traversal blocks=64 pending=2
+DECODER POINTER CONTEXT
+145e0ac50 file=46469712 bytes=23801b03a47ce401 data=null
+145e0ac58 file=46469720 bytes=23801b035c801b03 data=_IMAGE_RUNTIME_FUNCTION_ENTRY 
+145e0ac60 file=46469728 bytes=f0c6e6015c801b03 data=null
+145e0ac68 file=46469736 bytes=74801b03443f9a02 data=null
+145e0ac70 file=46469744 bytes=adaf9605c3b19605 data=_IMAGE_RUNTIME_FUNCTION_ENTRY 
+145e0ac78 file=46469752 bytes=28533203c3b19605 data=null
+145e0ac80 file=46469760 bytes=ebc39605e8c39505 data=null
+145e0ac88 file=46469768 bytes=ebc3960524c49605 data=_IMAGE_RUNTIME_FUNCTION_ENTRY 
+145e0ac90 file=46469776 bytes=485b760524c49605 data=null
+145e0ac98 file=46469784 bytes=72c4960530307605 data=null
+145e0aca0 file=46469792 bytes=72c4960524c69605 data=_IMAGE_RUNTIME_FUNCTION_ENTRY 
+145e0aca8 file=46469800 bytes=f8d7950524c69605 data=null
+145e0acb0 file=46469808 bytes=87c79605d8239605 data=null
+Pointer incoming references 0

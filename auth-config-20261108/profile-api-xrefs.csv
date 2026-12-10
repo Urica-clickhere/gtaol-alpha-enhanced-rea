@@ -1,0 +1,2 @@
+anchor,target,target_file_offset,from,from_file_offset,type,caller,instruction
+"GetPrivateProfileStringA symbol","EXTERNAL:00000003","","1431b9020","1056","DATA","",""

@@ -1,0 +1,334 @@
+{
+  "evidence_id": "AUTH8-ANCHORS-LAUNCHER-20260923",
+  "source": "C:\\Users\\cwy66\\Downloads\\Alpha(增强版)2026.9.23启动器.exe",
+  "sha256": "1870cafe475235bb42653c105442feecc8bf1ed4c0c01f3f875ad386eff502aa",
+  "bytes": 46574592,
+  "queries": [
+    {
+      "term": "auth.ini",
+      "encoding": "utf-8",
+      "offsets": [],
+      "reused": false
+    },
+    {
+      "term": "auth.ini",
+      "encoding": "utf-16le",
+      "offsets": [],
+      "reused": false
+    },
+    {
+      "term": "Auth.ini",
+      "encoding": "utf-8",
+      "offsets": [],
+      "reused": false
+    },
+    {
+      "term": "Auth.ini",
+      "encoding": "utf-16le",
+      "offsets": [],
+      "reused": false
+    },
+    {
+      "term": "AUTH.INI",
+      "encoding": "utf-8",
+      "offsets": [],
+      "reused": false
+    },
+    {
+      "term": "AUTH.INI",
+      "encoding": "utf-16le",
+      "offsets": [],
+      "reused": false
+    },
+    {
+      "term": "[Auth]",
+      "encoding": "utf-8",
+      "offsets": [],
+      "reused": false
+    },
+    {
+      "term": "[Auth]",
+      "encoding": "utf-16le",
+      "offsets": [],
+      "reused": false
+    },
+    {
+      "term": "Auth",
+      "encoding": "utf-8",
+      "offsets": [],
+      "reused": false
+    },
+    {
+      "term": "Auth",
+      "encoding": "utf-16le",
+      "offsets": [],
+      "reused": false
+    },
+    {
+      "term": "username",
+      "encoding": "utf-8",
+      "offsets": [],
+      "reused": false
+    },
+    {
+      "term": "username",
+      "encoding": "utf-16le",
+      "offsets": [],
+      "reused": false
+    },
+    {
+      "term": "password",
+      "encoding": "utf-8",
+      "offsets": [],
+      "reused": false
+    },
+    {
+      "term": "password",
+      "encoding": "utf-16le",
+      "offsets": [],
+      "reused": false
+    },
+    {
+      "term": "GetPrivateProfileStringA",
+      "encoding": "utf-8",
+      "offsets": [
+        34654984
+      ],
+      "reused": false
+    },
+    {
+      "term": "GetPrivateProfileStringA",
+      "encoding": "utf-16le",
+      "offsets": [],
+      "reused": false
+    },
+    {
+      "term": "GetPrivateProfileStringW",
+      "encoding": "utf-8",
+      "offsets": [],
+      "reused": false
+    },
+    {
+      "term": "GetPrivateProfileStringW",
+      "encoding": "utf-16le",
+      "offsets": [],
+      "reused": false
+    },
+    {
+      "term": "WritePrivateProfileStringA",
+      "encoding": "utf-8",
+      "offsets": [],
+      "reused": false
+    },
+    {
+      "term": "WritePrivateProfileStringA",
+      "encoding": "utf-16le",
+      "offsets": [],
+      "reused": false
+    },
+    {
+      "term": "WritePrivateProfileStringW",
+      "encoding": "utf-8",
+      "offsets": [],
+      "reused": false
+    },
+    {
+      "term": "WritePrivateProfileStringW",
+      "encoding": "utf-16le",
+      "offsets": [],
+      "reused": false
+    },
+    {
+      "term": "GetPrivateProfileIntA",
+      "encoding": "utf-8",
+      "offsets": [],
+      "reused": false
+    },
+    {
+      "term": "GetPrivateProfileIntA",
+      "encoding": "utf-16le",
+      "offsets": [],
+      "reused": false
+    },
+    {
+      "term": "GetPrivateProfileIntW",
+      "encoding": "utf-8",
+      "offsets": [],
+      "reused": false
+    },
+    {
+      "term": "GetPrivateProfileIntW",
+      "encoding": "utf-16le",
+      "offsets": [],
+      "reused": false
+    },
+    {
+      "term": "GetPrivateProfileSectionA",
+      "encoding": "utf-8",
+      "offsets": [],
+      "reused": false
+    },
+    {
+      "term": "GetPrivateProfileSectionA",
+      "encoding": "utf-16le",
+      "offsets": [],
+      "reused": false
+    },
+    {
+      "term": "GetPrivateProfileSectionW",
+      "encoding": "utf-8",
+      "offsets": [],
+      "reused": false
+    },
+    {
+      "term": "GetPrivateProfileSectionW",
+      "encoding": "utf-16le",
+      "offsets": [],
+      "reused": false
+    },
+    {
+      "term": "WritePrivateProfileSectionA",
+      "encoding": "utf-8",
+      "offsets": [],
+      "reused": false
+    },
+    {
+      "term": "WritePrivateProfileSectionA",
+      "encoding": "utf-16le",
+      "offsets": [],
+      "reused": false
+    },
+    {
+      "term": "WritePrivateProfileSectionW",
+      "encoding": "utf-8",
+      "offsets": [],
+      "reused": false
+    },
+    {
+      "term": "WritePrivateProfileSectionW",
+      "encoding": "utf-16le",
+      "offsets": [],
+      "reused": false
+    },
+    {
+      "term": "Alpha_Enhanced",
+      "encoding": "utf-8",
+      "offsets": [],
+      "reused": false
+    },
+    {
+      "term": "Alpha_Enhanced",
+      "encoding": "utf-16le",
+      "offsets": [],
+      "reused": false
+    },
+    {
+      "term": "Alpha_Enhanced.log",
+      "encoding": "utf-8",
+      "offsets": [],
+      "reused": false
+    },
+    {
+      "term": "Alpha_Enhanced.log",
+      "encoding": "utf-16le",
+      "offsets": [],
+      "reused": false
+    },
+    {
+      "term": "CreateFileA",
+      "encoding": "utf-8",
+      "offsets": [],
+      "reused": false
+    },
+    {
+      "term": "CreateFileA",
+      "encoding": "utf-16le",
+      "offsets": [],
+      "reused": false
+    },
+    {
+      "term": "CreateFileW",
+      "encoding": "utf-8",
+      "offsets": [],
+      "reused": false
+    },
+    {
+      "term": "CreateFileW",
+      "encoding": "utf-16le",
+      "offsets": [],
+      "reused": false
+    },
+    {
+      "term": "ReadFile",
+      "encoding": "utf-8",
+      "offsets": [],
+      "reused": false
+    },
+    {
+      "term": "ReadFile",
+      "encoding": "utf-16le",
+      "offsets": [],
+      "reused": false
+    },
+    {
+      "term": "WriteFile",
+      "encoding": "utf-8",
+      "offsets": [],
+      "reused": false
+    },
+    {
+      "term": "WriteFile",
+      "encoding": "utf-16le",
+      "offsets": [],
+      "reused": false
+    },
+    {
+      "term": "fopen",
+      "encoding": "utf-8",
+      "offsets": [],
+      "reused": false
+    },
+    {
+      "term": "fopen",
+      "encoding": "utf-16le",
+      "offsets": [],
+      "reused": false
+    },
+    {
+      "term": "fopen_s",
+      "encoding": "utf-8",
+      "offsets": [],
+      "reused": false
+    },
+    {
+      "term": "fopen_s",
+      "encoding": "utf-16le",
+      "offsets": [],
+      "reused": false
+    },
+    {
+      "term": "_wfopen",
+      "encoding": "utf-8",
+      "offsets": [],
+      "reused": false
+    },
+    {
+      "term": "_wfopen",
+      "encoding": "utf-16le",
+      "offsets": [],
+      "reused": false
+    }
+  ],
+  "hits": [
+    {
+      "term": "GetPrivateProfileStringA",
+      "encoding": "utf-8",
+      "file_offset": 34654984,
+      "literal_hex": "4765745072697661746550726f66696c65537472696e6741",
+      "section": ".t_:",
+      "va": "0x14529f508",
+      "rva": "0x529f508"
+    }
+  ],
+  "scope": "Exact literal byte searches only; presence does not prove use, absence does not exclude transformed strings."
+}

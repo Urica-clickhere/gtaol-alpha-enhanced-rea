@@ -1,0 +1,130 @@
+{
+  "target_sha256": "7b88206693abba5092666f0b20bd8d3ab5305cbbd36e4fd4945a08f19b1e25e9",
+  "evidence": [
+    {
+      "evidence_id": "AUTH4-EXACT-SEARCH",
+      "files": [
+        {
+          "path": "C:\\Users\\cwy66\\Documents\\Alpha_RE_Analysis\\authentication-followup-20261104\\anchor-search.json",
+          "sha256": "d697899fe76e601fd7330d46da0fa690c0bf337d015548169111b4b23eacd4b1"
+        },
+        {
+          "path": "C:\\Users\\cwy66\\Documents\\Alpha_RE_Analysis\\authentication-followup-20261104\\anchors.tsv",
+          "sha256": "4e46e49f516090f3ec1d2b95ef976c00b2ce786ac435b5c7a941e32cb451fc85"
+        }
+      ]
+    },
+    {
+      "evidence_id": "AUTH4-GHIDRA-FOCUS",
+      "files": [
+        {
+          "path": "C:\\Users\\cwy66\\Documents\\Alpha_RE_Analysis\\authentication-followup-20261104\\database-status.txt",
+          "sha256": "93744a74f82ff29cbdb73e542d96dcb36a870b28e2cac3bb02f57b03ff1ebc87"
+        },
+        {
+          "path": "C:\\Users\\cwy66\\Documents\\Alpha_RE_Analysis\\authentication-followup-20261104\\database-anchors.csv",
+          "sha256": "54882e8fe05231ea21da9137e01717d00dc0c01afd9cff55886d87f73f78f85b"
+        },
+        {
+          "path": "C:\\Users\\cwy66\\Documents\\Alpha_RE_Analysis\\authentication-followup-20261104\\anchor-references.csv",
+          "sha256": "d9dbf8ebce0fc889b022d98d6faae0394058d6238c0f1429382a5a97bf1c5afa"
+        },
+        {
+          "path": "C:\\Users\\cwy66\\Documents\\Alpha_RE_Analysis\\authentication-followup-20261104\\defined-strings.csv",
+          "sha256": "d1b988f30fdda9761b06482d3cc7075ad5e2b08b32c009f501b502b113ba56e9"
+        },
+        {
+          "path": "C:\\Users\\cwy66\\Documents\\Alpha_RE_Analysis\\authentication-followup-20261104\\symbols.csv",
+          "sha256": "629e00fb4b7a830c7ae63a985a738f886db2056d727d2a05ad2bef32fa234051"
+        },
+        {
+          "path": "C:\\Users\\cwy66\\Documents\\Alpha_RE_Analysis\\authentication-followup-20261104\\focused-decompilation.csv",
+          "sha256": "36d4e320fe3012dbf8eed96643324d5a7e3988889447d1402389911e129ac6c2"
+        },
+        {
+          "path": "C:\\Users\\cwy66\\Documents\\Alpha_RE_Analysis\\authentication-followup-20261104\\ghidra-focus.log",
+          "sha256": "3b3695eb66cf21f140eef42915411abbf0615e02f21b3ed1c6aa50b013ef332d"
+        }
+      ]
+    },
+    {
+      "evidence_id": "AUTH4-ENTRY-BRANCHES",
+      "files": [
+        {
+          "path": "C:\\Users\\cwy66\\Documents\\Alpha_RE_Analysis\\authentication-followup-20261104\\entry-flow-branches.txt",
+          "sha256": "173c39749742f60f45ad98e5a645e2b3beb1abb59c7677ded493e27d8cf6d073"
+        },
+        {
+          "path": "C:\\Users\\cwy66\\Documents\\Alpha_RE_Analysis\\authentication-followup-20261104\\entry-edges.csv",
+          "sha256": "d446ab6dedc813313044b104963d990f04ad6edd33c3cc4f96cbe45a9364b32f"
+        },
+        {
+          "path": "C:\\Users\\cwy66\\Documents\\Alpha_RE_Analysis\\authentication-followup-20261104\\entry-graph.dot",
+          "sha256": "992e9a56641c9dc0da18b0d2ae5cb558614d7d95b34288aa364c5bd637a261f7"
+        },
+        {
+          "path": "C:\\Users\\cwy66\\Documents\\Alpha_RE_Analysis\\authentication-followup-20261104\\entry-trace-branches.log",
+          "sha256": "1f2cf3928d06ac438da10beeabfbdb43ddbd896d500f34de88bb97b9d4d1d46b"
+        }
+      ]
+    },
+    {
+      "evidence_id": "AUTH4-DECODER-REVIEW",
+      "files": [
+        {
+          "path": "C:\\Users\\cwy66\\Documents\\Alpha_RE_Analysis\\authentication-followup-20261104\\decoder-review.md",
+          "sha256": "42a215d1164ed6caa160f4288c922a17c902d5660bcda1a55e05728a8f5cb014"
+        },
+        {
+          "path": "C:\\Users\\cwy66\\Documents\\Alpha_RE_Analysis\\pseudocode\\startup\\14596afad.c",
+          "sha256": "7d33a2b0e77e88da06299e19c8de61e4e5e83409a039c8591a3ef730a750c326"
+        }
+      ]
+    },
+    {
+      "evidence_id": "AUTH4-REA-SESSION",
+      "files": [
+        {
+          "path": "C:\\Users\\cwy66\\Documents\\Alpha_RE_Analysis\\authentication-followup-20261104\\rea-session.json",
+          "sha256": "7967ae94f52c8d4d9ec65b25c7129df2cf0165e5a51c145f32fcd996b7c1b401"
+        }
+      ]
+    },
+    {
+      "evidence_id": "AUTH4-VERIFICATION",
+      "files": [
+        {
+          "path": "C:\\Users\\cwy66\\Documents\\Alpha_RE_Analysis\\authentication-followup-20261104\\verification.json",
+          "sha256": "f2f90db70064a98b9ad9ab669bbda07b664e9a3103dc1af789234f3f303676fc"
+        }
+      ]
+    },
+    {
+      "evidence_id": "AUTH4-MODULE-RELATIONS",
+      "files": [
+        {
+          "path": "C:\\Users\\cwy66\\Documents\\Alpha_RE_Analysis\\authentication-followup-20261104\\module-relations.json",
+          "sha256": "b8a3cb232b62841b196987b019c2a1b84d60bd0b836a1ba382ad26c0e4b3a6e7"
+        }
+      ]
+    },
+    {
+      "evidence_id": "AUTH4-USER-UI",
+      "files": [
+        {
+          "path": "C:\\Users\\cwy66\\Documents\\Alpha_RE_Analysis\\authentication-followup-20261104\\user-interface.png",
+          "sha256": "a970a075ca7a750fde2919de0953fe8b8c839a04267d6f1ba635784eaa720478"
+        }
+      ]
+    },
+    {
+      "evidence_id": "AUTH4-ASTRA-REVIEW",
+      "files": [
+        {
+          "path": "C:\\Users\\cwy66\\Documents\\Alpha_RE_Analysis\\authentication-followup-20261104\\astra-review-20261104.md",
+          "sha256": "41ca333616a5465195ed8ce9ffff0a5f1a4312c009f26d89af25ca85be5576be"
+        }
+      ]
+    }
+  ]
+}

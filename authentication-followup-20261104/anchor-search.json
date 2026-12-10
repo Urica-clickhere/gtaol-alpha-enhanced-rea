@@ -1,0 +1,1284 @@
+{
+  "evidence_id": "AUTH4-EXACT-SEARCH",
+  "sha256": "7b88206693abba5092666f0b20bd8d3ab5305cbbd36e4fd4945a08f19b1e25e9",
+  "file_size": 46637568,
+  "scope": "Full original file exact case-sensitive byte searches, no decoding or execution",
+  "queries": [
+    {
+      "term": "登录",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "登录",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "登录",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "登陆",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "登陆",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "登陆",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "账号",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "账号",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "账号",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "帐号",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "帐号",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "帐号",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "账户",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "账户",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "账户",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "密码",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "密码",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "密码",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "授权",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "授权",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "授权",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "验证",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "验证",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "验证",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "登录成功",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "登录成功",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "登录成功",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "登录失败",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "登录失败",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "登录失败",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "注入阿尔法",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "注入阿尔法",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "注入阿尔法",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "Alpha账户",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "Alpha账户",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "Alpha账户",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "Alpha账号",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "Alpha账号",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "Alpha账号",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "个人中心",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "个人中心",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "个人中心",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "服务器状态",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "服务器状态",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "服务器状态",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "安装FSL",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "安装FSL",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "安装FSL",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "login",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "login",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "login",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "Login",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "Login",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "Login",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "LOGIN",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "LOGIN",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "LOGIN",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "password",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "password",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "password",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "Password",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "Password",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "Password",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "username",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "username",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "username",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "Username",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "Username",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "Username",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "token",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "token",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "token",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "Token",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "Token",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "Token",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "Bearer ",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "Bearer ",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "Bearer ",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "Authorization",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "Authorization",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "Authorization",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "authenticate",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "authenticate",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "authenticate",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "session",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "session",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "session",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "license",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "license",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "license",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "hwid",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "hwid",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "hwid",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "access_token",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "access_token",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "access_token",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "refresh_token",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "refresh_token",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "refresh_token",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "logout",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "logout",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "logout",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "https://",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "https://",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "https://",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "http://",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "http://",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "http://",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "WinHttpSendRequest",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "WinHttpSendRequest",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "WinHttpSendRequest",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "WinHttpReceiveResponse",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "WinHttpReceiveResponse",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "WinHttpReceiveResponse",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "HttpSendRequest",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "HttpSendRequest",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "HttpSendRequest",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "InternetOpen",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "InternetOpen",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "InternetOpen",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "curl_easy",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "curl_easy",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "curl_easy",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "SSL_read",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "SSL_read",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "SSL_read",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "SSL_write",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "SSL_write",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "SSL_write",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "GetProcAddress",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "GetProcAddress",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "GetProcAddress",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "LoadLibrary",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "LoadLibrary",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "LoadLibrary",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "GetAdaptersInfo",
+      "encoding": "utf-8",
+      "count": 1,
+      "offsets": [
+        1435736
+      ]
+    },
+    {
+      "term": "GetAdaptersInfo",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "GetAdaptersInfo",
+      "encoding": "gbk",
+      "count": 1,
+      "offsets": [
+        1435736
+      ]
+    },
+    {
+      "term": "BCryptGenRandom",
+      "encoding": "utf-8",
+      "count": 1,
+      "offsets": [
+        4965026
+      ]
+    },
+    {
+      "term": "BCryptGenRandom",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "BCryptGenRandom",
+      "encoding": "gbk",
+      "count": 1,
+      "offsets": [
+        4965026
+      ]
+    },
+    {
+      "term": "CertOpenStore",
+      "encoding": "utf-8",
+      "count": 1,
+      "offsets": [
+        41590630
+      ]
+    },
+    {
+      "term": "CertOpenStore",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "CertOpenStore",
+      "encoding": "gbk",
+      "count": 1,
+      "offsets": [
+        41590630
+      ]
+    },
+    {
+      "term": "CreateRemoteThread",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "CreateRemoteThread",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "CreateRemoteThread",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "WriteProcessMemory",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "WriteProcessMemory",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "WriteProcessMemory",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "VirtualAllocEx",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "VirtualAllocEx",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "VirtualAllocEx",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "OpenProcess",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "OpenProcess",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "OpenProcess",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "AllocConsole",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "AllocConsole",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "AllocConsole",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "AttachConsole",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "AttachConsole",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "AttachConsole",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "FSL",
+      "encoding": "utf-8",
+      "count": 1,
+      "offsets": [
+        46344355
+      ]
+    },
+    {
+      "term": "FSL",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "FSL",
+      "encoding": "gbk",
+      "count": 1,
+      "offsets": [
+        46344355
+      ]
+    },
+    {
+      "term": "Alpha",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "Alpha",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "Alpha",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "ALPHA",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "ALPHA",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "ALPHA",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "alpha",
+      "encoding": "utf-8",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "alpha",
+      "encoding": "utf-16le",
+      "count": 0,
+      "offsets": []
+    },
+    {
+      "term": "alpha",
+      "encoding": "gbk",
+      "count": 0,
+      "offsets": []
+    }
+  ],
+  "hits": [
+    {
+      "term": "GetAdaptersInfo",
+      "encoding": "utf-8",
+      "offset": 1435736,
+      "va": "143318258",
+      "section": ".gr7",
+      "bytes": "4765744164617074657273496e666f",
+      "context_hex": "0e4d069196871e54626f00004765744164617074657273496e666f003c0a7e89414dfb0d86de61"
+    },
+    {
+      "term": "GetAdaptersInfo",
+      "encoding": "gbk",
+      "offset": 1435736,
+      "va": "143318258",
+      "section": ".gr7",
+      "bytes": "4765744164617074657273496e666f",
+      "context_hex": "0e4d069196871e54626f00004765744164617074657273496e666f003c0a7e89414dfb0d86de61"
+    },
+    {
+      "term": "BCryptGenRandom",
+      "encoding": "utf-8",
+      "offset": 4965026,
+      "va": "143675ca2",
+      "section": ".gr7",
+      "bytes": "42437279707447656e52616e646f6d",
+      "context_hex": "aad680fc6a4f38679b9b000042437279707447656e52616e646f6d00b1d023bc2cf96f13a69f04"
+    },
+    {
+      "term": "BCryptGenRandom",
+      "encoding": "gbk",
+      "offset": 4965026,
+      "va": "143675ca2",
+      "section": ".gr7",
+      "bytes": "42437279707447656e52616e646f6d",
+      "context_hex": "aad680fc6a4f38679b9b000042437279707447656e52616e646f6d00b1d023bc2cf96f13a69f04"
+    },
+    {
+      "term": "CertOpenStore",
+      "encoding": "utf-8",
+      "offset": 41590630,
+      "va": "145963966",
+      "section": ".gr7",
+      "bytes": "436572744f70656e53746f7265",
+      "context_hex": "902a069539dc06066e240000436572744f70656e53746f72650049585f4242c6835adf723c"
+    },
+    {
+      "term": "CertOpenStore",
+      "encoding": "gbk",
+      "offset": 41590630,
+      "va": "145963966",
+      "section": ".gr7",
+      "bytes": "436572744f70656e53746f7265",
+      "context_hex": "902a069539dc06066e240000436572744f70656e53746f72650049585f4242c6835adf723c"
+    },
+    {
+      "term": "FSL",
+      "encoding": "utf-8",
+      "offset": 46344355,
+      "va": "145dec2a3",
+      "section": ".gr7",
+      "bytes": "46534c",
+      "context_hex": "afca66d3ea44318414ffff6c46534c8b9c1407006d46984d63c048"
+    },
+    {
+      "term": "FSL",
+      "encoding": "gbk",
+      "offset": 46344355,
+      "va": "145dec2a3",
+      "section": ".gr7",
+      "bytes": "46534c",
+      "context_hex": "afca66d3ea44318414ffff6c46534c8b9c1407006d46984d63c048"
+    }
+  ],
+  "retained_record_counts": {
+    "strings.jsonl": 502157,
+    "utf16-unicode-null-terminated.jsonl": 9015
+  },
+  "retained_string_matches": [
+    {
+      "source": "C:\\Users\\cwy66\\Downloads\\Alpha-REA-round2\\strings.jsonl",
+      "line": 42312,
+      "record": {
+        "offset": 4680595,
+        "encoding": "ASCII",
+        "text": "MfSLE"
+      }
+    },
+    {
+      "source": "C:\\Users\\cwy66\\Downloads\\Alpha-REA-round2\\strings.jsonl",
+      "line": 50967,
+      "record": {
+        "offset": 5425640,
+        "encoding": "ASCII",
+        "text": "FsLf"
+      }
+    },
+    {
+      "source": "C:\\Users\\cwy66\\Downloads\\Alpha-REA-round2\\strings.jsonl",
+      "line": 117512,
+      "record": {
+        "offset": 10970765,
+        "encoding": "ASCII",
+        "text": "Fsl4"
+      }
+    },
+    {
+      "source": "C:\\Users\\cwy66\\Downloads\\Alpha-REA-round2\\strings.jsonl",
+      "line": 128770,
+      "record": {
+        "offset": 11922007,
+        "encoding": "ASCII",
+        "text": "SfslG"
+      }
+    },
+    {
+      "source": "C:\\Users\\cwy66\\Downloads\\Alpha-REA-round2\\strings.jsonl",
+      "line": 130882,
+      "record": {
+        "offset": 12100619,
+        "encoding": "ASCII",
+        "text": "fSL'"
+      }
+    },
+    {
+      "source": "C:\\Users\\cwy66\\Downloads\\Alpha-REA-round2\\strings.jsonl",
+      "line": 150201,
+      "record": {
+        "offset": 13730395,
+        "encoding": "ASCII",
+        "text": "8FSl"
+      }
+    },
+    {
+      "source": "C:\\Users\\cwy66\\Downloads\\Alpha-REA-round2\\strings.jsonl",
+      "line": 151133,
+      "record": {
+        "offset": 13808389,
+        "encoding": "ASCII",
+        "text": "zbFsl"
+      }
+    },
+    {
+      "source": "C:\\Users\\cwy66\\Downloads\\Alpha-REA-round2\\strings.jsonl",
+      "line": 251111,
+      "record": {
+        "offset": 22201653,
+        "encoding": "ASCII",
+        "text": "fsLqq_0"
+      }
+    },
+    {
+      "source": "C:\\Users\\cwy66\\Downloads\\Alpha-REA-round2\\strings.jsonl",
+      "line": 271190,
+      "record": {
+        "offset": 23881450,
+        "encoding": "ASCII",
+        "text": "fslq"
+      }
+    },
+    {
+      "source": "C:\\Users\\cwy66\\Downloads\\Alpha-REA-round2\\strings.jsonl",
+      "line": 333751,
+      "record": {
+        "offset": 29147597,
+        "encoding": "ASCII",
+        "text": "#,FsLX"
+      }
+    },
+    {
+      "source": "C:\\Users\\cwy66\\Downloads\\Alpha-REA-round2\\strings.jsonl",
+      "line": 337978,
+      "record": {
+        "offset": 29501314,
+        "encoding": "ASCII",
+        "text": "AuTh"
+      }
+    },
+    {
+      "source": "C:\\Users\\cwy66\\Downloads\\Alpha-REA-round2\\strings.jsonl",
+      "line": 369487,
+      "record": {
+        "offset": 32137524,
+        "encoding": "ASCII",
+        "text": "efSL"
+      }
+    },
+    {
+      "source": "C:\\Users\\cwy66\\Downloads\\Alpha-REA-round2\\strings.jsonl",
+      "line": 445714,
+      "record": {
+        "offset": 38521349,
+        "encoding": "ASCII",
+        "text": "fslQ$q"
+      }
+    },
+    {
+      "source": "C:\\Users\\cwy66\\Downloads\\Alpha-REA-round2\\strings.jsonl",
+      "line": 496405,
+      "record": {
+        "offset": 45030774,
+        "encoding": "ASCII",
+        "text": "fSL7"
+      }
+    },
+    {
+      "source": "C:\\Users\\cwy66\\Downloads\\Alpha-REA-round2\\strings.jsonl",
+      "line": 501548,
+      "record": {
+        "offset": 46344354,
+        "encoding": "ASCII",
+        "text": "lFSL"
+      }
+    }
+  ],
+  "limitations": "Absence covers only listed literal encodings and spellings. Short random matches do not establish semantics."
+}

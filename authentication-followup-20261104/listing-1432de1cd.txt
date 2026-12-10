@@ -1,0 +1,55 @@
+Evidence-ID AUTH4-LISTING-1432de1cd
+1432de1cd file=1198029 bytes=51 PUSH RCX
+1432de1ce file=1198030 bytes=48b9a7e79d4180a0aebc MOV RCX,-0x43515f7fbe621859
+1432de1d8 file=1198040 bytes=33c9 XOR ECX,ECX
+1432de1da file=1198042 bytes=4881840c08000000e19bcdbc ADD qword ptr [RSP + RCX*0x1 + 0x8],-0x4332641f
+1432de1e6 file=1198054 bytes=22cd AND CL,CH
+1432de1e8 file=1198056 bytes=ffb4cc10000000 PUSH qword ptr [RSP + RCX*0x8 + 0x10]
+1432de1ef file=1198063 bytes=9d POPFQ
+1432de1f0 file=1198064 bytes=48c744241042c9b484 MOV qword ptr [RSP + 0x10],-0x7b4b36be
+1432de1f9 file=1198073 bytes=488b8c4c00000000 MOV RCX,qword ptr [RSP + RCX*0x2]
+1432de201 file=1198081 bytes=488d642410 LEA RSP,[RSP + 0x10]
+1432de206 file=1198086 bytes=e8bd5ea202 CALL 0x145d040c8
+1432de20b file=1198091 bytes=f20429 ADD AL,0x29
+1432de20e file=1198094 bytes=f22a0d87f19d04 SUB CL,byte ptr [0x147cbd39c]
+1432de215 file=1198101 bytes=4f0a4763 OR R8B,byte ptr [R15 + 0x63]
+1432de219 file=1198105 bytes=7d04 JGE 0x1432de21f
+1432de21b file=1198107 bytes=4f0aa70b1d044f OR R12B,byte ptr [R15 + 0x4f041d0b]
+1432de222 file=1198114 bytes=0ac7 OR AL,BH
+1432de224 file=1198116 bytes=0f15044f UNPCKHPS XMM0,xmmword ptr [RDI + RCX*0x2]
+1432de228 file=1198120 bytes=0acf OR CL,BH
+1432de22a file=1198122 bytes=8d undefined
+1432de22b file=1198123 bytes=ed undefined
+1432de22c file=1198124 bytes=04 undefined
+1432de22d file=1198125 bytes=4f undefined
+1432de22e file=1198126 bytes=0a undefined
+1432de22f file=1198127 bytes=37 undefined
+1432de230 file=1198128 bytes=41 undefined
+1432de231 file=1198129 bytes=25 undefined
+1432de232 file=1198130 bytes=04 undefined
+1432de233 file=1198131 bytes=4f undefined
+1432de234 file=1198132 bytes=0a undefined
+1432de235 file=1198133 bytes=8e undefined
+1432de236 file=1198134 bytes=20 undefined
+1432de237 file=1198135 bytes=60 undefined
+1432de238 file=1198136 bytes=f1 undefined
+1432de239 file=1198137 bytes=3b undefined
+1432de23a file=1198138 bytes=c1 undefined
+1432de23b file=1198139 bytes=99 undefined
+1432de23c file=1198140 bytes=ad undefined
+1432de23d file=1198141 bytes=8d undefined
+1432de23e file=1198142 bytes=c9 undefined
+1432de23f file=1198143 bytes=f2 undefined
+1432de240 file=1198144 bytes=a5 undefined
+1432de241 file=1198145 bytes=b1 undefined
+1432de242 file=1198146 bytes=57 undefined
+1432de243 file=1198147 bytes=a0 undefined
+1432de244 file=1198148 bytes=ba undefined
+1432de245 file=1198149 bytes=89 undefined
+1432de246 file=1198150 bytes=86 undefined
+1432de247 file=1198151 bytes=a0 undefined
+1432de248 file=1198152 bytes=9e undefined
+1432de249 file=1198153 bytes=1b undefined
+1432de24a file=1198154 bytes=24 undefined
+1432de24b file=1198155 bytes=e9 undefined
+1432de24c file=1198156 bytes=f3 undefined

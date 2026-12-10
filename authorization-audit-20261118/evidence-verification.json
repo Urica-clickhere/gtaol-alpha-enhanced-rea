@@ -1,0 +1,679 @@
+{
+  "evidence_id": "ALPHA-AUDIT18-REVALIDATION",
+  "utc": "2026-11-18T05:53:00.962731+00:00",
+  "scope": "Archive integrity and selected recorded claims, not authorization behavior or execution",
+  "sample": {
+    "path": "C:\\Alpha_Enhanced\\Alpha_Enhanced.dll",
+    "sha256": "8e3563c7473aa332bad14353ef5ea0b45cd3690913db3b2223b787ba557844ef",
+    "matches_expected": true
+  },
+  "bundles": [
+    {
+      "path": "C:\\Users\\cwy66\\Documents\\Alpha_RE_Analysis\\dll-response-20261111",
+      "manifest_sha256": "9717c30607c6faaccb67c61b7ab7e8178ef687c61461314913a4c619e788a028",
+      "manifest_evidence_id": null,
+      "files_checked": 22,
+      "all_match": true,
+      "files": [
+        {
+          "path": "180dd37e0-listing.txt",
+          "sha256": "c482b34a0b9a3a2ffa508bad5cb13b7cf2b76e1aa20393e673fb98c8e372840a",
+          "bytes": 5618,
+          "match": true
+        },
+        {
+          "path": "180dd37e0-references.csv",
+          "sha256": "08c1d871f5007422e59e554040b824978a5f53a387b3d27cc4c09c46dd96a2b8",
+          "bytes": 757,
+          "match": true
+        },
+        {
+          "path": "180dd37e0-status.txt",
+          "sha256": "e1b7f83dd468ed1b675ebacfc0b04a791f50d1079c4937d0471ef4479b0619b2",
+          "bytes": 271,
+          "match": true
+        },
+        {
+          "path": "180dd37e0.c",
+          "sha256": "b5263d776a04066de3b166f36c6336efbc5a7352ab7bb881e23f0eceb986c58a",
+          "bytes": 1188,
+          "match": true
+        },
+        {
+          "path": "180dd3920-listing.txt",
+          "sha256": "46031d1d2abeb16bc98b2b8a7b581aca037cdceb79b3ccca507e311dcfa589c1",
+          "bytes": 27778,
+          "match": true
+        },
+        {
+          "path": "180dd3920-references.csv",
+          "sha256": "b4277db6164155845c6bc3c8136fd371c341e2adb6e104c064bbcfc197bf3708",
+          "bytes": 5101,
+          "match": true
+        },
+        {
+          "path": "180dd3920.c",
+          "sha256": "2fa62500913d311afff4cc42b9142e08ebf90928260cf44dbab53967d1a14fa6",
+          "bytes": 8195,
+          "match": true
+        },
+        {
+          "path": "byte-verification.json",
+          "sha256": "9bb4b22b534ac9e061919362310138d3afce774445fbf6d4b3ffbdb0122f6630",
+          "bytes": 641,
+          "match": true
+        },
+        {
+          "path": "callgraph.json",
+          "sha256": "ffde3e7d6564a51112d14f7dcd59de9b7062bb5fe63c952870a7affbd7191c3d",
+          "bytes": 5913,
+          "match": true
+        },
+        {
+          "path": "candidate-context.json",
+          "sha256": "c4388bfa27329b616121bbd4a3821b3c36ed615ead31ebb214f0fcc9a13b0516",
+          "bytes": 4989,
+          "match": true
+        },
+        {
+          "path": "candidate-status.txt",
+          "sha256": "96154da4b7cb280ab4d02605c329c4a17d7a7f402ea90f77debaca2f7ca7fddd",
+          "bytes": 273,
+          "match": true
+        },
+        {
+          "path": "endpoint-references.json",
+          "sha256": "94cfd60bf5c05d4d4469c5e79928662628825e71186d0cb2f13c20fe4949b9ab",
+          "bytes": 3307,
+          "match": true
+        },
+        {
+          "path": "finalize_evidence.py",
+          "sha256": "62d18048803d4c66837850a51e8b1327c25c530d10f2c53557fa4bde3f8d3226",
+          "bytes": 3556,
+          "match": true
+        },
+        {
+          "path": "findings.md",
+          "sha256": "8df1052f9ca9809873ec53f5153db1d86e85ca24e943649eb35464f073e07a7c",
+          "bytes": 6180,
+          "match": true
+        },
+        {
+          "path": "function-index.csv",
+          "sha256": "04bb244a99ac8e33506f957c978f8a6c8751da3fcc5bad97ac3f602e584b69e5",
+          "bytes": 512,
+          "match": true
+        },
+        {
+          "path": "headless-candidate.log",
+          "sha256": "20e148511b7b1432f3ef6f32a79688dcd7a740b9c2caf3af905237804bba1405",
+          "bytes": 1111,
+          "match": true
+        },
+        {
+          "path": "headless-wrapper.log",
+          "sha256": "502db116ecab715e351c393762477232da584487e22e2629c76d6eccaf01a9ee",
+          "bytes": 1111,
+          "match": true
+        },
+        {
+          "path": "inspect_candidate_context.py",
+          "sha256": "f89fe88016bd42b95e7a68df63e433523b2d429a915e9a5389a8d1ca0cc356d9",
+          "bytes": 2682,
+          "match": true
+        },
+        {
+          "path": "InspectResponseCandidate.class",
+          "sha256": "7073cc156ee398d8ea540790165bfef803cc2c400bc8ff3a3a32f93b322babb5",
+          "bytes": 8186,
+          "match": true
+        },
+        {
+          "path": "InspectResponseCandidate.java",
+          "sha256": "e0ac271dabfa8c5e560e6b6ff8c76f9fdb96722d086b30baae13463bdbb5f4f3",
+          "bytes": 4453,
+          "match": true
+        },
+        {
+          "path": "rea-provider-status.json",
+          "sha256": "df4b5feb5b2c32905c77b0d3a064db1423de61563f57a751fc04d8db4104faa9",
+          "bytes": 4168,
+          "match": true
+        },
+        {
+          "path": "trace_endpoint.py",
+          "sha256": "3061b9e211675c994aad01a196c1c1fbfe0d57dd5f684606819fbdbc55d6673b",
+          "bytes": 5478,
+          "match": true
+        }
+      ]
+    },
+    {
+      "path": "C:\\Users\\cwy66\\Documents\\Alpha_RE_Analysis\\dll-network-20261112",
+      "manifest_sha256": "ad185e313a92ea8760283b60ad62c025767e92644e101caac780df354f90ff7c",
+      "manifest_evidence_id": "DLLNET12-FILE-MANIFEST",
+      "files_checked": 20,
+      "all_match": true,
+      "files": [
+        {
+          "path": "callee-locations/18294c066-linear.txt",
+          "sha256": "93287210a21fbda7a191136e86e3c5af155a55613f84b9178c005f762f3b045b",
+          "bytes": 912,
+          "match": true
+        },
+        {
+          "path": "callee-locations/182bcf81d-linear.txt",
+          "sha256": "70343f0053ad3db91b741679d258870ab7a0aece50f4857a1d625ff53bbe940c",
+          "bytes": 570,
+          "match": true
+        },
+        {
+          "path": "callee-locations/18309ea73-linear.txt",
+          "sha256": "b82b32a91c46ad822a45868af920ac532277bbb24c7fe3b3d9ee8d9377d00d6f",
+          "bytes": 2336,
+          "match": true
+        },
+        {
+          "path": "findings.md",
+          "sha256": "80e97cd9441025ddc4ec6afda48f408d08854fc6deda938c47ff1584d77bf4e2",
+          "bytes": 5330,
+          "match": true
+        },
+        {
+          "path": "headless-callees.log",
+          "sha256": "8bf44689562577bcd22d0d721e74d7a6622aa6f5d299a1a834ed3b26aaab49f8",
+          "bytes": 1111,
+          "match": true
+        },
+        {
+          "path": "headless-metadata.log",
+          "sha256": "e76a284c6ad762c9ee5830b010cc0a99339754e9a0c8851c28a99e62c21c56e3",
+          "bytes": 1111,
+          "match": true
+        },
+        {
+          "path": "InspectStaticThunks.java",
+          "sha256": "c51624c2de05654effea413b4656f2e0485d82635927484324ff5679e8518f1b",
+          "bytes": 2634,
+          "match": true
+        },
+        {
+          "path": "metadata-locations/182522a73-linear.txt",
+          "sha256": "13e9b30bfdb3cdafad910ffdd5fef5fb77a55edfac29e6ce82248e055790ec93",
+          "bytes": 451,
+          "match": true
+        },
+        {
+          "path": "metadata-locations/182522a80-linear.txt",
+          "sha256": "57c90171f3c47c128aa67c758d7591719cbbc790607cb39a56c4f753c3826ff5",
+          "bytes": 504,
+          "match": true
+        },
+        {
+          "path": "metadata-locations/18293af73-linear.txt",
+          "sha256": "96763d714f05913fb0024d43031ca63e28106e1005e62831b42d6a1450dc50a0",
+          "bytes": 665,
+          "match": true
+        },
+        {
+          "path": "metadata-locations/18293af78-linear.txt",
+          "sha256": "eaee2a486f54bea40881422c390fed34b4fc6db43b57dead081fb4a43d8d7a48",
+          "bytes": 584,
+          "match": true
+        },
+        {
+          "path": "metadata-locations/182b8cc5f-linear.txt",
+          "sha256": "aa1c9f081d8352cf1060d3138ab7e26c07ec5c27006ff2452b307744e16a30c6",
+          "bytes": 306,
+          "match": true
+        },
+        {
+          "path": "metadata-locations/182b8cc65-linear.txt",
+          "sha256": "994df6cb8e807f00aab44ca1fd40548eb97897fd01bdcbe222b6dd5f8f820141",
+          "bytes": 543,
+          "match": true
+        },
+        {
+          "path": "network-metadata-verification.json",
+          "sha256": "d63b5358c954c726e2680b22a05da03bc25e3eb285953b74a3ff32a7bd38b2c7",
+          "bytes": 36652,
+          "match": true
+        },
+        {
+          "path": "network-symbol-index.csv",
+          "sha256": "3e800b92ff6685dcc417805507b3011326cc1a7aab51c9fd103f053b71438e4f",
+          "bytes": 6428,
+          "match": true
+        },
+        {
+          "path": "rea-provider-projection.json",
+          "sha256": "081fb8a564fd66c1b468b920731a5eb5990733080957736f91ad7e771573f694",
+          "bytes": 4859,
+          "match": true
+        },
+        {
+          "path": "rea-winsock-exports.json",
+          "sha256": "05b70158a2a8486e32693a227c9af46c09d9e28f4503d0a7608ea397d27bc726",
+          "bytes": 29095,
+          "match": true
+        },
+        {
+          "path": "reproduction.json",
+          "sha256": "4be987aa7894823a41b67a26f26e03aaa69c14e0252055859853a860de000646",
+          "bytes": 788,
+          "match": true
+        },
+        {
+          "path": "verification-run.log",
+          "sha256": "4f5fee84e812a6b54018fb33da874c50df4ed4bb814927142b8318dbcc1e0721",
+          "bytes": 144,
+          "match": true
+        },
+        {
+          "path": "verify_network_metadata.py",
+          "sha256": "2613375c7f572583f1fdc794f24864046c76e02367ace0900cd1ae926880c617",
+          "bytes": 6813,
+          "match": true
+        }
+      ]
+    },
+    {
+      "path": "C:\\Users\\cwy66\\Documents\\Alpha_RE_Analysis\\dll-response-20261114g",
+      "manifest_sha256": "a7d6264cb2af694c2e3a5b7bfa666540c7ab582656e4b5b58ac721891fa98127",
+      "manifest_evidence_id": "DLLRESP14G-FILE-MANIFEST",
+      "files_checked": 62,
+      "all_match": true,
+      "files": [
+        {
+          "path": "astra_handler11_arithmetic.json",
+          "sha256": "7aa6758b4dadf34746dfe004c6b2b92957da7a719e70bce8a2d96d78bff2f685",
+          "bytes": 2339,
+          "match": true
+        },
+        {
+          "path": "astra_handler11_arithmetic.py",
+          "sha256": "43e54ad716c9a33cd43666a7797ae9eda5d373ae54d92c6383274aa6e50c8720",
+          "bytes": 8223,
+          "match": true
+        },
+        {
+          "path": "astra_handler12_arithmetic.json",
+          "sha256": "7eb09d43bb0b2bce3f5aaa0b85caad827fca60f2fa648ff547866c5dcdbfc20e",
+          "bytes": 1882,
+          "match": true
+        },
+        {
+          "path": "astra_handler12_arithmetic.py",
+          "sha256": "17b145915879d2046d5c2cb9b8f1fded709897ce88838ed29058686ce95e739a",
+          "bytes": 5970,
+          "match": true
+        },
+        {
+          "path": "bundle-verification.json",
+          "sha256": "a518d08242d90be968e3cd9d94d2d1352c1f0d33e2baa629ae96563ff03c26d9",
+          "bytes": 65885,
+          "match": true
+        },
+        {
+          "path": "cpuid-output-flow.csv",
+          "sha256": "7a4a8085558abcb9115b16edcfb6e4e60fb103d2fb1f11fde815610c640f42e6",
+          "bytes": 549,
+          "match": true
+        },
+        {
+          "path": "decode_records.py",
+          "sha256": "5daaab1b9f213906a44525389b44b16b38d3e139f9d75a9b1f7dda1f391a4cd4",
+          "bytes": 19338,
+          "match": true
+        },
+        {
+          "path": "decoded-records.json",
+          "sha256": "a8d80919e3201e0d74a39cd3223ec07d97e7c5b9c011795c1f46373ccfbfe6b6",
+          "bytes": 25223,
+          "match": true
+        },
+        {
+          "path": "dispatch-graph.dot",
+          "sha256": "2173bfbca56e371601310cbdda84775c54db0a7025d9ad0b88db298701fec555",
+          "bytes": 982,
+          "match": true
+        },
+        {
+          "path": "entry-182ee4201/edges.csv",
+          "sha256": "5f46360e62ac3dc50761e2bb7dd2ce416108c04279c3dcefc300ec4cda46f1aa",
+          "bytes": 174,
+          "match": true
+        },
+        {
+          "path": "entry-182ee4201/instructions.csv",
+          "sha256": "fb01cdede9e95dcc7cb503ba05205f940d35ddc307eb388b625d3ab7b285cff5",
+          "bytes": 2188,
+          "match": true
+        },
+        {
+          "path": "entry-182ee4201/pending-addresses.txt",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "match": true
+        },
+        {
+          "path": "entry-182ee4201/status.txt",
+          "sha256": "a5c9d25634a09fd7c220e6e53db861bd08e83be89fd88ed62c9829c37760bbed",
+          "bytes": 205,
+          "match": true
+        },
+        {
+          "path": "entry-183242f70/edges.csv",
+          "sha256": "355d1d2c3303e28b6dbc0b66f119c9d152db874015bdf0c27439b8117a1c3098",
+          "bytes": 91,
+          "match": true
+        },
+        {
+          "path": "entry-183242f70/instructions.csv",
+          "sha256": "a5b9872f45d64a01e94e9e11e06671f6063c3019482c4eb5831caf94f40e4086",
+          "bytes": 214,
+          "match": true
+        },
+        {
+          "path": "entry-183242f70/pending-addresses.txt",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "match": true
+        },
+        {
+          "path": "entry-183242f70/status.txt",
+          "sha256": "363bc82f0f408e35925d60e779d62dbabc7048edff44ab9698a3f725641a4f6d",
+          "bytes": 204,
+          "match": true
+        },
+        {
+          "path": "entry-183242f78/edges.csv",
+          "sha256": "0e27985eb8b512c703c0f29c500ddaae18bc0fd4311c3ce85c7e974bb1f6fbcb",
+          "bytes": 119,
+          "match": true
+        },
+        {
+          "path": "entry-183242f78/instructions.csv",
+          "sha256": "6aa80e90f7acd42f337abee9a3da039350ef42b5ae65ed7ac8ae264ebc9f735c",
+          "bytes": 2471,
+          "match": true
+        },
+        {
+          "path": "entry-183242f78/pending-addresses.txt",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "match": true
+        },
+        {
+          "path": "entry-183242f78/status.txt",
+          "sha256": "dc39db4b03b12426f20e5d32108f16e71e18c109b1f546af9651ee603094c8b4",
+          "bytes": 205,
+          "match": true
+        },
+        {
+          "path": "entry-1832a69e1/edges.csv",
+          "sha256": "fe5e64b5ea40d7ce0004f00cdd5fc4c2bfc20beded808188ef22f0377c45b1e5",
+          "bytes": 91,
+          "match": true
+        },
+        {
+          "path": "entry-1832a69e1/instructions.csv",
+          "sha256": "5f25d0df5cd499e2d045a7d80e6fecd3cb4fb1be50757a5008695e99a11ac32c",
+          "bytes": 811,
+          "match": true
+        },
+        {
+          "path": "entry-1832a69e1/pending-addresses.txt",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "match": true
+        },
+        {
+          "path": "entry-1832a69e1/status.txt",
+          "sha256": "3e8d8e9c1ec57ab6eac9e11bf036a2e48538a1eb2468ec5a8e50506732b44f7b",
+          "bytes": 204,
+          "match": true
+        },
+        {
+          "path": "entry-1832ded8d/edges.csv",
+          "sha256": "c9de93089aa301d4a54570241ce6019a7922595ba553bf9022f8b902d695848c",
+          "bytes": 212,
+          "match": true
+        },
+        {
+          "path": "entry-1832ded8d/instructions.csv",
+          "sha256": "183243a8582e0e3821a57b60763a83736f98de8d6aebec206a4b8582154ca1f2",
+          "bytes": 2620,
+          "match": true
+        },
+        {
+          "path": "entry-1832ded8d/pending-addresses.txt",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "match": true
+        },
+        {
+          "path": "entry-1832ded8d/status.txt",
+          "sha256": "5b2c6554bc625aed27ba9de008ec022128630ba03f9882b12f615153070f1a5b",
+          "bytes": 205,
+          "match": true
+        },
+        {
+          "path": "entry-1832eed20/edges.csv",
+          "sha256": "29963da98623bf4dd216c58395cd34011fb3d498489ef02eb9796ba4e58a22ff",
+          "bytes": 174,
+          "match": true
+        },
+        {
+          "path": "entry-1832eed20/instructions.csv",
+          "sha256": "03cf782a37ff483a2817a6256684e2d50919c471388606157e1d3f800e0f2d8a",
+          "bytes": 2467,
+          "match": true
+        },
+        {
+          "path": "entry-1832eed20/pending-addresses.txt",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "match": true
+        },
+        {
+          "path": "entry-1832eed20/status.txt",
+          "sha256": "2a6de89a9ffcb5949af35e70356f2efab75935ebeeb544cccfcc456601e86946",
+          "bytes": 205,
+          "match": true
+        },
+        {
+          "path": "entry-18337ceec/edges.csv",
+          "sha256": "99f34985fc8107f920c44d36bd9273a4870538905773b3c726e6af974c843f22",
+          "bytes": 119,
+          "match": true
+        },
+        {
+          "path": "entry-18337ceec/instructions.csv",
+          "sha256": "9ef2bc4025864f3eaaecc43244ea09ee854b5bc95dea914d8e8d45f0143757da",
+          "bytes": 1404,
+          "match": true
+        },
+        {
+          "path": "entry-18337ceec/pending-addresses.txt",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "match": true
+        },
+        {
+          "path": "entry-18337ceec/status.txt",
+          "sha256": "8aa44b8399cb4fc8cd9af303cc1950f1dadb81ff62b2ffc5581f39ffc941fc61",
+          "bytes": 205,
+          "match": true
+        },
+        {
+          "path": "entry-1833eb539/edges.csv",
+          "sha256": "8df257543264e8daef91bbd351d5b011fdd70e5e3e2114a9febdde92bbdcbbb1",
+          "bytes": 43,
+          "match": true
+        },
+        {
+          "path": "entry-1833eb539/instructions.csv",
+          "sha256": "40243e9fe0aac0039147cbbf24ac7a2d991129b636b4f3f96eda642b194cabca",
+          "bytes": 967,
+          "match": true
+        },
+        {
+          "path": "entry-1833eb539/pending-addresses.txt",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "match": true
+        },
+        {
+          "path": "entry-1833eb539/status.txt",
+          "sha256": "3e8d8e9c1ec57ab6eac9e11bf036a2e48538a1eb2468ec5a8e50506732b44f7b",
+          "bytes": 204,
+          "match": true
+        },
+        {
+          "path": "entry-183433a0f/edges.csv",
+          "sha256": "c3a0c439e01c925a058d6f6e1580689241fbed01480bbeb52e0b4547cf74c96b",
+          "bytes": 209,
+          "match": true
+        },
+        {
+          "path": "entry-183433a0f/instructions.csv",
+          "sha256": "c40dcd3c02c4723c716a2af056fa065ecaa6e533639a05553c54e545be14e23d",
+          "bytes": 5322,
+          "match": true
+        },
+        {
+          "path": "entry-183433a0f/pending-addresses.txt",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "match": true
+        },
+        {
+          "path": "entry-183433a0f/status.txt",
+          "sha256": "7fe6e394183f4f166e94c668427ca44881aa4fd0403eca5c7deaf15008b11c77",
+          "bytes": 205,
+          "match": true
+        },
+        {
+          "path": "evidence-index.json",
+          "sha256": "89bc43d2ca5363fbddfc3d0e9bd3ef5293e5da01b1802892750507195933d18b",
+          "bytes": 1676,
+          "match": true
+        },
+        {
+          "path": "findings.md",
+          "sha256": "769356f471fd9981774ed6ad03245f156d1303950581d66ec98bcde82f640a4f",
+          "bytes": 5119,
+          "match": true
+        },
+        {
+          "path": "handler-index.csv",
+          "sha256": "d7fc9e24d4c1c0ab3f70b0bd3ccdd5c6358d1d33ec50fff0ba79302368d74edc",
+          "bytes": 429,
+          "match": true
+        },
+        {
+          "path": "handler11-review.md",
+          "sha256": "6af7af66eb82acf00ef02f6370c59a6ab02bd110a33b7422ee08a5f033f20d51",
+          "bytes": 9131,
+          "match": true
+        },
+        {
+          "path": "handler12-review.md",
+          "sha256": "b3d52fa832b2def5054383f78fa947b8914d1c2ade89522b88d4750bba5870df",
+          "bytes": 7188,
+          "match": true
+        },
+        {
+          "path": "headless-182ee4201.log",
+          "sha256": "8b9f24f25844564417718ec857f4230bfb9862d40111c9c85794aca26abc5e38",
+          "bytes": 1111,
+          "match": true
+        },
+        {
+          "path": "headless-183242f70.log",
+          "sha256": "8a7f4b74eea6c954da4a24d6a7120bce01f0cb120e9e21b5857d77fa592b1341",
+          "bytes": 1111,
+          "match": true
+        },
+        {
+          "path": "headless-183242f78.log",
+          "sha256": "4f8292ff6e3313ab22d78779a7dca632adde1f9fa3fa11bc4b452b9d57dd1709",
+          "bytes": 1111,
+          "match": true
+        },
+        {
+          "path": "headless-1832a69e1.log",
+          "sha256": "df10757c887d38fc10bf7913b1eedfad904dedc3263f38e699c7fbba9af57565",
+          "bytes": 1111,
+          "match": true
+        },
+        {
+          "path": "headless-1832ded8d.log",
+          "sha256": "af83fd7edae16294fcc2719c31c6e502b23e49cfc827372ed76b14d1273e1324",
+          "bytes": 1111,
+          "match": true
+        },
+        {
+          "path": "headless-1832eed20.log",
+          "sha256": "79691571234deae39af600f5cbda34f816915104e20c15bf014702f01b632d6b",
+          "bytes": 1111,
+          "match": true
+        },
+        {
+          "path": "headless-18337ceec.log",
+          "sha256": "f568967cfdb4639f47dfe26f248fc97c2e586cbf77daad785ac1c8a21f02a4da",
+          "bytes": 1111,
+          "match": true
+        },
+        {
+          "path": "headless-1833eb539.log",
+          "sha256": "1e85ab096810fb54c0b8b18e269676184bfd77c29ebe3ba72bf8b1e99bd84dad",
+          "bytes": 1111,
+          "match": true
+        },
+        {
+          "path": "headless-183433a0f.log",
+          "sha256": "92426510cd89f0f660d0433a8bc2b0cb43ba58c7581a174ff8494f1ffd5aa870",
+          "bytes": 1111,
+          "match": true
+        },
+        {
+          "path": "record-index.csv",
+          "sha256": "9e6feae1abdfbcaca742e07c220550000cb5c5b1a4e2063ef51566e19a4aa0ab",
+          "bytes": 9367,
+          "match": true
+        },
+        {
+          "path": "selected-record-effects.pseudo.c",
+          "sha256": "00161bffc634c149f42e5d557edd33a4ec5bac6d2a8be15ffe5a365823b54a4e",
+          "bytes": 1333,
+          "match": true
+        },
+        {
+          "path": "verify_bundle.py",
+          "sha256": "425373fbb27de76441bc77bb5454ca818be8dc2b664cb6c69b891a5042feb7fe",
+          "bytes": 7085,
+          "match": true
+        }
+      ]
+    }
+  ],
+  "recorded_network_claims": {
+    "rows": 34,
+    "actual_api_call_verified_true": 0,
+    "actual_api_call_verified_false": 34,
+    "meaning": "Recorded flags only; this does not prove calls are absent at runtime."
+  },
+  "ip_literal": {
+    "source_evidence_id": "DLLRESP11-ENDPOINT-REFS",
+    "artifact": "C:\\Users\\cwy66\\Documents\\Alpha_RE_Analysis\\core-static-20261111\\unpacked-rdata.bin",
+    "decoded_file_offset": "0x11fa6f0",
+    "bytes_match": true,
+    "original_compressed_stream_offset": 236741,
+    "original_exact_file_offset": null,
+    "limitation": "A literal does not establish destination use, protocol, server ownership, or authentication semantics."
+  },
+  "passed": true
+}

@@ -1,0 +1,110 @@
+{
+  "created_utc": "2026-11-09T06:11:28.474199+00:00",
+  "files": [
+    {
+      "path": "auth8-launcher-20260923-imports.json",
+      "bytes": 19262,
+      "sha256": "d146c1bcc1cec76bb011db8f7c11a9b3d93f1b0039e7c28f8355610ca8366476"
+    },
+    {
+      "path": "auth8-launcher-20261007-imports.json",
+      "bytes": 19262,
+      "sha256": "eff20fb478fb2c638d27306d676d132f9c3c80d66869f56c887e86b5c39eebd6"
+    },
+    {
+      "path": "auth_config_trace.py",
+      "bytes": 7467,
+      "sha256": "d7f99803aa6401e3059a8843f9e665d96d50d3bd54a0eaced87b6702d73b665f"
+    },
+    {
+      "path": "config-log-relation.json",
+      "bytes": 756,
+      "sha256": "ebd1c7e529833229aad73adb29458d7eb7098ab8038e043ee8bb0935c56ea7ed"
+    },
+    {
+      "path": "config-schema.json",
+      "bytes": 827,
+      "sha256": "bf8d7f01b49e354232614030b8b5e6a8f7910467223813f89ae7ac8004824ddf"
+    },
+    {
+      "path": "decoder-review/decoder-next.md",
+      "bytes": 7173,
+      "sha256": "04fb76e799270ab906b693cbdfa178f06592ca05dc563997a40064ddf0d5df06"
+    },
+    {
+      "path": "decoder-review/decoder-probe.json",
+      "bytes": 2666,
+      "sha256": "0502eff3dff8a6893e47e158ace55093d599a097566f27c648168bc65df0a1c5"
+    },
+    {
+      "path": "decoder-review/decoder_probe.py",
+      "bytes": 3182,
+      "sha256": "3442cb2a4edff794544d059c411131baaaaa62975b1d2d490ee0177d7f2ca815"
+    },
+    {
+      "path": "dll-current-anchors.json",
+      "bytes": 6784,
+      "sha256": "7de654c292f182cbd240ad028fe02145fa4419e35484c3f75b2061976f2ccd51"
+    },
+    {
+      "path": "dll-project-anchors.json",
+      "bytes": 6845,
+      "sha256": "140add281026410515f74090dc800046ce7641ad7898e3e59127f840a843ead5"
+    },
+    {
+      "path": "evidence-index.json",
+      "bytes": 2733,
+      "sha256": "ea29d6250aa9b1d4b9ee9ac1bdc6b9ba832c37d009c52aaa68fabca5eea5668c"
+    },
+    {
+      "path": "finalize_launcher.py",
+      "bytes": 13078,
+      "sha256": "3bc63273b39bf0e7f547064a65c3bb0f392323d21f6bd2b54420b5efee6c7947"
+    },
+    {
+      "path": "findings.md",
+      "bytes": 3518,
+      "sha256": "9b9b86c6da2e9f2d470e04b6649539ba8eb84dd6075b76a4894b788a15e3313d"
+    },
+    {
+      "path": "launcher-20260923-anchors.json",
+      "bytes": 7120,
+      "sha256": "c5a526b8ff0ded233be0a986746e89a649be4bb418f9519dac0dffccad226ab9"
+    },
+    {
+      "path": "launcher-20261007-anchors.json",
+      "bytes": 7114,
+      "sha256": "85ec497a8bb8caeb08e899b44c10c79c3f49254977184d568cf41302e1fe44ca"
+    },
+    {
+      "path": "log-redacted.json",
+      "bytes": 22512,
+      "sha256": "f2f235e302fd7b28c0715981e1136b1b783eecf72216bff1bd1deae7a5dcd998"
+    },
+    {
+      "path": "profile-api-status.txt",
+      "bytes": 238,
+      "sha256": "c5ccef70eb27dfaa65c30344017a4abcca003d2f6c22cdf11b7c73e46ba9ba2b"
+    },
+    {
+      "path": "profile-api-xrefs.csv",
+      "bytes": 170,
+      "sha256": "72e1ae3ef86a85724faa0229d631c4d4fa4863ab4d8792a9062ad665eec47584"
+    },
+    {
+      "path": "profile-headless.log",
+      "bytes": 1126,
+      "sha256": "50a80aeacd2ec8f42029bcd8629f58197680f366de60cfa78583d5287be7e52b"
+    },
+    {
+      "path": "ProfileReadAudit.java",
+      "bytes": 5058,
+      "sha256": "8e2b922616641c53d6f76e637ef72683418039d0f680e7bdc420a5f0a0e27be4"
+    },
+    {
+      "path": "summary.json",
+      "bytes": 1638,
+      "sha256": "51caaa761cb4f4b9458d317c33a1da4ca0bb7a24d2c166a61a9364bf53c7ccb3"
+    }
+  ]
+}

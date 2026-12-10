@@ -1,0 +1,59 @@
+{
+  "created_utc": "2026-11-08T07:47:12.334306+00:00",
+  "targets": [
+    {
+      "target": "launcher-20261007",
+      "sha256": "7b88206693abba5092666f0b20bd8d3ab5305cbbd36e4fd4945a08f19b1e25e9",
+      "bytes": 46637568,
+      "hits": [
+        {
+          "term": "GetPrivateProfileStringA",
+          "encoding": "utf-8",
+          "file_offset": 4861736,
+          "literal_hex": "4765745072697661746550726f66696c65537472696e6741",
+          "section": ".gr7",
+          "va": "0x14365c928",
+          "rva": "0x365c928"
+        }
+      ],
+      "reused_queries": 4
+    },
+    {
+      "target": "launcher-20260923",
+      "sha256": "1870cafe475235bb42653c105442feecc8bf1ed4c0c01f3f875ad386eff502aa",
+      "bytes": 46574592,
+      "hits": [
+        {
+          "term": "GetPrivateProfileStringA",
+          "encoding": "utf-8",
+          "file_offset": 34654984,
+          "literal_hex": "4765745072697661746550726f66696c65537472696e6741",
+          "section": ".t_:",
+          "va": "0x14529f508",
+          "rva": "0x529f508"
+        }
+      ],
+      "reused_queries": 0
+    },
+    {
+      "target": "dll-current",
+      "sha256": "8e3563c7473aa332bad14353ef5ea0b45cd3690913db3b2223b787ba557844ef",
+      "bytes": 29498368,
+      "hits": [],
+      "reused_queries": 0
+    },
+    {
+      "target": "dll-project",
+      "sha256": "5d9de092fc9b482c138fcfffd7406db3270f905ed7d293627a27d096bef27903",
+      "bytes": 26424320,
+      "hits": [],
+      "reused_queries": 0
+    }
+  ],
+  "configuration_fields": [
+    "username",
+    "password",
+    "ver"
+  ],
+  "log_lines": 140
+}

@@ -1,0 +1,34 @@
+{
+  "evidence_id": "AUTH8-CONFIG-001",
+  "source": "C:\\Alpha_Enhanced\\auth.ini",
+  "sha256": "fcd33fa9b1e6a455671f26b7e2b5903e585171c0da4bda4a13157dc8fe15000a",
+  "bytes": 68,
+  "encoding": "utf-8-sig",
+  "fields": [
+    {
+      "line": 2,
+      "file_offset": 8,
+      "section": "Auth",
+      "key": "username",
+      "value_characters": 11,
+      "value": "<redacted>"
+    },
+    {
+      "line": 3,
+      "file_offset": 30,
+      "section": "Auth",
+      "key": "password",
+      "value_characters": 18,
+      "value": "<redacted>"
+    },
+    {
+      "line": 4,
+      "file_offset": 59,
+      "section": "Auth",
+      "key": "ver",
+      "value_characters": 3,
+      "value": "118"
+    }
+  ],
+  "scope": "Field names and syntax. Values for credentials redacted. Reader/writer unknown."
+}

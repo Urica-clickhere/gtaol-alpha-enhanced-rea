@@ -1,0 +1,5 @@
+Evidence-ID AUTH8-GHIDRA-PROFILE
+SHA256 7b88206693abba5092666f0b20bd8d3ab5305cbbd36e4fd4945a08f19b1e25e9
+Saved instructions 702051
+Symbol EXTERNAL:00000003 KERNEL32.DLL::GetPrivateProfileStringA
+Instruction-backed caller functions 0

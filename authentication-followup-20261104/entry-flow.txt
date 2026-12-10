@@ -1,0 +1,69 @@
+Evidence-ID AUTH4-ENTRY-FLOW
+Static Listing traversal. Maximum 8 blocks, 48 instructions per block. Stop each block at first branch or call. No reachability assertion.
+BLOCK 143326419 file=1493529
+143326419 file=1493529 bytes=9c PUSHFQ
+14332641a file=1493530 bytes=e8ae7dfbff CALL 0x1432de1cd
+FLOW 14332641a -> 1432de1cd type=UNCONDITIONAL_CALL
+Fallthrough not followed at control transfer
+BLOCK 1432de1cd file=1198029
+1432de1cd file=1198029 bytes=51 PUSH RCX
+1432de1ce file=1198030 bytes=48b9a7e79d4180a0aebc MOV RCX,-0x43515f7fbe621859
+1432de1d8 file=1198040 bytes=33c9 XOR ECX,ECX
+1432de1da file=1198042 bytes=4881840c08000000e19bcdbc ADD qword ptr [RSP + RCX*0x1 + 0x8],-0x4332641f
+1432de1e6 file=1198054 bytes=22cd AND CL,CH
+1432de1e8 file=1198056 bytes=ffb4cc10000000 PUSH qword ptr [RSP + RCX*0x8 + 0x10]
+1432de1ef file=1198063 bytes=9d POPFQ
+1432de1f0 file=1198064 bytes=48c744241042c9b484 MOV qword ptr [RSP + 0x10],-0x7b4b36be
+1432de1f9 file=1198073 bytes=488b8c4c00000000 MOV RCX,qword ptr [RSP + RCX*0x2]
+1432de201 file=1198081 bytes=488d642410 LEA RSP,[RSP + 0x10]
+1432de206 file=1198086 bytes=e8bd5ea202 CALL 0x145d040c8
+FLOW 1432de206 -> 145d040c8 type=UNCONDITIONAL_CALL
+Fallthrough not followed at control transfer
+BLOCK 145d040c8 file=45393608
+145d040c8 file=45393608 bytes=e96dfaedff JMP 0x145be3b3a
+FLOW 145d040c8 -> 145be3b3a type=UNCONDITIONAL_JUMP
+Fallthrough not followed at control transfer
+BLOCK 145be3b3a file=44212538
+145be3b3a file=44212538 bytes=e82a65f3ff CALL 0x145b1a069
+FLOW 145be3b3a -> 145b1a069 type=UNCONDITIONAL_CALL
+Fallthrough not followed at control transfer
+BLOCK 145b1a069 file=43386473
+145b1a069 file=43386473 bytes=4c896c2400 MOV qword ptr [RSP + 0x0],R13
+145b1a06e file=43386478 bytes=e8cbbdfbff CALL 0x145ad5e3e
+FLOW 145b1a06e -> 145ad5e3e type=UNCONDITIONAL_CALL
+Fallthrough not followed at control transfer
+BLOCK 145ad5e3e file=43107390
+145ad5e3e file=43107390 bytes=4c89442400 MOV qword ptr [RSP + 0x0],R8
+145ad5e43 file=43107395 bytes=53 PUSH RBX
+145ad5e44 file=43107396 bytes=68ad41b830 PUSH 0x30b841ad
+145ad5e49 file=43107401 bytes=4c89542400 MOV qword ptr [RSP + 0x0],R10
+145ad5e4e file=43107406 bytes=bb9870058e MOV EBX,0x8e057098
+145ad5e53 file=43107411 bytes=e9df662500 JMP 0x145d2c537
+FLOW 145ad5e53 -> 145d2c537 type=UNCONDITIONAL_JUMP
+Fallthrough not followed at control transfer
+BLOCK 145d2c537 file=45558583
+145d2c537 file=45558583 bytes=4157 PUSH R15
+145d2c539 file=45558585 bytes=51 PUSH RCX
+145d2c53a file=45558586 bytes=57 PUSH RDI
+145d2c53b file=45558587 bytes=e96fa2efff JMP 0x145c267af
+FLOW 145d2c53b -> 145c267af type=UNCONDITIONAL_JUMP
+Fallthrough not followed at control transfer
+BLOCK 145c267af file=44486063
+145c267af file=44486063 bytes=e9a7ceefff JMP 0x145b2365b
+FLOW 145c267af -> 145b2365b type=UNCONDITIONAL_JUMP
+Fallthrough not followed at control transfer
+DECODER POINTER CONTEXT
+145e0ac50 file=46469712 bytes=23801b03a47ce401 data=null
+145e0ac58 file=46469720 bytes=23801b035c801b03 data=_IMAGE_RUNTIME_FUNCTION_ENTRY 
+145e0ac60 file=46469728 bytes=f0c6e6015c801b03 data=null
+145e0ac68 file=46469736 bytes=74801b03443f9a02 data=null
+145e0ac70 file=46469744 bytes=adaf9605c3b19605 data=_IMAGE_RUNTIME_FUNCTION_ENTRY 
+145e0ac78 file=46469752 bytes=28533203c3b19605 data=null
+145e0ac80 file=46469760 bytes=ebc39605e8c39505 data=null
+145e0ac88 file=46469768 bytes=ebc3960524c49605 data=_IMAGE_RUNTIME_FUNCTION_ENTRY 
+145e0ac90 file=46469776 bytes=485b760524c49605 data=null
+145e0ac98 file=46469784 bytes=72c4960530307605 data=null
+145e0aca0 file=46469792 bytes=72c4960524c69605 data=_IMAGE_RUNTIME_FUNCTION_ENTRY 
+145e0aca8 file=46469800 bytes=f8d7950524c69605 data=null
+145e0acb0 file=46469808 bytes=87c79605d8239605 data=null
+Pointer incoming references 0

@@ -1,0 +1,68 @@
+{
+  "evidence_id": "AUTH4-MODULE-RELATIONS",
+  "sha256": "7b88206693abba5092666f0b20bd8d3ab5305cbbd36e4fd4945a08f19b1e25e9",
+  "user_observations": [
+    "Account login is required before injection",
+    "A terminal later displays game tool logs"
+  ],
+  "stages": [
+    {
+      "name": "credential_input",
+      "status": "unresolved",
+      "address": null,
+      "file_offset": null
+    },
+    {
+      "name": "request_construction",
+      "status": "unresolved",
+      "address": null,
+      "file_offset": null
+    },
+    {
+      "name": "response_parser",
+      "status": "unresolved",
+      "address": null,
+      "file_offset": null
+    },
+    {
+      "name": "authorization_state",
+      "status": "unresolved",
+      "address": null,
+      "file_offset": null
+    },
+    {
+      "name": "pre_load_authorization_check",
+      "status": "unresolved",
+      "address": null,
+      "file_offset": null
+    },
+    {
+      "name": "component_load",
+      "status": "unresolved",
+      "address": null,
+      "file_offset": null
+    },
+    {
+      "name": "terminal_creation",
+      "status": "unresolved",
+      "address": null,
+      "file_offset": null
+    }
+  ],
+  "confirmed_business_edges": [],
+  "candidate_functions": [
+    {
+      "ghidra_name": "FUN_14596afad",
+      "va": "0x14596afad",
+      "file_offset": 41620909,
+      "inference": "data decoder/decompression candidate",
+      "authorization_role": "unknown",
+      "evidence_id": "AUTH4-DECODER-REVIEW",
+      "pseudocode": "C:\\Users\\cwy66\\Documents\\Alpha_RE_Analysis\\pseudocode\\startup\\14596afad.c"
+    }
+  ],
+  "limitations": [
+    "No account, server-response, token, or pre-load check identified",
+    "Function candidate is not assigned to a business module"
+  ]
+}

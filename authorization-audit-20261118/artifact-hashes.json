@@ -1,0 +1,30 @@
+{
+  "evidence_id": "ALPHA-AUDIT18-DELIVERY",
+  "files": [
+    {
+      "path": "acceptance-cases.csv",
+      "bytes": 1951,
+      "sha256": "9625da0f86752d693c8ee19c18349d908ab6f63798c79f423671a239f2b9d9b9"
+    },
+    {
+      "path": "developer-review.md",
+      "bytes": 4978,
+      "sha256": "3d778b90407fe1ff23b255a637ac8267ba3f3d440196ba7dc98638aee24624bd"
+    },
+    {
+      "path": "evidence-verification.json",
+      "bytes": 24085,
+      "sha256": "ac034bf7dfe3784d257d6d68e03d918ff009cd7281192ed6d4eba5e00d5466f6"
+    },
+    {
+      "path": "run-log.txt",
+      "bytes": 809,
+      "sha256": "3b2083bbb4acee613d51dbe599141dec1e490579e1debde56fb5aab3431d9461"
+    },
+    {
+      "path": "verify_existing_evidence.py",
+      "bytes": 3985,
+      "sha256": "3289918eebc3687154c206fee5e695d3c5e14ec6ed544d87872c3369616fd587"
+    }
+  ]
+}

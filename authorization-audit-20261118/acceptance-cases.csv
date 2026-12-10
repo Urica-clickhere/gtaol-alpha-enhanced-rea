@@ -1,0 +1,13 @@
+id,scope,case,expected,evidence_to_record,status
+AUTH-01,developer_test_environment,有效账号且具备目标资源权益,仅允许对应资源和操作,脱敏决策日志与请求关联号,未执行
+AUTH-02,developer_test_environment,有效账号但无目标资源权益,拒绝资源访问且无副作用,权益配置与服务端拒绝记录,未执行
+AUTH-03,developer_test_environment,会话缺失或已经过期,拒绝且不回退到成功状态,会话时间与拒绝记录,未执行
+AUTH-04,developer_test_environment,退出或管理员撤销会话,在规定撤销时限内拒绝后续受保护请求,撤销事件与服务端判定时间,未执行
+AUTH-05,developer_test_environment,响应缺字段或字段类型不符,安全失败且不产生已授权状态,解析错误分类与状态变更记录,未执行
+AUTH-06,developer_test_environment,网络超时或服务端不可用,遵守明确离线策略且不默认为成功,超时日志与产品策略,未执行
+AUTH-07,developer_test_environment,跨账号或跨资源的会话上下文,服务端按对象和权限拒绝不匹配请求,资源归属与授权判定,未执行
+AUTH-08,developer_test_environment,若采用签名令牌则签名或受众或签发者不符,拒绝并记录可诊断原因,令牌验证单元测试结果,未执行
+AUTH-09,developer_test_environment,若采用HTTPS则证书或服务端身份校验失败,连接失败且不降级明文,传输层测试结果,未执行
+AUTH-10,developer_test_environment,日志记录登录失败及会话操作,保留关联号但不记录密码激活码或完整令牌,经过脱敏的日志样本,未执行
+AUTH-11,developer_test_environment,凭据文件功能按产品配置关闭,不会隐式使用HOME目录内的凭据,配置与凭据来源测试结果,未执行
+AUTH-12,developer_test_environment,账号已认证但后续权益被撤销,下一次服务端受保护操作依策略拒绝,权益变更与服务端检查记录,未执行

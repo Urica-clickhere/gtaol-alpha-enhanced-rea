@@ -1,0 +1,74 @@
+{
+  "entries": [
+    {
+      "id": "AUTH8-ANCHORS-DLL-CURRENT",
+      "path": "dll-current-anchors.json",
+      "sha256": "7de654c292f182cbd240ad028fe02145fa4419e35484c3f75b2061976f2ccd51"
+    },
+    {
+      "id": "AUTH8-ANCHORS-DLL-PROJECT",
+      "path": "dll-project-anchors.json",
+      "sha256": "140add281026410515f74090dc800046ce7641ad7898e3e59127f840a843ead5"
+    },
+    {
+      "id": "AUTH8-ANCHORS-LAUNCHER-20260923",
+      "path": "launcher-20260923-anchors.json",
+      "sha256": "c5a526b8ff0ded233be0a986746e89a649be4bb418f9519dac0dffccad226ab9"
+    },
+    {
+      "id": "AUTH8-ANCHORS-LAUNCHER-20261007",
+      "path": "launcher-20261007-anchors.json",
+      "sha256": "85ec497a8bb8caeb08e899b44c10c79c3f49254977184d568cf41302e1fe44ca"
+    },
+    {
+      "id": "AUTH8-CLIENT-BUILD",
+      "path": "../launcher-reconstruction-20261109/build-info.json",
+      "sha256": "6d8099725ec8d1987bb5c5599162d4f1aaa13047886d329d07fd22ef7b96494d"
+    },
+    {
+      "id": "AUTH8-CLIENT-TEST",
+      "path": "../launcher-reconstruction-20261109/verification/self-test.json",
+      "sha256": "f84dfe1ac6bd9e7ef1f9a812c0b8dae8db3d6f1d75d142cb5398fbea1d6ac6cf"
+    },
+    {
+      "id": "AUTH8-CONFIG-001",
+      "path": "config-schema.json",
+      "sha256": "bf8d7f01b49e354232614030b8b5e6a8f7910467223813f89ae7ac8004824ddf"
+    },
+    {
+      "id": "AUTH8-CONFIG-LOG-RELATION",
+      "path": "config-log-relation.json",
+      "sha256": "ebd1c7e529833229aad73adb29458d7eb7098ab8038e043ee8bb0935c56ea7ed"
+    },
+    {
+      "id": "AUTH8-DECODER-NEXT",
+      "path": "decoder-review/decoder-next.md",
+      "sha256": "04fb76e799270ab906b693cbdfa178f06592ca05dc563997a40064ddf0d5df06"
+    },
+    {
+      "id": "AUTH8-GHIDRA-PROFILE",
+      "path": "profile-api-status.txt",
+      "sha256": "c5ccef70eb27dfaa65c30344017a4abcca003d2f6c22cdf11b7c73e46ba9ba2b"
+    },
+    {
+      "id": "AUTH8-GHIDRA-XREFS",
+      "path": "profile-api-xrefs.csv",
+      "sha256": "72e1ae3ef86a85724faa0229d631c4d4fa4863ab4d8792a9062ad665eec47584"
+    },
+    {
+      "id": "AUTH8-LOG-001",
+      "path": "log-redacted.json",
+      "sha256": "f2f235e302fd7b28c0715981e1136b1b783eecf72216bff1bd1deae7a5dcd998"
+    },
+    {
+      "id": "ev_07fa2da330239264596582a6b1b468e66fc660015cc5cf42c74537874efc72fe",
+      "path": "auth8-launcher-20261007-imports.json",
+      "sha256": "eff20fb478fb2c638d27306d676d132f9c3c80d66869f56c887e86b5c39eebd6"
+    },
+    {
+      "id": "ev_e51daaed6d7b85b3ef8f596c0d9c9f74f91c11b3113cc75a1cdd065b4d21c6cb",
+      "path": "auth8-launcher-20260923-imports.json",
+      "sha256": "d146c1bcc1cec76bb011db8f7c11a9b3d93f1b0039e7c28f8355610ca8366476"
+    }
+  ]
+}

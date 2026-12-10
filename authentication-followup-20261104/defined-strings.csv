@@ -1,0 +1,33 @@
+address,file_offset,length,datatype,text,keyword_match
+"1431c1330","31024",12,"TerminatedCString","SHELL32.dll",false
+"1431c4b70","45424",12,"TerminatedCString","timeGetTime",false
+"1432dd5e2","1194978",12,"TerminatedCString","CRYPT32.dll",false
+"1432de710","1199376",13,"TerminatedCString","IPHLPAPI.DLL",false
+"143318258","1435736",16,"TerminatedCString","GetAdaptersInfo",false
+"143323352","1481042",10,"TerminatedCString","IMM32.dll",false
+"14332614e","1492814",11,"TerminatedCString","WS2_32.dll",false
+"143328202","1501186",10,"TerminatedCString","d3d11.dll",false
+"1433325ae","1543086",11,"TerminatedCString","dwmapi.dll",false
+"143332674","1543284",41,"TerminatedCString","D3DX11CreateShaderResourceViewFromMemory",false
+"143338db2","1569714",30,"TerminatedCString","D3D11CreateDeviceAndSwapChain",false
+"143342314","1607956",10,"TerminatedCString","WINMM.dll",false
+"143346de2","1627106",11,"TerminatedCString","bcrypt.dll",false
+"143649a7c","4784252",19,"TerminatedCString","D3DCOMPILER_43.dll",false
+"14364be3c","4793404",14,"TerminatedCString","ShellExecuteA",false
+"14365c47c","4860540",22,"TerminatedCString","ImmSetCandidateWindow",false
+"14365c928","4861736",25,"TerminatedCString","GetPrivateProfileStringA",false
+"1436608a2","4877986",29,"TerminatedCString","DwmExtendFrameIntoClientArea",false
+"143661932","4882226",17,"TerminatedCString","SetClipboardData",false
+"14366a4fe","4918014",11,"TerminatedCString","D3DCompile",false
+"143675ca2","4965026",16,"TerminatedCString","BCryptGenRandom",false
+"14575ab20","39457056",14,"TerminatedCString","d3dx11_43.dll",false
+"14575baea","39461098",12,"TerminatedCString","RegOpenKeyA",false
+"145762dda","39490522",11,"TerminatedCString","USER32.dll",false
+"145765ab8","39502008",13,"TerminatedCString","KERNEL32.dll",false
+"1459626d8","41585880",13,"TerminatedCString","ADVAPI32.dll",false
+"145963966","41590630",14,"TerminatedCString","CertOpenStore",false
+"145e33808","46636040",623,"TerminatedCString","���<?xml version=""1.0"" encoding=""UTF-8"" standalone=""yes""?>
+<assembly xmlns=""urn:schemas-microsoft-com:asm.v1"" manifestVersion=""1.0""><file name=""winmm.dll"" loadFrom=""%SystemRoot%\System32\winmm.dll""></file><trustInfo xmlns=""urn:schemas-microsoft-com:asm.v3""><security><requestedPrivileges><requestedExecutionLevel level=""requireAdministrator"" uiAccess=""false""></requestedExecutionLevel></requestedPrivileges></security></trustInfo><compatibility xmlns=""urn:schemas-microsoft-com:compatibility.v1""><application><supportedOS Id=""{8e0f7a12-bfb3-4fe8-b9a5-48fd0aafd3d3}""></supportedOS></application></compatibility></assembly>",false
+"ff000002d0","-1",24,"uchar[24]","",false
+"ff000002ee","-1",2,"uchar[2]","",false
+"ff00001268","-1",522,"wchar16[261]","",false

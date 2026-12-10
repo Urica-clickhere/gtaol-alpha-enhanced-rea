@@ -1,0 +1,5 @@
+va	offset	label
+143318258	1435736	GetAdaptersInfo
+143675ca2	4965026	BCryptGenRandom
+145963966	41590630	CertOpenStore
+145dec2a3	46344355	FSL

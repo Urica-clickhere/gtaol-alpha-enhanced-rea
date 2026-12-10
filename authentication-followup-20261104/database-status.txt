@@ -1,0 +1,8 @@
+Evidence-ID AUTH4-GHIDRA-FOCUS
+SHA256 7b88206693abba5092666f0b20bd8d3ab5305cbbd36e4fd4945a08f19b1e25e9
+Instructions 702051
+Functions 8938
+Auto-analysis disabled. Read-only saved project.
+Defined strings 31
+Keyword matched strings 0
+Referenced function candidates 1

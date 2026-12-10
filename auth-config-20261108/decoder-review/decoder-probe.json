@@ -1,0 +1,74 @@
+[
+  {
+    "evidence_id": "AUTH-NEXT-DECODER-LAUNCHER",
+    "source": "C:\\Users\\cwy66\\Downloads\\Alpha(增强版)2026.10.7启动器.exe",
+    "sha256": "7b88206693abba5092666f0b20bd8d3ab5305cbbd36e4fd4945a08f19b1e25e9",
+    "target_va": "0x14596afad",
+    "exact_E8_E9_candidates_in_executable_raw_sections": [],
+    "exact_VA_RVA_literal_matches_entire_file": [
+      {
+        "file_offset": "0x2c51270",
+        "va": "0x145e0ac70",
+        "encoding": "RVA",
+        "bytes": "adaf9605"
+      }
+    ],
+    "runtime_entry": {
+      "file_offset": "0x2c51270",
+      "va": "0x145e0ac70",
+      "bytes": "adaf9605c3b1960528533203",
+      "begin_va": "0x14596afad",
+      "end_va": "0x14596b1c3",
+      "unwind_va": "0x143325328",
+      "covered_bytes": 534
+    },
+    "scope": "Read-only exact-target byte checks. Opcode matches are candidates until instruction boundaries are validated. Encoded/computed targets and interior entrypoints are not covered.",
+    "unwind_header": {
+      "va": "0x143325328",
+      "file_offset": "0x16b928",
+      "version": 1,
+      "flags": 0,
+      "prologue_bytes": 30,
+      "unwind_code_count": 8,
+      "frame_register_and_offset": "0x0",
+      "header_hex": "011e0800"
+    },
+    "existing_call_records_to_first_runtime_range": []
+  },
+  {
+    "evidence_id": "AUTH-NEXT-DECODER-IMPORTED-DLL",
+    "source": "C:\\Users\\cwy66\\Documents\\Alpha_RE_Analysis\\dll-20261107\\evidence\\imported-Alpha_Enhanced.dll",
+    "sha256": "5d9de092fc9b482c138fcfffd7406db3270f905ed7d293627a27d096bef27903",
+    "target_va": "0x1846b059c",
+    "exact_E8_E9_candidates_in_executable_raw_sections": [],
+    "exact_VA_RVA_literal_matches_entire_file": [
+      {
+        "file_offset": "0x1932e64",
+        "va": "0x184bd7664",
+        "encoding": "RVA",
+        "bytes": "9c056b04"
+      }
+    ],
+    "runtime_entry": {
+      "file_offset": "0x1932e64",
+      "va": "0x184bd7664",
+      "bytes": "9c056b04bc076b046c824d04",
+      "begin_va": "0x1846b059c",
+      "end_va": "0x1846b07bc",
+      "unwind_va": "0x1844d826c",
+      "covered_bytes": 544
+    },
+    "scope": "Read-only exact-target byte checks. Opcode matches are candidates until instruction boundaries are validated. Encoded/computed targets and interior entrypoints are not covered.",
+    "unwind_header": {
+      "va": "0x1844d826c",
+      "file_offset": "0x1233a6c",
+      "version": 1,
+      "flags": 0,
+      "prologue_bytes": 30,
+      "unwind_code_count": 8,
+      "frame_register_and_offset": "0x0",
+      "header_hex": "011e0800"
+    },
+    "existing_call_records_to_first_runtime_range": []
+  }
+]

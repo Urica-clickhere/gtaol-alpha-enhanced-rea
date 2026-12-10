@@ -1,0 +1,419 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"evidence_id\":\"ev_07fa2da330239264596582a6b1b468e66fc660015cc5cf42c74537874efc72fe\",\"subject\":{\"name\":\"Alpha(增强版)2026.10.7启动器.exe\",\"digest\":{\"sha256\":\"7b88206693abba5092666f0b20bd8d3ab5305cbbd36e4fd4945a08f19b1e25e9\"},\"local_path\":\"C:\\\\Users\\\\cwy66\\\\Downloads\\\\Alpha(增强版)2026.10.7启动器.exe\",\"format\":\"pe\",\"architecture\":\"x86_64\"},\"provider\":{\"id\":\"rea-pe-imports\",\"name\":\"REA PE import parser\",\"version\":\"1\"},\"analysis_profile\":null,\"predicate_type\":\"rea.analysis\",\"operation\":\"inspect_pe_imports\",\"parameters\":{\"path\":\"C:\\\\Users\\\\cwy66\\\\Downloads\\\\Alpha(增强版)2026.10.7启动器.exe\",\"max_file_bytes\":67108864,\"max_dlls\":256,\"max_functions\":8192},\"raw_result\":null,\"normalized_result\":{\"artifact\":{\"path\":\"C:\\\\Users\\\\cwy66\\\\Downloads\\\\Alpha(增强版)2026.10.7启动器.exe\",\"sha256\":\"7b88206693abba5092666f0b20bd8d3ab5305cbbd36e4fd4945a08f19b1e25e9\",\"bytes\":46637568},\"format\":\"pe32-plus\",\"machine\":34404,\"bits\":64,\"architecture\":\"amd64\",\"import_directory\":{\"rva\":91605016,\"size\":300,\"locations\":[{\"offset\":39464472,\"bytes\":300}]},\"delay_import_directory\":null,\"imports\":[{\"index\":0,\"name\":\"d3d11.dll\",\"name_rva\":53641730,\"original_first_thunk_rva\":91605316,\"first_thunk_rva\":52137984,\"time_date_stamp\":0,\"forwarder_chain\":0,\"location\":{\"offset\":39464472,\"bytes\":20},\"functions\":[{\"hint\":0,\"name\":\"D3D11CreateDeviceAndSwapChain\",\"ordinal\":null,\"ilt_rva\":91605316,\"iat_rva\":52137984,\"thunk_hex\":\"3338db0\"}]},{\"index\":1,\"name\":\"D3DCOMPILER_43.dll\",\"name_rva\":56924796,\"original_first_thunk_rva\":91605332,\"first_thunk_rva\":52138000,\"time_date_stamp\":0,\"forwarder_chain\":0,\"location\":{\"offset\":39464492,\"bytes\":20},\"functions\":[{\"hint\":0,\"name\":\"D3DCompile\",\"ordinal\":null,\"ilt_rva\":91605332,\"iat_rva\":52138000,\"thunk_hex\":\"366a4fc\"}]},{\"index\":2,\"name\":\"KERNEL32.dll\",\"name_rva\":91642552,\"original_first_thunk_rva\":91605348,\"first_thunk_rva\":52138016,\"time_date_stamp\":0,\"forwarder_chain\":0,\"location\":{\"offset\":39464512,\"bytes\":20},\"functions\":[{\"hint\":0,\"name\":\"GetPrivateProfileStringA\",\"ordinal\":null,\"ilt_rva\":91605348,\"iat_rva\":52138016,\"thunk_hex\":\"365c926\"}]},{\"index\":3,\"name\":\"USER32.dll\",\"name_rva\":91631066,\"original_first_thunk_rva\":91605364,\"first_thunk_rva\":52138032,\"time_date_stamp\":0,\"forwarder_chain\":0,\"location\":{\"offset\":39464532,\"bytes\":20},\"functions\":[{\"hint\":0,\"name\":\"SetClipboardData\",\"ordinal\":null,\"ilt_rva\":91605364,\"iat_rva\":52138032,\"thunk_hex\":\"3661930\"}]},{\"index\":4,\"name\":\"ADVAPI32.dll\",\"name_rva\":93726424,\"original_first_thunk_rva\":91605380,\"first_thunk_rva\":52138048,\"time_date_stamp\":0,\"forwarder_chain\":0,\"location\":{\"offset\":39464552,\"bytes\":20},\"functions\":[{\"hint\":0,\"name\":\"RegOpenKeyA\",\"ordinal\":null,\"ilt_rva\":91605380,\"iat_rva\":52138048,\"thunk_hex\":\"575bae8\"}]},{\"index\":5,\"name\":\"SHELL32.dll\",\"name_rva\":52171568,\"original_first_thunk_rva\":91605396,\"first_thunk_rva\":52138064,\"time_date_stamp\":0,\"forwarder_chain\":0,\"location\":{\"offset\":39464572,\"bytes\":20},\"functions\":[{\"hint\":0,\"name\":\"ShellExecuteA\",\"ordinal\":null,\"ilt_rva\":91605396,\"iat_rva\":52138064,\"thunk_hex\":\"364be3a\"}]},{\"index\":6,\"name\":\"d3dx11_43.dll\",\"name_rva\":91597600,\"original_first_thunk_rva\":91605412,\"first_thunk_rva\":52138080,\"time_date_stamp\":0,\"forwarder_chain\":0,\"location\":{\"offset\":39464592,\"bytes\":20},\"functions\":[{\"hint\":0,\"name\":\"D3DX11CreateShaderResourceViewFromMemory\",\"ordinal\":null,\"ilt_rva\":91605412,\"iat_rva\":52138080,\"thunk_hex\":\"3332672\"}]},{\"index\":7,\"name\":\"IMM32.dll\",\"name_rva\":53621586,\"original_first_thunk_rva\":91605428,\"first_thunk_rva\":52138096,\"time_date_stamp\":0,\"forwarder_chain\":0,\"location\":{\"offset\":39464612,\"bytes\":20},\"functions\":[{\"hint\":0,\"name\":\"ImmSetCandidateWindow\",\"ordinal\":null,\"ilt_rva\":91605428,\"iat_rva\":52138096,\"thunk_hex\":\"365c47a\"}]},{\"index\":8,\"name\":\"dwmapi.dll\",\"name_rva\":53683630,\"original_first_thunk_rva\":91605444,\"first_thunk_rva\":52138112,\"time_date_stamp\":0,\"forwarder_chain\":0,\"location\":{\"offset\":39464632,\"bytes\":20},\"functions\":[{\"hint\":0,\"name\":\"DwmExtendFrameIntoClientArea\",\"ordinal\":null,\"ilt_rva\":91605444,\"iat_rva\":52138112,\"thunk_hex\":\"36608a0\"}]},{\"index\":9,\"name\":\"bcrypt.dll\",\"name_rva\":53767650,\"original_first_thunk_rva\":91605460,\"first_thunk_rva\":52138128,\"time_date_stamp\":0,\"forwarder_chain\":0,\"location\":{\"offset\":39464652,\"bytes\":20},\"functions\":[{\"hint\":0,\"name\":\"BCryptGenRandom\",\"ordinal\":null,\"ilt_rva\":91605460,\"iat_rva\":52138128,\"thunk_hex\":\"3675ca0\"}]},{\"index\":10,\"name\":\"WINMM.dll\",\"name_rva\":53748500,\"original_first_thunk_rva\":91605476,\"first_thunk_rva\":52138144,\"time_date_stamp\":0,\"forwarder_chain\":0,\"location\":{\"offset\":39464672,\"bytes\":20},\"functions\":[{\"hint\":0,\"name\":\"timeGetTime\",\"ordinal\":null,\"ilt_rva\":91605476,\"iat_rva\":52138144,\"thunk_hex\":\"31c4b6e\"}]},{\"index\":11,\"name\":\"IPHLPAPI.DLL\",\"name_rva\":53339920,\"original_first_thunk_rva\":91605492,\"first_thunk_rva\":52138160,\"time_date_stamp\":0,\"forwarder_chain\":0,\"location\":{\"offset\":39464692,\"bytes\":20},\"functions\":[{\"hint\":0,\"name\":\"GetAdaptersInfo\",\"ordinal\":null,\"ilt_rva\":91605492,\"iat_rva\":52138160,\"thunk_hex\":\"3318256\"}]},{\"index\":12,\"name\":\"CRYPT32.dll\",\"name_rva\":53335522,\"original_first_thunk_rva\":91605508,\"first_thunk_rva\":52138176,\"time_date_stamp\":0,\"forwarder_chain\":0,\"location\":{\"offset\":39464712,\"bytes\":20},\"functions\":[{\"hint\":0,\"name\":\"CertOpenStore\",\"ordinal\":null,\"ilt_rva\":91605508,\"iat_rva\":52138176,\"thunk_hex\":\"5963964\"}]},{\"index\":13,\"name\":\"WS2_32.dll\",\"name_rva\":53633358,\"original_first_thunk_rva\":91605524,\"first_thunk_rva\":52138192,\"time_date_stamp\":0,\"forwarder_chain\":0,\"location\":{\"offset\":39464732,\"bytes\":20},\"functions\":[{\"hint\":null,\"name\":null,\"ordinal\":57,\"ilt_rva\":91605524,\"iat_rva\":52138192,\"thunk_hex\":\"8000000000000039\"}]}],\"delay_imports\":[],\"imphash\":{\"algorithm\":\"pefile\",\"md5\":\"b025447597213c63af8b7542898059ec\",\"reason\":null},\"coverage\":{\"status\":\"complete\",\"reason\":null,\"examined_dlls\":14,\"imports\":14,\"delay_imports\":0},\"issues\":[],\"limitations\":[\"Rows reproduce the PE import and delay-load directories; they do not establish that an import is bound, forwarded or reachable at runtime.\",\"Bound import snapshots, the import address table as loaded, and export-forward resolution in another DLL remain unobserved.\"]},\"confidence\":\"observed\",\"authority\":\"shipped-artifact\",\"environment\":null,\"limitations\":[\"Rows reproduce the PE import and delay-load directories; they do not establish that an import is bound, forwarded or reachable at runtime.\",\"Bound import snapshots, the import address table as loaded, and export-forward resolution in another DLL remain unobserved.\"],\"relationship_coverage\":null,\"locations\":[{\"kind\":\"artifact-path\",\"path\":\"C:\\\\Users\\\\cwy66\\\\Downloads\\\\Alpha(增强版)2026.10.7启动器.exe\"},{\"kind\":\"file-offset-range\",\"start\":39464472,\"end\":39464772}],\"evidence_links\":[]}"
+    }
+  ],
+  "structuredContent": {
+    "evidence_id": "ev_07fa2da330239264596582a6b1b468e66fc660015cc5cf42c74537874efc72fe",
+    "subject": {
+      "name": "Alpha(增强版)2026.10.7启动器.exe",
+      "digest": {
+        "sha256": "7b88206693abba5092666f0b20bd8d3ab5305cbbd36e4fd4945a08f19b1e25e9"
+      },
+      "local_path": "C:\\Users\\cwy66\\Downloads\\Alpha(增强版)2026.10.7启动器.exe",
+      "format": "pe",
+      "architecture": "x86_64"
+    },
+    "provider": {
+      "id": "rea-pe-imports",
+      "name": "REA PE import parser",
+      "version": "1"
+    },
+    "analysis_profile": null,
+    "predicate_type": "rea.analysis",
+    "operation": "inspect_pe_imports",
+    "parameters": {
+      "path": "C:\\Users\\cwy66\\Downloads\\Alpha(增强版)2026.10.7启动器.exe",
+      "max_file_bytes": 67108864,
+      "max_dlls": 256,
+      "max_functions": 8192
+    },
+    "raw_result": null,
+    "normalized_result": {
+      "artifact": {
+        "path": "C:\\Users\\cwy66\\Downloads\\Alpha(增强版)2026.10.7启动器.exe",
+        "sha256": "7b88206693abba5092666f0b20bd8d3ab5305cbbd36e4fd4945a08f19b1e25e9",
+        "bytes": 46637568
+      },
+      "format": "pe32-plus",
+      "machine": 34404,
+      "bits": 64,
+      "architecture": "amd64",
+      "import_directory": {
+        "rva": 91605016,
+        "size": 300,
+        "locations": [
+          {
+            "offset": 39464472,
+            "bytes": 300
+          }
+        ]
+      },
+      "delay_import_directory": null,
+      "imports": [
+        {
+          "index": 0,
+          "name": "d3d11.dll",
+          "name_rva": 53641730,
+          "original_first_thunk_rva": 91605316,
+          "first_thunk_rva": 52137984,
+          "time_date_stamp": 0,
+          "forwarder_chain": 0,
+          "location": {
+            "offset": 39464472,
+            "bytes": 20
+          },
+          "functions": [
+            {
+              "hint": 0,
+              "name": "D3D11CreateDeviceAndSwapChain",
+              "ordinal": null,
+              "ilt_rva": 91605316,
+              "iat_rva": 52137984,
+              "thunk_hex": "3338db0"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "name": "D3DCOMPILER_43.dll",
+          "name_rva": 56924796,
+          "original_first_thunk_rva": 91605332,
+          "first_thunk_rva": 52138000,
+          "time_date_stamp": 0,
+          "forwarder_chain": 0,
+          "location": {
+            "offset": 39464492,
+            "bytes": 20
+          },
+          "functions": [
+            {
+              "hint": 0,
+              "name": "D3DCompile",
+              "ordinal": null,
+              "ilt_rva": 91605332,
+              "iat_rva": 52138000,
+              "thunk_hex": "366a4fc"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "name": "KERNEL32.dll",
+          "name_rva": 91642552,
+          "original_first_thunk_rva": 91605348,
+          "first_thunk_rva": 52138016,
+          "time_date_stamp": 0,
+          "forwarder_chain": 0,
+          "location": {
+            "offset": 39464512,
+            "bytes": 20
+          },
+          "functions": [
+            {
+              "hint": 0,
+              "name": "GetPrivateProfileStringA",
+              "ordinal": null,
+              "ilt_rva": 91605348,
+              "iat_rva": 52138016,
+              "thunk_hex": "365c926"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "name": "USER32.dll",
+          "name_rva": 91631066,
+          "original_first_thunk_rva": 91605364,
+          "first_thunk_rva": 52138032,
+          "time_date_stamp": 0,
+          "forwarder_chain": 0,
+          "location": {
+            "offset": 39464532,
+            "bytes": 20
+          },
+          "functions": [
+            {
+              "hint": 0,
+              "name": "SetClipboardData",
+              "ordinal": null,
+              "ilt_rva": 91605364,
+              "iat_rva": 52138032,
+              "thunk_hex": "3661930"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "name": "ADVAPI32.dll",
+          "name_rva": 93726424,
+          "original_first_thunk_rva": 91605380,
+          "first_thunk_rva": 52138048,
+          "time_date_stamp": 0,
+          "forwarder_chain": 0,
+          "location": {
+            "offset": 39464552,
+            "bytes": 20
+          },
+          "functions": [
+            {
+              "hint": 0,
+              "name": "RegOpenKeyA",
+              "ordinal": null,
+              "ilt_rva": 91605380,
+              "iat_rva": 52138048,
+              "thunk_hex": "575bae8"
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "name": "SHELL32.dll",
+          "name_rva": 52171568,
+          "original_first_thunk_rva": 91605396,
+          "first_thunk_rva": 52138064,
+          "time_date_stamp": 0,
+          "forwarder_chain": 0,
+          "location": {
+            "offset": 39464572,
+            "bytes": 20
+          },
+          "functions": [
+            {
+              "hint": 0,
+              "name": "ShellExecuteA",
+              "ordinal": null,
+              "ilt_rva": 91605396,
+              "iat_rva": 52138064,
+              "thunk_hex": "364be3a"
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "name": "d3dx11_43.dll",
+          "name_rva": 91597600,
+          "original_first_thunk_rva": 91605412,
+          "first_thunk_rva": 52138080,
+          "time_date_stamp": 0,
+          "forwarder_chain": 0,
+          "location": {
+            "offset": 39464592,
+            "bytes": 20
+          },
+          "functions": [
+            {
+              "hint": 0,
+              "name": "D3DX11CreateShaderResourceViewFromMemory",
+              "ordinal": null,
+              "ilt_rva": 91605412,
+              "iat_rva": 52138080,
+              "thunk_hex": "3332672"
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "name": "IMM32.dll",
+          "name_rva": 53621586,
+          "original_first_thunk_rva": 91605428,
+          "first_thunk_rva": 52138096,
+          "time_date_stamp": 0,
+          "forwarder_chain": 0,
+          "location": {
+            "offset": 39464612,
+            "bytes": 20
+          },
+          "functions": [
+            {
+              "hint": 0,
+              "name": "ImmSetCandidateWindow",
+              "ordinal": null,
+              "ilt_rva": 91605428,
+              "iat_rva": 52138096,
+              "thunk_hex": "365c47a"
+            }
+          ]
+        },
+        {
+          "index": 8,
+          "name": "dwmapi.dll",
+          "name_rva": 53683630,
+          "original_first_thunk_rva": 91605444,
+          "first_thunk_rva": 52138112,
+          "time_date_stamp": 0,
+          "forwarder_chain": 0,
+          "location": {
+            "offset": 39464632,
+            "bytes": 20
+          },
+          "functions": [
+            {
+              "hint": 0,
+              "name": "DwmExtendFrameIntoClientArea",
+              "ordinal": null,
+              "ilt_rva": 91605444,
+              "iat_rva": 52138112,
+              "thunk_hex": "36608a0"
+            }
+          ]
+        },
+        {
+          "index": 9,
+          "name": "bcrypt.dll",
+          "name_rva": 53767650,
+          "original_first_thunk_rva": 91605460,
+          "first_thunk_rva": 52138128,
+          "time_date_stamp": 0,
+          "forwarder_chain": 0,
+          "location": {
+            "offset": 39464652,
+            "bytes": 20
+          },
+          "functions": [
+            {
+              "hint": 0,
+              "name": "BCryptGenRandom",
+              "ordinal": null,
+              "ilt_rva": 91605460,
+              "iat_rva": 52138128,
+              "thunk_hex": "3675ca0"
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "name": "WINMM.dll",
+          "name_rva": 53748500,
+          "original_first_thunk_rva": 91605476,
+          "first_thunk_rva": 52138144,
+          "time_date_stamp": 0,
+          "forwarder_chain": 0,
+          "location": {
+            "offset": 39464672,
+            "bytes": 20
+          },
+          "functions": [
+            {
+              "hint": 0,
+              "name": "timeGetTime",
+              "ordinal": null,
+              "ilt_rva": 91605476,
+              "iat_rva": 52138144,
+              "thunk_hex": "31c4b6e"
+            }
+          ]
+        },
+        {
+          "index": 11,
+          "name": "IPHLPAPI.DLL",
+          "name_rva": 53339920,
+          "original_first_thunk_rva": 91605492,
+          "first_thunk_rva": 52138160,
+          "time_date_stamp": 0,
+          "forwarder_chain": 0,
+          "location": {
+            "offset": 39464692,
+            "bytes": 20
+          },
+          "functions": [
+            {
+              "hint": 0,
+              "name": "GetAdaptersInfo",
+              "ordinal": null,
+              "ilt_rva": 91605492,
+              "iat_rva": 52138160,
+              "thunk_hex": "3318256"
+            }
+          ]
+        },
+        {
+          "index": 12,
+          "name": "CRYPT32.dll",
+          "name_rva": 53335522,
+          "original_first_thunk_rva": 91605508,
+          "first_thunk_rva": 52138176,
+          "time_date_stamp": 0,
+          "forwarder_chain": 0,
+          "location": {
+            "offset": 39464712,
+            "bytes": 20
+          },
+          "functions": [
+            {
+              "hint": 0,
+              "name": "CertOpenStore",
+              "ordinal": null,
+              "ilt_rva": 91605508,
+              "iat_rva": 52138176,
+              "thunk_hex": "5963964"
+            }
+          ]
+        },
+        {
+          "index": 13,
+          "name": "WS2_32.dll",
+          "name_rva": 53633358,
+          "original_first_thunk_rva": 91605524,
+          "first_thunk_rva": 52138192,
+          "time_date_stamp": 0,
+          "forwarder_chain": 0,
+          "location": {
+            "offset": 39464732,
+            "bytes": 20
+          },
+          "functions": [
+            {
+              "hint": null,
+              "name": null,
+              "ordinal": 57,
+              "ilt_rva": 91605524,
+              "iat_rva": 52138192,
+              "thunk_hex": "8000000000000039"
+            }
+          ]
+        }
+      ],
+      "delay_imports": [],
+      "imphash": {
+        "algorithm": "pefile",
+        "md5": "b025447597213c63af8b7542898059ec",
+        "reason": null
+      },
+      "coverage": {
+        "status": "complete",
+        "reason": null,
+        "examined_dlls": 14,
+        "imports": 14,
+        "delay_imports": 0
+      },
+      "issues": [],
+      "limitations": [
+        "Rows reproduce the PE import and delay-load directories; they do not establish that an import is bound, forwarded or reachable at runtime.",
+        "Bound import snapshots, the import address table as loaded, and export-forward resolution in another DLL remain unobserved."
+      ]
+    },
+    "confidence": "observed",
+    "authority": "shipped-artifact",
+    "environment": null,
+    "limitations": [
+      "Rows reproduce the PE import and delay-load directories; they do not establish that an import is bound, forwarded or reachable at runtime.",
+      "Bound import snapshots, the import address table as loaded, and export-forward resolution in another DLL remain unobserved."
+    ],
+    "relationship_coverage": null,
+    "locations": [
+      {
+        "kind": "artifact-path",
+        "path": "C:\\Users\\cwy66\\Downloads\\Alpha(增强版)2026.10.7启动器.exe"
+      },
+      {
+        "kind": "file-offset-range",
+        "start": 39464472,
+        "end": 39464772
+      }
+    ],
+    "evidence_links": []
+  }
+}

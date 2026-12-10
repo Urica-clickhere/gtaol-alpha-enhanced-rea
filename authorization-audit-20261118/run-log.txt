@@ -1,0 +1,9 @@
+2026-11-18: Read REA skill and existing reports; did not open/import target or execute Ghidra.
+Read current DLL as data and calculated SHA-256.
+Read official OWASP Authorization and REST Security guidance; no Alpha server contacted.
+First verifier execution: exit 1, legacy manifest is a JSON array, not object.
+Adjusted manifest input handling; no changes to source bundles.
+Second verifier execution: exit 0, 104 archived files matched, 34 network rows with false actual-call flags.
+IP literal matched recorded decoded-artifact offset. No new cross-references or patch locations generated.
+Created developer review and 12 acceptance cases. Cases not executed; no target credentials read or used.
+Archive integrity checks do not establish correctness of historical decompilation or authentication semantics.
