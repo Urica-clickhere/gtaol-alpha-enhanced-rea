@@ -1,0 +1,33 @@
+{
+  "evidence_id": "CORE11-BYTE-VERIFY",
+  "source_sha256": "8e3563c7473aa332bad14353ef5ea0b45cd3690913db3b2223b787ba557844ef",
+  "streams_reached_end_marker": 6,
+  "section_artifact_hashes_match": true,
+  "listing_checks": [
+    {
+      "path": "180cab3f0-body.txt",
+      "checked_instructions": 25,
+      "mismatches": 0
+    },
+    {
+      "path": "180caded0-body.txt",
+      "checked_instructions": 195,
+      "mismatches": 0
+    },
+    {
+      "path": "180cb5870-body.txt",
+      "checked_instructions": 4,
+      "mismatches": 0
+    },
+    {
+      "path": "180cb58a0-body.txt",
+      "checked_instructions": 2,
+      "mismatches": 0
+    },
+    {
+      "path": "180cb58d0-body.txt",
+      "checked_instructions": 2,
+      "mismatches": 0
+    }
+  ]
+}

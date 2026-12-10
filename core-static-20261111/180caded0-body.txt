@@ -1,0 +1,197 @@
+Evidence-ID CORE11-BODY-180caded0
+Provenance offsets refer to decompressed artifacts. Compressed source ranges are in mapped-stream-probe.json.
+180caded0 artifact=unpacked-text.bin:13291216 bytes=48895c2408 MOV qword ptr [RSP + 0x8],RBX
+180caded5 artifact=unpacked-text.bin:13291221 bytes=4889742410 MOV qword ptr [RSP + 0x10],RSI
+180cadeda artifact=unpacked-text.bin:13291226 bytes=48897c2418 MOV qword ptr [RSP + 0x18],RDI
+180cadedf artifact=unpacked-text.bin:13291231 bytes=55 PUSH RBP
+180cadee0 artifact=unpacked-text.bin:13291232 bytes=4154 PUSH R12
+180cadee2 artifact=unpacked-text.bin:13291234 bytes=4155 PUSH R13
+180cadee4 artifact=unpacked-text.bin:13291236 bytes=4156 PUSH R14
+180cadee6 artifact=unpacked-text.bin:13291238 bytes=4157 PUSH R15
+180cadee8 artifact=unpacked-text.bin:13291240 bytes=488dac2470d6ffff LEA RBP,[RSP + -0x2990]
+180cadef0 artifact=unpacked-text.bin:13291248 bytes=b8902a0000 MOV EAX,0x2a90
+180cadef5 artifact=unpacked-text.bin:13291253 bytes=e8b61c1700 CALL 0x180e1fbb0
+180cadefa artifact=unpacked-text.bin:13291258 bytes=482be0 SUB RSP,RAX
+180cadefd artifact=unpacked-text.bin:13291261 bytes=488b053c497001 MOV RAX,qword ptr [0x1823b2840]
+180cadf04 artifact=unpacked-text.bin:13291268 bytes=4833c4 XOR RAX,RSP
+180cadf07 artifact=unpacked-text.bin:13291271 bytes=48898580290000 MOV qword ptr [RBP + 0x2980],RAX
+180cadf0e artifact=unpacked-text.bin:13291278 bytes=488d0d43c63d01 LEA RCX,[0x18208a558]
+180cadf15 artifact=unpacked-text.bin:13291285 bytes=e8af56ad01 CALL 0x1827835c9
+180cadf1a artifact=unpacked-text.bin:13291290 bytes=48b999861a868419b2d2 MOV RCX,-0x2d4de67b79e57967
+180cadf24 artifact=unpacked-text.bin:13291300 bytes=90 NOP
+180cadf25 artifact=unpacked-text.bin:13291301 bytes=49c1e4fe SHL R12,0xfe
+180cadf29 artifact=unpacked-text.bin:13291305 bytes=0f98442410 SETS byte ptr [RSP + 0x10]
+180cadf2e artifact=unpacked-text.bin:13291310 bytes=664181fe0dcb CMP R14W,0xcb0d
+180cadf34 artifact=unpacked-text.bin:13291316 bytes=e8935adf01 CALL 0x182aa39cc
+180cadf39 artifact=unpacked-text.bin:13291321 bytes=48c74424005f0b0acc MOV qword ptr [RSP + 0x0],-0x33f5f4a1
+180cadf42 artifact=unpacked-text.bin:13291330 bytes=e8a3434002 CALL 0x1830b22ea
+180cadf47 artifact=unpacked-text.bin:13291335 bytes=56 PUSH RSI
+180cadf48 artifact=unpacked-text.bin:13291336 bytes=e80a15a3ff CALL 0x1806df457
+180cadf4d artifact=unpacked-text.bin:13291341 bytes=e8aec51600 CALL 0x180e1a500
+180cadf52 artifact=unpacked-text.bin:13291346 bytes=488d1d0fc63d01 LEA RBX,[0x18208a568]
+180cadf59 artifact=unpacked-text.bin:13291353 bytes=48895c2440 MOV qword ptr [RSP + 0x40],RBX
+180cadf5e artifact=unpacked-text.bin:13291358 bytes=48c744244811000000 MOV qword ptr [RSP + 0x48],0x11
+180cadf67 artifact=unpacked-text.bin:13291367 bytes=4c8d442440 LEA R8,[RSP + 0x40]
+180cadf6c artifact=unpacked-text.bin:13291372 bytes=8bd0 MOV EDX,EAX
+180cadf6e artifact=unpacked-text.bin:13291374 bytes=488d8de81d0000 LEA RCX,[RBP + 0x1de8]
+180cadf75 artifact=unpacked-text.bin:13291381 bytes=e8c664a5ff CALL 0x180704440
+180cadf7a artifact=unpacked-text.bin:13291386 bytes=90 NOP
+180cadf7b artifact=unpacked-text.bin:13291387 bytes=e880c51600 CALL 0x180e1a500
+180cadf80 artifact=unpacked-text.bin:13291392 bytes=488d0df9c53d01 LEA RCX,[0x18208a580]
+180cadf87 artifact=unpacked-text.bin:13291399 bytes=48894c2440 MOV qword ptr [RSP + 0x40],RCX
+180cadf8c artifact=unpacked-text.bin:13291404 bytes=48c744244811000000 MOV qword ptr [RSP + 0x48],0x11
+180cadf95 artifact=unpacked-text.bin:13291413 bytes=4c8d442440 LEA R8,[RSP + 0x40]
+180cadf9a artifact=unpacked-text.bin:13291418 bytes=8bd0 MOV EDX,EAX
+180cadf9c artifact=unpacked-text.bin:13291420 bytes=488d8da81d0000 LEA RCX,[RBP + 0x1da8]
+180cadfa3 artifact=unpacked-text.bin:13291427 bytes=e89864a5ff CALL 0x180704440
+180cadfa8 artifact=unpacked-text.bin:13291432 bytes=90 NOP
+180cadfa9 artifact=unpacked-text.bin:13291433 bytes=4c8d85a81d0000 LEA R8,[RBP + 0x1da8]
+180cadfb0 artifact=unpacked-text.bin:13291440 bytes=488d95e81d0000 LEA RDX,[RBP + 0x1de8]
+180cadfb7 artifact=unpacked-text.bin:13291447 bytes=488d8d781e0000 LEA RCX,[RBP + 0x1e78]
+180cadfbe artifact=unpacked-text.bin:13291454 bytes=e87daea5ff CALL 0x180708e40
+180cadfc3 artifact=unpacked-text.bin:13291459 bytes=90 NOP
+180cadfc4 artifact=unpacked-text.bin:13291460 bytes=488bc8 MOV RCX,RAX
+180cadfc7 artifact=unpacked-text.bin:13291463 bytes=e8f4cca5ff CALL 0x18070acc0
+180cadfcc artifact=unpacked-text.bin:13291468 bytes=90 NOP
+180cadfcd artifact=unpacked-text.bin:13291469 bytes=488d8d781e0000 LEA RCX,[RBP + 0x1e78]
+180cadfd4 artifact=unpacked-text.bin:13291476 bytes=e8d74aa5ff CALL 0x180702ab0
+180cadfd9 artifact=unpacked-text.bin:13291481 bytes=90 NOP
+180cadfda artifact=unpacked-text.bin:13291482 bytes=488d8da81d0000 LEA RCX,[RBP + 0x1da8]
+180cadfe1 artifact=unpacked-text.bin:13291489 bytes=e8ca4aa5ff CALL 0x180702ab0
+180cadfe6 artifact=unpacked-text.bin:13291494 bytes=e815c51600 CALL 0x180e1a500
+180cadfeb artifact=unpacked-text.bin:13291499 bytes=488d0da6c53d01 LEA RCX,[0x18208a598]
+180cadff2 artifact=unpacked-text.bin:13291506 bytes=48894c2440 MOV qword ptr [RSP + 0x40],RCX
+180cadff7 artifact=unpacked-text.bin:13291511 bytes=48c744244810000000 MOV qword ptr [RSP + 0x48],0x10
+180cae000 artifact=unpacked-text.bin:13291520 bytes=4c8d442440 LEA R8,[RSP + 0x40]
+180cae005 artifact=unpacked-text.bin:13291525 bytes=8bd0 MOV EDX,EAX
+180cae007 artifact=unpacked-text.bin:13291527 bytes=488d8dc81d0000 LEA RCX,[RBP + 0x1dc8]
+180cae00e artifact=unpacked-text.bin:13291534 bytes=e82d64a5ff CALL 0x180704440
+180cae013 artifact=unpacked-text.bin:13291539 bytes=90 NOP
+180cae014 artifact=unpacked-text.bin:13291540 bytes=4c8d85c81d0000 LEA R8,[RBP + 0x1dc8]
+180cae01b artifact=unpacked-text.bin:13291547 bytes=488d95e81d0000 LEA RDX,[RBP + 0x1de8]
+180cae022 artifact=unpacked-text.bin:13291554 bytes=488d8d981e0000 LEA RCX,[RBP + 0x1e98]
+180cae029 artifact=unpacked-text.bin:13291561 bytes=e812aea5ff CALL 0x180708e40
+180cae02e artifact=unpacked-text.bin:13291566 bytes=90 NOP
+180cae02f artifact=unpacked-text.bin:13291567 bytes=488bc8 MOV RCX,RAX
+180cae032 artifact=unpacked-text.bin:13291570 bytes=e889cca5ff CALL 0x18070acc0
+180cae037 artifact=unpacked-text.bin:13291575 bytes=90 NOP
+180cae038 artifact=unpacked-text.bin:13291576 bytes=488d8d981e0000 LEA RCX,[RBP + 0x1e98]
+180cae03f artifact=unpacked-text.bin:13291583 bytes=e86c4aa5ff CALL 0x180702ab0
+180cae044 artifact=unpacked-text.bin:13291588 bytes=90 NOP
+180cae045 artifact=unpacked-text.bin:13291589 bytes=488d8dc81d0000 LEA RCX,[RBP + 0x1dc8]
+180cae04c artifact=unpacked-text.bin:13291596 bytes=e85f4aa5ff CALL 0x180702ab0
+180cae051 artifact=unpacked-text.bin:13291601 bytes=e8aac41600 CALL 0x180e1a500
+180cae056 artifact=unpacked-text.bin:13291606 bytes=48895c2440 MOV qword ptr [RSP + 0x40],RBX
+180cae05b artifact=unpacked-text.bin:13291611 bytes=48c744244811000000 MOV qword ptr [RSP + 0x48],0x11
+180cae064 artifact=unpacked-text.bin:13291620 bytes=4c8d442440 LEA R8,[RSP + 0x40]
+180cae069 artifact=unpacked-text.bin:13291625 bytes=8bd0 MOV EDX,EAX
+180cae06b artifact=unpacked-text.bin:13291627 bytes=488d8d081e0000 LEA RCX,[RBP + 0x1e08]
+180cae072 artifact=unpacked-text.bin:13291634 bytes=e8c963a5ff CALL 0x180704440
+180cae077 artifact=unpacked-text.bin:13291639 bytes=90 NOP
+180cae078 artifact=unpacked-text.bin:13291640 bytes=488d95081e0000 LEA RDX,[RBP + 0x1e08]
+180cae07f artifact=unpacked-text.bin:13291647 bytes=488d0d02a05701 LEA RCX,[0x182228088]
+180cae086 artifact=unpacked-text.bin:13291654 bytes=e8d5cba5ff CALL 0x18070ac60
+180cae08b artifact=unpacked-text.bin:13291659 bytes=e870c41600 CALL 0x180e1a500
+180cae090 artifact=unpacked-text.bin:13291664 bytes=488d0d19c53d01 LEA RCX,[0x18208a5b0]
+180cae097 artifact=unpacked-text.bin:13291671 bytes=48894c2440 MOV qword ptr [RSP + 0x40],RCX
+180cae09c artifact=unpacked-text.bin:13291676 bytes=48c744244812000000 MOV qword ptr [RSP + 0x48],0x12
+180cae0a5 artifact=unpacked-text.bin:13291685 bytes=4c8d442440 LEA R8,[RSP + 0x40]
+180cae0aa artifact=unpacked-text.bin:13291690 bytes=8bd0 MOV EDX,EAX
+180cae0ac artifact=unpacked-text.bin:13291692 bytes=488d8d50010000 LEA RCX,[RBP + 0x150]
+180cae0b3 artifact=unpacked-text.bin:13291699 bytes=e88863a5ff CALL 0x180704440
+180cae0b8 artifact=unpacked-text.bin:13291704 bytes=4c8d8550010000 LEA R8,[RBP + 0x150]
+180cae0bf artifact=unpacked-text.bin:13291711 bytes=488d95181f0000 LEA RDX,[RBP + 0x1f18]
+180cae0c6 artifact=unpacked-text.bin:13291718 bytes=488d0dbb9f5701 LEA RCX,[0x182228088]
+180cae0cd artifact=unpacked-text.bin:13291725 bytes=e8bec9a5ff CALL 0x18070aa90
+180cae0d2 artifact=unpacked-text.bin:13291730 bytes=90 NOP
+180cae0d3 artifact=unpacked-text.bin:13291731 bytes=488bc8 MOV RCX,RAX
+180cae0d6 artifact=unpacked-text.bin:13291734 bytes=e88527a5ff CALL 0x180700860
+180cae0db artifact=unpacked-text.bin:13291739 bytes=488d0de6c43d01 LEA RCX,[0x18208a5c8]
+180cae0e2 artifact=unpacked-text.bin:13291746 bytes=48894c2440 MOV qword ptr [RSP + 0x40],RCX
+180cae0e7 artifact=unpacked-text.bin:13291751 bytes=48c74424480e000000 MOV qword ptr [RSP + 0x48],0xe
+180cae0f0 artifact=unpacked-text.bin:13291760 bytes=41b001 MOV R8B,0x1
+180cae0f3 artifact=unpacked-text.bin:13291763 bytes=488bd0 MOV RDX,RAX
+180cae0f6 artifact=unpacked-text.bin:13291766 bytes=488d4c2440 LEA RCX,[RSP + 0x40]
+180cae0fb artifact=unpacked-text.bin:13291771 bytes=e8d024a7ff CALL 0x1807205d0
+180cae100 artifact=unpacked-text.bin:13291776 bytes=90 NOP
+180cae101 artifact=unpacked-text.bin:13291777 bytes=488d8d201f0000 LEA RCX,[RBP + 0x1f20]
+180cae108 artifact=unpacked-text.bin:13291784 bytes=e8a349a5ff CALL 0x180702ab0
+180cae10d artifact=unpacked-text.bin:13291789 bytes=488d0dc4c43d01 LEA RCX,[0x18208a5d8]
+180cae114 artifact=unpacked-text.bin:13291796 bytes=e8a3c2e301 CALL 0x182aea3bc
+180cae119 artifact=unpacked-text.bin:13291801 bytes=4889742430 MOV qword ptr [RSP + 0x30],RSI
+180cae11e artifact=unpacked-text.bin:13291806 bytes=48397c2430 CMP qword ptr [RSP + 0x30],RDI
+180cae123 artifact=unpacked-text.bin:13291811 bytes=4887442478 XCHG qword ptr [RSP + 0x78],RAX
+180cae128 artifact=unpacked-text.bin:13291816 bytes=488b742448 MOV RSI,qword ptr [RSP + 0x48]
+180cae12d artifact=unpacked-text.bin:13291821 bytes=4d8bfb MOV R15,R11
+180cae130 artifact=unpacked-text.bin:13291824 bytes=e892fac901 CALL 0x18294dbc7
+180cae135 artifact=unpacked-text.bin:13291829 bytes=66b98b4f MOV CX,0x4f8b
+180cae139 artifact=unpacked-text.bin:13291833 bytes=488dadadc2baad LEA RBP,[RBP + -0x52453d53]
+180cae140 artifact=unpacked-text.bin:13291840 bytes=b232 MOV DL,0x32
+180cae142 artifact=unpacked-text.bin:13291842 bytes=0f92442440 SETC byte ptr [RSP + 0x40]
+180cae147 artifact=unpacked-text.bin:13291847 bytes=4833542440 XOR RDX,qword ptr [RSP + 0x40]
+180cae14c artifact=unpacked-text.bin:13291852 bytes=80442440ab ADD byte ptr [RSP + 0x40],0xab
+180cae151 artifact=unpacked-text.bin:13291857 bytes=0f887ff5d001 JS 0x1829bd6d6
+180cae157 artifact=unpacked-text.bin:13291863 bytes=18488d SBB byte ptr [RAX + -0x73],CL
+180cae15a artifact=unpacked-text.bin:13291866 bytes=0d89c53d01 OR EAX,0x13dc589
+180cae15f artifact=unpacked-text.bin:13291871 bytes=4150 PUSH R8
+180cae161 artifact=unpacked-text.bin:13291873 bytes=49b8a9c080f8806c388e MOV R8,-0x71c7937f077f3f57
+180cae16b artifact=unpacked-text.bin:13291883 bytes=6805d610a5 PUSH -0x5aef29fb
+180cae170 artifact=unpacked-text.bin:13291888 bytes=e8fbaedf01 CALL 0x182aa9070
+180cae175 artifact=unpacked-text.bin:13291893 bytes=4157 PUSH R15
+180cae177 artifact=unpacked-text.bin:13291895 bytes=49bf931d2bd32bb11ecd MOV R15,-0x32e14ed42cd4e26d
+180cae181 artifact=unpacked-text.bin:13291905 bytes=4887442418 XCHG qword ptr [RSP + 0x18],RAX
+180cae186 artifact=unpacked-text.bin:13291910 bytes=55 PUSH RBP
+180cae187 artifact=unpacked-text.bin:13291911 bytes=9c PUSHFQ
+180cae188 artifact=unpacked-text.bin:13291912 bytes=48bdb281801c247731ec MOV RBP,-0x13ce88dbe37f7e4e
+180cae192 artifact=unpacked-text.bin:13291922 bytes=410fcf BSWAP R15D
+180cae195 artifact=unpacked-text.bin:13291925 bytes=48f7c5afab3dc6 TEST RBP,-0x39c25451
+180cae19c artifact=unpacked-text.bin:13291932 bytes=4889442420 MOV qword ptr [RSP + 0x20],RAX
+180cae1a1 artifact=unpacked-text.bin:13291937 bytes=490fcf BSWAP R15
+180cae1a4 artifact=unpacked-text.bin:13291940 bytes=4157 PUSH R15
+180cae1a6 artifact=unpacked-text.bin:13291942 bytes=4153 PUSH R11
+180cae1a8 artifact=unpacked-text.bin:13291944 bytes=0f8584d5e901 JNZ 0x182b4b732
+180cae1ae artifact=unpacked-text.bin:13291950 bytes=48c74424103a68cd23 MOV qword ptr [RSP + 0x10],0x23cd683a
+180cae1b7 artifact=unpacked-text.bin:13291959 bytes=ff742408 PUSH qword ptr [RSP + 0x8]
+180cae1bb artifact=unpacked-text.bin:13291963 bytes=9d POPFQ
+180cae1bc artifact=unpacked-text.bin:13291964 bytes=488d642410 LEA RSP,[RSP + 0x10]
+180cae1c1 artifact=unpacked-text.bin:13291969 bytes=e8d58b3d02 CALL 0x183086d9b
+180cae1c6 artifact=unpacked-text.bin:13291974 bytes=48f75c2420 NEG qword ptr [RSP + 0x20]
+180cae1cb artifact=unpacked-text.bin:13291979 bytes=e8ff68d101 CALL 0x1829c4acf
+180cae1d0 artifact=unpacked-text.bin:13291984 bytes=41f6d6 NOT R14B
+180cae1d3 artifact=unpacked-text.bin:13291987 bytes=e809ec84ff CALL 0x1804fcde1
+180cae1d8 artifact=unpacked-text.bin:13291992 bytes=488d0d31c53d01 LEA RCX,[0x18208a710]
+180cae1df artifact=unpacked-text.bin:13291999 bytes=e81d3fbb01 CALL 0x182862101
+180cae1e4 artifact=unpacked-text.bin:13292004 bytes=48c74424085ec09c49 MOV qword ptr [RSP + 0x8],0x499cc05e
+180cae1ed artifact=unpacked-text.bin:13292013 bytes=488d642408 LEA RSP,[RSP + 0x8]
+180cae1f2 artifact=unpacked-text.bin:13292018 bytes=e804c63d02 CALL 0x18308a7fb
+180cae1f7 artifact=unpacked-text.bin:13292023 bytes=ab STOSD RDI
+180cae1f8 artifact=unpacked-text.bin:13292024 bytes=9e SAHF
+180cae1f9 artifact=unpacked-text.bin:13292025 bytes=488d0d1cc53d01 LEA RCX,[0x18208a71c]
+180cae200 artifact=unpacked-text.bin:13292032 bytes=52 PUSH RDX
+180cae201 artifact=unpacked-text.bin:13292033 bytes=9c PUSHFQ
+180cae202 artifact=unpacked-text.bin:13292034 bytes=48ba895290db25e7020a MOV RDX,0xa02e725db905289
+180cae20c artifact=unpacked-text.bin:13292044 bytes=482bd2 SUB RDX,RDX
+180cae20f artifact=unpacked-text.bin:13292047 bytes=0f8c0b000000 JL 0x180cae220
+180cae215 artifact=unpacked-text.bin:13292053 bytes=81f2810eb1ed XOR EDX,0xedb10e81
+180cae21b artifact=unpacked-text.bin:13292059 bytes=488b542408 MOV RDX,qword ptr [RSP + 0x8]
+180cae220 artifact=unpacked-text.bin:13292064 bytes=48c7442408ba6acda2 MOV qword ptr [RSP + 0x8],-0x5d329546
+180cae229 artifact=unpacked-text.bin:13292073 bytes=ff742400 PUSH qword ptr [RSP + 0x0]
+180cae22d artifact=unpacked-text.bin:13292077 bytes=9d POPFQ
+180cae22e artifact=unpacked-text.bin:13292078 bytes=488d642408 LEA RSP,[RSP + 0x8]
+180cae233 artifact=unpacked-text.bin:13292083 bytes=e8638b3d02 CALL 0x183086d9b
+180cae238 artifact=unpacked-text.bin:13292088 bytes=410f9cc3 SETL R11B
+180cae23c artifact=unpacked-text.bin:13292092 bytes=6689b474408d2be3 MOV word ptr [RSP + RSI*0x2 + -0x1cd472c0],SI
+180cae244 artifact=unpacked-text.bin:13292100 bytes=4180c3ae ADD R11B,0xae
+180cae248 artifact=unpacked-text.bin:13292104 bytes=488bb434b4c695f1 MOV RSI,qword ptr [RSP + RSI*0x1 + -0xe6a394c]
+180cae250 artifact=unpacked-text.bin:13292112 bytes=4e21b4340c3a6a0e AND qword ptr [RSP + R14*0x1 + 0xe6a3a0c],R14
+180cae258 artifact=unpacked-text.bin:13292120 bytes=664181fe8fbe CMP R14W,0xbe8f
+180cae25e artifact=unpacked-text.bin:13292126 bytes=e89e2c1102 CALL 0x182dc0f01
+180cae263 artifact=unpacked-text.bin:13292131 bytes=48c74424000a04a3e0 MOV qword ptr [RSP + 0x0],-0x1f5cfbf6
+180cae26c artifact=unpacked-text.bin:13292140 bytes=e8b66a1d02 CALL 0x182e84d27
+180cae271 artifact=unpacked-text.bin:13292145 bytes=e8e391d101 CALL 0x1829c7459
+180cae276 artifact=unpacked-text.bin:13292150 bytes=2df91dcc9c SUB EAX,0x9ccc1df9
+180cae27b artifact=unpacked-text.bin:13292155 bytes=48814424087daee5ff ADD qword ptr [RSP + 0x8],-0x1a5183
+180cae284 artifact=unpacked-text.bin:13292164 bytes=ff742400 PUSH qword ptr [RSP + 0x0]
+180cae288 artifact=unpacked-text.bin:13292168 bytes=9d POPFQ
+180cae289 artifact=unpacked-text.bin:13292169 bytes=488d642408 LEA RSP,[RSP + 0x8]
+180cae28e artifact=unpacked-text.bin:13292174 bytes=c20800 RET 0x8

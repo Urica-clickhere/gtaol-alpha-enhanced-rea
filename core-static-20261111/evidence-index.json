@@ -1,0 +1,74 @@
+{
+  "entries": [
+    {
+      "id": "CORE11-MAPPED-STREAMS",
+      "path": "mapped-stream-probe.json",
+      "sha256": "30cbbf92ccab1051eff53e6a49b7b6b24a4f46f2f9c1d56e53a41a4102df4132"
+    },
+    {
+      "id": "CORE11-FOCUS-SEEDS",
+      "path": "focus-seeds.json",
+      "sha256": "52addce571bdc65c1c8a6c0e10e8c7121095e5fb20818e89638f4840abd9b7e4"
+    },
+    {
+      "id": "CORE11-FOCUSED-GHIDRA",
+      "path": "unpacked-audit-status.txt",
+      "sha256": "6cdfcdc720068ed0e3761abf82d0502204a7160a8b850bcc4b9f8f60e8963268"
+    },
+    {
+      "id": "CORE11-SAVED-PROJECT-VERIFY",
+      "path": "saved-project-verification.txt",
+      "sha256": "67b3fde1099b3b475728ba8f2b31be5083b12174d1c47e01e95f50feb14c3ba7"
+    },
+    {
+      "id": "CORE11-RTTI-INDEX",
+      "path": "rtti-index.json",
+      "sha256": "3fa1ef5a9daa895776d24ea77a73939fe104fac055d0fc353a056f17c6cc04f9"
+    },
+    {
+      "id": "CORE11-BYTE-VERIFY",
+      "path": "byte-verification.json",
+      "sha256": "ccb0cc9162e72eb38a03f53c5214cb89db10ef7fc0d0362ed6af5f91fef8c373"
+    },
+    {
+      "id": "CORE11-KEYWORD-STRINGS",
+      "path": "keyword-strings.json",
+      "sha256": "201980c730436a070713e06e61a3bd70bbc9f19a7bc118f694f2fefa55558a4a"
+    },
+    {
+      "id": "CORE11-AUTH-INI-REFS",
+      "path": "auth-ini-reference-candidates.json",
+      "sha256": "1e88d0989f84a9f7ebf55334b366f219909be963d0d79374a19346d58f9fb774"
+    },
+    {
+      "id": "CORE11-AUTH-LITERAL-REFS",
+      "path": "auth-literal-reference-candidates.json",
+      "sha256": "f2ff0cc4248e74124953b2c915301313c112667cbcc1ffe0fafbb86de18db762"
+    },
+    {
+      "id": "CORE11-BODY-180cab3f0",
+      "path": "180cab3f0-body.txt",
+      "sha256": "e4f25f5ff541a8ee222d6cf462883beec77150c58ebbf60f85831dcf05f554a8"
+    },
+    {
+      "id": "CORE11-BODY-180caded0",
+      "path": "180caded0-body.txt",
+      "sha256": "7e906aa84cd6d0d7cf1d6e931e5a810ddd83b8d839117737276e5755bbbac826"
+    },
+    {
+      "id": "CORE11-BODY-180cb5870",
+      "path": "180cb5870-body.txt",
+      "sha256": "b1fda3bce2e53d97120a22c5b294f14c79b8f26c60815695942ddeebd9ff9d54"
+    },
+    {
+      "id": "CORE11-BODY-180cb58a0",
+      "path": "180cb58a0-body.txt",
+      "sha256": "ccf1483b7543ffbe1bfc0bfba0f9f746fb0be04ec10feb15e55230b5280c1adf"
+    },
+    {
+      "id": "CORE11-BODY-180cb58d0",
+      "path": "180cb58d0-body.txt",
+      "sha256": "cc8c2f0a61005e7e87396b6a12517def95cdd3cc0a70e9b3e33f6038ab298674"
+    }
+  ]
+}

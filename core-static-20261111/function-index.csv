@@ -1,0 +1,6 @@
+ghidra_name,entry,body_bytes,instructions,decompile_completed,warnings
+FUN_180caded0,180caded0,961,195,false,false
+FUN_180cab3f0,180cab3f0,101,25,true,false
+FUN_180cb5870,180cb5870,14,4,true,false
+FUN_180cb58a0,180cb58a0,9,2,true,true
+FUN_180cb58d0,180cb58d0,8,2,true,false

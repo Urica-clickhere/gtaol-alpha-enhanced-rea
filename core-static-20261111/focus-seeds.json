@@ -1,0 +1,23 @@
+{
+  "evidence_id": "CORE11-FOCUS-SEEDS",
+  "original_source_sha256": "8e3563c7473aa332bad14353ef5ea0b45cd3690913db3b2223b787ba557844ef",
+  "auth_path": {
+    "artifact": "unpacked-rdata.bin",
+    "artifact_offset": 18851624,
+    "va": "0x18208a728",
+    "bytes": "5c416c7068615f456e68616e6365645c617574682e696e69"
+  },
+  "main_candidate": {
+    "start_va": "0x180caded0",
+    "end_va_exclusive": "0x180cb57f1",
+    "original_exception_record_file_offset": 29392796,
+    "original_exception_record_bytes": "d0deca00f157cb0050162002",
+    "signature_reference_va": "0x180cb4a9f",
+    "reference_artifact": "unpacked-text.bin",
+    "reference_artifact_offset": 13318815,
+    "reference_bytes": "488d35d25c3d01",
+    "signature_va": "0x18208a778",
+    "signature": "unsigned long __cdecl AlphaMenu::Main(void *)",
+    "qualification": "Analyst identification from string reference plus exception-table containment. Not an original function symbol."
+  }
+}

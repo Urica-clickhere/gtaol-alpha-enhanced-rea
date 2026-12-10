@@ -1,0 +1,7 @@
+{
+  "evidence_id": "CORE11-AUTH-INI-REFS",
+  "target_rva": "0x208a728",
+  "source_artifact": "unpacked-rdata.bin",
+  "source_offset": 18851624,
+  "references": []
+}

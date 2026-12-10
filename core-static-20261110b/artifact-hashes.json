@@ -1,0 +1,40 @@
+{
+  "created_utc": "2026-11-10T18:01:01.111260+00:00",
+  "files": [
+    {
+      "path": "api-metadata-index.csv",
+      "bytes": 57114,
+      "sha256": "814559df3c4653900b94e7b3838b9fd4a2d48d1a47386b1999064454ba538875"
+    },
+    {
+      "path": "api-metadata.json",
+      "bytes": 462492,
+      "sha256": "9eba730667196518a5bc35584eb71c506be943fa7da5e51be04477cf892b9292"
+    },
+    {
+      "path": "mapped-stream-probe.json",
+      "bytes": 5780,
+      "sha256": "20c00dd0323451bb9f1d2b6dd7d7947cceeb186599374b8e4ec1082a3ab32249"
+    },
+    {
+      "path": "metadata-review.json",
+      "bytes": 307326,
+      "sha256": "1701bcadf033b7ab1f2fb2f5749b7ce145ec0b66a3478b5f2a69dcf85b6b857d"
+    },
+    {
+      "path": "metadata-review.md",
+      "bytes": 5677,
+      "sha256": "12f11628c9c6f4385c4d26c304fe04bf840e5af566128fbf2ab36a2deee98474"
+    },
+    {
+      "path": "recover_api_metadata.py",
+      "bytes": 9017,
+      "sha256": "111b58c78c0412c45c36b5b61588ef452800513adb65a613df614e262ebb9ae7"
+    },
+    {
+      "path": "review_metadata.py",
+      "bytes": 4932,
+      "sha256": "9e944836d98ef57e18a13ab3805bab7b0698bde55ddb9a43fd535439407e8a7c"
+    }
+  ]
+}

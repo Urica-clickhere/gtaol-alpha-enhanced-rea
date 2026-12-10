@@ -1,0 +1,27 @@
+Evidence-ID CORE11-BODY-180cab3f0
+Provenance offsets refer to decompressed artifacts. Compressed source ranges are in mapped-stream-probe.json.
+180cab3f0 artifact=unpacked-text.bin:13280240 bytes=48895c2410 MOV qword ptr [RSP + 0x10],RBX
+180cab3f5 artifact=unpacked-text.bin:13280245 bytes=48894c2408 MOV qword ptr [RSP + 0x8],RCX
+180cab3fa artifact=unpacked-text.bin:13280250 bytes=57 PUSH RDI
+180cab3fb artifact=unpacked-text.bin:13280251 bytes=4883ec70 SUB RSP,0x70
+180cab3ff artifact=unpacked-text.bin:13280255 bytes=488bd9 MOV RBX,RCX
+180cab402 artifact=unpacked-text.bin:13280258 bytes=33ff XOR EDI,EDI
+180cab404 artifact=unpacked-text.bin:13280260 bytes=b968000000 MOV ECX,0x68
+180cab409 artifact=unpacked-text.bin:13280265 bytes=e84e421700 CALL 0x180e1f65c
+180cab40e artifact=unpacked-text.bin:13280270 bytes=4889842480000000 MOV qword ptr [RSP + 0x80],RAX
+180cab416 artifact=unpacked-text.bin:13280278 bytes=4885c0 TEST RAX,RAX
+180cab419 artifact=unpacked-text.bin:13280281 bytes=7426 JZ 0x180cab441
+180cab41b artifact=unpacked-text.bin:13280283 bytes=488d0d76f83d01 LEA RCX,[0x18208ac98]
+180cab422 artifact=unpacked-text.bin:13280290 bytes=48894c2428 MOV qword ptr [RSP + 0x28],RCX
+180cab427 artifact=unpacked-text.bin:13280295 bytes=488d4c2428 LEA RCX,[RSP + 0x28]
+180cab42c artifact=unpacked-text.bin:13280300 bytes=48894c2460 MOV qword ptr [RSP + 0x60],RCX
+180cab431 artifact=unpacked-text.bin:13280305 bytes=488d542428 LEA RDX,[RSP + 0x28]
+180cab436 artifact=unpacked-text.bin:13280310 bytes=488bc8 MOV RCX,RAX
+180cab439 artifact=unpacked-text.bin:13280313 bytes=e892c1a5ff CALL 0x1807075d0
+180cab43e artifact=unpacked-text.bin:13280318 bytes=488bf8 MOV RDI,RAX
+180cab441 artifact=unpacked-text.bin:13280321 bytes=48893b MOV qword ptr [RBX],RDI
+180cab444 artifact=unpacked-text.bin:13280324 bytes=488bc3 MOV RAX,RBX
+180cab447 artifact=unpacked-text.bin:13280327 bytes=488b9c2488000000 MOV RBX,qword ptr [RSP + 0x88]
+180cab44f artifact=unpacked-text.bin:13280335 bytes=4883c470 ADD RSP,0x70
+180cab453 artifact=unpacked-text.bin:13280339 bytes=5f POP RDI
+180cab454 artifact=unpacked-text.bin:13280340 bytes=c3 RET

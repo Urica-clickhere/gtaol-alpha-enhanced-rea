@@ -1,0 +1,6 @@
+Evidence-ID CORE11-BODY-180cb5870
+Provenance offsets refer to decompressed artifacts. Compressed source ranges are in mapped-stream-probe.json.
+180cb5870 artifact=unpacked-text.bin:13322352 bytes=488d0521543d01 LEA RAX,[0x18208ac98]
+180cb5877 artifact=unpacked-text.bin:13322359 bytes=488902 MOV qword ptr [RDX],RAX
+180cb587a artifact=unpacked-text.bin:13322362 bytes=488bc2 MOV RAX,RDX
+180cb587d artifact=unpacked-text.bin:13322365 bytes=c3 RET
